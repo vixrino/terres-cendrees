@@ -1,0 +1,17 @@
+{
+  "name": "terres-cendrees",
+  "version": "1.0.0",
+  "description": "Action RPG en pixel art, vue du dessus",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  }
+}
