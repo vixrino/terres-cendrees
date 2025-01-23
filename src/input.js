@@ -4,3 +4,11 @@ export const souris = { x: 0, y: 0, gauche: false, droit: false, clicG: false, c
 
 let canvas = null;
 
+export function initInput(c) {
+  canvas = c;
+  addEventListener("keydown", (e) => {
+    if (e.repeat) return;
+    if (["Space", "Tab", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) e.preventDefault();
+    touches.add(e.code);
+    appuis.add(e.code);
+  });
