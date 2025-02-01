@@ -12,3 +12,8 @@ export function initInput(c) {
     touches.add(e.code);
     appuis.add(e.code);
   });
+  addEventListener("keyup", (e) => touches.delete(e.code));
+  addEventListener("blur", () => {
+    touches.clear();
+    souris.gauche = souris.droit = false;
+  });
