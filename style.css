@@ -10,3 +10,9 @@
   --pc: #3a7ad8;
   --endu: #6eae48;
 }
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; height: 100%; background: var(--encre); color: var(--texte); overflow: hidden; }
+body { font: 16px/1.5 "Pixelify Sans", system-ui, sans-serif; user-select: none; }
+canvas#ecran { display: block; image-rendering: pixelated; cursor: crosshair; }
+button { font: inherit; }
+
