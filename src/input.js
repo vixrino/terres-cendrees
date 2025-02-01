@@ -17,3 +17,9 @@ export function initInput(c) {
     touches.clear();
     souris.gauche = souris.droit = false;
   });
+  c.addEventListener("contextmenu", (e) => e.preventDefault());
+  c.addEventListener("pointerdown", (e) => {
+    majSouris(e);
+    if (e.button === 0) { souris.gauche = true; souris.clicG = true; }
+    if (e.button === 2) { souris.droit = true; souris.clicD = true; }
+  });
