@@ -30,3 +30,9 @@ export function initInput(c) {
   addEventListener("pointermove", majSouris);
 }
 
+function majSouris(e) {
+  const r = canvas.getBoundingClientRect();
+  souris.x = ((e.clientX - r.left) / r.width) * canvas.width;
+  souris.y = ((e.clientY - r.top) / r.height) * canvas.height;
+}
+
