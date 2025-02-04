@@ -37,3 +37,7 @@ body.enjeu #hud { display: block; }
 .slot.off canvas { filter: grayscale(0.8) brightness(0.55); }
 .slot.verrou::before { content: ""; position: absolute; inset: 0; z-index: 2; background: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.55) 0 4px, transparent 4px 8px); }
 .slot .touche { position: absolute; left: 2px; top: 0; font-size: 13px; color: var(--texte); text-shadow: 1px 1px 0 #000, -1px -1px 0 #000; z-index: 3; }
+.slot .temps { position: absolute; inset: 0; display: grid; place-items: center; font-size: 18px; font-weight: 600; color: #fff; text-shadow: 2px 2px 0 #000; z-index: 3; }
+.slot .cout { position: absolute; right: 2px; bottom: 0; font-size: 13px; color: #8ab8ff; text-shadow: 1px 1px 0 #000; z-index: 3; }
+.slot .cout.nb { color: var(--or-vif); font-size: 15px; }
+#jauges { display: flex; flex-direction: column; gap: 3px; }
