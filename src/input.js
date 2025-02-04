@@ -23,3 +23,7 @@ export function initInput(c) {
     if (e.button === 0) { souris.gauche = true; souris.clicG = true; }
     if (e.button === 2) { souris.droit = true; souris.clicD = true; }
   });
+  addEventListener("pointerup", (e) => {
+    if (e.button === 0) souris.gauche = false;
+    if (e.button === 2) souris.droit = false;
+  });
