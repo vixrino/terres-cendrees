@@ -41,3 +41,7 @@ body.enjeu #hud { display: block; }
 .slot .cout { position: absolute; right: 2px; bottom: 0; font-size: 13px; color: #8ab8ff; text-shadow: 1px 1px 0 #000; z-index: 3; }
 .slot .cout.nb { color: var(--or-vif); font-size: 15px; }
 #jauges { display: flex; flex-direction: column; gap: 3px; }
+.jauge { height: 14px; background: #08070b; border: 1px solid #000; position: relative; overflow: hidden; }
+.jauge i, .jauge b { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; }
+.jauge b { background: #f0d8a0; transition: none; }
+#hp { height: 16px; }
