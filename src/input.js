@@ -27,3 +27,6 @@ export function initInput(c) {
     if (e.button === 0) souris.gauche = false;
     if (e.button === 2) souris.droit = false;
   });
+  addEventListener("pointermove", majSouris);
+}
+
