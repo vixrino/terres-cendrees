@@ -36,3 +36,7 @@ function majSouris(e) {
   souris.y = ((e.clientY - r.top) / r.height) * canvas.height;
 }
 
+export function appuye(code) {
+  return appuis.has(code);
+}
+
