@@ -45,3 +45,9 @@ body.enjeu #hud { display: block; }
 .jauge i, .jauge b { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; }
 .jauge b { background: #f0d8a0; transition: none; }
 #hp { height: 16px; }
+#hp i { background: linear-gradient(#e05058, var(--pv) 50%, #8a1c24); }
+#fp i { background: linear-gradient(#6aa4ff, var(--pc) 50%, #1e4890); }
+#stam { height: 7px; }
+#stam i { background: linear-gradient(#9ad86a, var(--endu)); }
+.jauge span { position: absolute; inset: 0; text-align: center; font-size: 12px; line-height: 15px; color: #fff; text-shadow: 1px 1px 0 #000; }
+
