@@ -63,3 +63,8 @@ body.enjeu #hud { display: block; }
 #boss .barre b { background: #e8c070; }
 #boss .barre i { background: linear-gradient(#c03028, #7a1410); }
 
+#zoneNom { position: absolute; left: 0; right: 0; top: 22%; text-align: center; font-family: Cinzel, serif; font-weight: 700; font-size: clamp(28px, 4vw, 48px); color: var(--texte); text-shadow: 0 0 24px #000, 2px 2px 0 #000; opacity: 0; letter-spacing: 0.02em; }
+#zoneNom::after { content: ""; display: block; width: min(520px, 70vw); height: 2px; margin: 8px auto 0; background: linear-gradient(90deg, transparent, var(--or), transparent); }
+#zoneNom.vu { animation: bandeau 4.2s ease forwards; }
+@keyframes bandeau { 0% { opacity: 0; } 15% { opacity: 1; } 75% { opacity: 1; } 100% { opacity: 0; } }
+
