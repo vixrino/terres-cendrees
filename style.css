@@ -77,3 +77,8 @@ body.enjeu #hud { display: block; }
 .message.victoire h2 { color: var(--or-vif); }
 .message.intro h2 { font-size: clamp(30px, 5vw, 56px); }
 
+#invite { position: absolute; left: 50%; bottom: 128px; transform: translateX(-50%); background: rgba(10, 8, 14, 0.88); border: 1px solid var(--bord); padding: 6px 14px; font-size: 17px; white-space: nowrap; }
+kbd { display: inline-block; min-width: 26px; padding: 0 6px; margin-right: 4px; text-align: center; border: 2px solid var(--or); border-radius: 4px; color: var(--or-vif); background: #0d0b12; font: inherit; font-size: 15px; }
+
+/* ecrans */
+.ecran { position: fixed; inset: 0; display: grid; place-items: center; padding: 16px; background: radial-gradient(ellipse at center, rgba(10, 8, 14, 0.55), rgba(5, 4, 8, 0.92)); overflow: auto; }
