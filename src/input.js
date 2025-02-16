@@ -40,3 +40,9 @@ export function appuye(code) {
   return appuis.has(code);
 }
 
+export function finFrame() {
+  appuis.clear();
+  souris.clicG = false;
+  souris.clicD = false;
+}
+
