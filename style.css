@@ -68,3 +68,12 @@ body.enjeu #hud { display: block; }
 #zoneNom.vu { animation: bandeau 4.2s ease forwards; }
 @keyframes bandeau { 0% { opacity: 0; } 15% { opacity: 1; } 75% { opacity: 1; } 100% { opacity: 0; } }
 
+.message { position: absolute; left: 0; right: 0; top: 38%; text-align: center; opacity: 0; transition: opacity 0.8s; }
+.message.vu { opacity: 1; }
+.message h2 { margin: 0; font-family: Cinzel, serif; font-weight: 900; font-size: clamp(36px, 6vw, 72px); line-height: 1.05; color: var(--or); text-shadow: 0 0 30px rgba(0, 0, 0, 0.9), 3px 3px 0 #000; }
+.message p { margin: 6px 0 0; font-size: 20px; color: var(--texte); text-shadow: 2px 2px 0 #000; }
+.message.mort { inset: 0; top: 0; display: grid; place-content: center; background: linear-gradient(transparent 30%, rgba(0, 0, 0, 0.8) 42%, rgba(0, 0, 0, 0.8) 58%, transparent 70%); }
+.message.mort h2 { color: #b8182a; letter-spacing: 0.04em; }
+.message.victoire h2 { color: var(--or-vif); }
+.message.intro h2 { font-size: clamp(30px, 5vw, 56px); }
+
