@@ -46,3 +46,7 @@ export function finFrame() {
   souris.clicD = false;
 }
 
+// noms des touches selon le clavier (azerty / qwerty)
+export const NOMS = { KeyQ: "Q", KeyW: "W", KeyE: "E", KeyR: "R", KeyD: "D", KeyF: "F", Space: "␣" };
+
+export async function chargeNoms() {
