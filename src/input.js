@@ -50,3 +50,10 @@ export function finFrame() {
 export const NOMS = { KeyQ: "Q", KeyW: "W", KeyE: "E", KeyR: "R", KeyD: "D", KeyF: "F", Space: "␣" };
 
 export async function chargeNoms() {
+  try {
+    const m = await navigator.keyboard.getLayoutMap();
+    for (const k of Object.keys(NOMS)) {
+      const v = m.get(k);
+      if (v && k !== "Space") NOMS[k] = v.toUpperCase();
+    }
+  } catch (e) {
