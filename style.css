@@ -100,3 +100,7 @@ h3 { font-family: Cinzel, serif; font-size: 20px; margin: 0 0 8px; color: var(--
 .aide { margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 22px; text-align: left; color: var(--gris); font-size: 15px; }
 .aide kbd { font-size: 13px; }
 
+.colonnes { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; margin: 18px 0 22px; text-align: left; }
+@media (max-width: 700px) { .colonnes { grid-template-columns: minmax(0, 1fr); } }
+.couts { color: var(--gris); margin: 0 0 10px; }
+.couts b { color: #4ad8ff; }
