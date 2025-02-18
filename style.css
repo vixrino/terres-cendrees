@@ -104,3 +104,7 @@ h3 { font-family: Cinzel, serif; font-size: 20px; margin: 0 0 8px; color: var(--
 @media (max-width: 700px) { .colonnes { grid-template-columns: minmax(0, 1fr); } }
 .couts { color: var(--gris); margin: 0 0 10px; }
 .couts b { color: #4ad8ff; }
+.stat { display: grid; grid-template-columns: 7.5em 2.5em minmax(0, 1fr) 44px; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid #2a2430; }
+.stat .v { color: var(--or-vif); font-size: 20px; text-align: right; }
+.stat .e { color: var(--gris); font-size: 14px; }
+.stat button { padding: 0; min-height: 36px; font-size: 22px; }
