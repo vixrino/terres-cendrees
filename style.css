@@ -94,3 +94,9 @@ h3 { font-family: Cinzel, serif; font-size: 20px; margin: 0 0 8px; color: var(--
 .petit { color: var(--gris); font-size: 15px; max-width: 50ch; margin: 18px auto 0; }
 .boutons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .ecran button { pointer-events: auto; min-height: 44px; padding: 8px 26px; font-size: 18px; color: var(--texte); background: linear-gradient(#2a2232, #17131d); border: 2px solid var(--or); border-radius: 4px; cursor: pointer; }
+.ecran button:hover:not(:disabled) { background: linear-gradient(#3a2e40, #221b2a); color: #fff; }
+.ecran button:focus-visible { outline: 3px solid var(--or-vif); outline-offset: 2px; }
+.ecran button:disabled { opacity: 0.35; cursor: default; }
+.aide { margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 22px; text-align: left; color: var(--gris); font-size: 15px; }
+.aide kbd { font-size: 13px; }
+
