@@ -10,3 +10,7 @@ import * as scytheReap from "../lib/pixelfx/fx/melee/scythe-reap.js";
 import * as spearSweep from "../lib/pixelfx/fx/melee/spear-sweep.js";
 import * as fireball from "../lib/pixelfx/fx/fire/fireball.js";
 import * as flamePillar from "../lib/pixelfx/fx/fire/flame-pillar.js";
+import * as meteor from "../lib/pixelfx/fx/fire/meteor.js";
+import * as torch from "../lib/pixelfx/fx/fire/torch.js";
+import * as brazier from "../lib/pixelfx/fx/fire/brazier.js";
+import * as frostNova from "../lib/pixelfx/fx/ice/frost-nova.js";
