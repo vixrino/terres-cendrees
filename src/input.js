@@ -57,3 +57,6 @@ export async function chargeNoms() {
       if (v && k !== "Space") NOMS[k] = v.toUpperCase();
     }
   } catch (e) {
+    // pas grave
+  }
+}
