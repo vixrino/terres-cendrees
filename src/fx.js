@@ -2,3 +2,7 @@ import { createFx, PAL } from "../lib/pixelfx/core/index.js";
 
 import * as swordSlash from "../lib/pixelfx/fx/melee/sword-slash.js";
 import * as doubleSlash from "../lib/pixelfx/fx/melee/double-slash.js";
+import * as spinSlash from "../lib/pixelfx/fx/melee/spin-slash.js";
+import * as thrust from "../lib/pixelfx/fx/melee/thrust.js";
+import * as heavyCleave from "../lib/pixelfx/fx/melee/heavy-cleave.js";
+import * as hammerSmash from "../lib/pixelfx/fx/melee/hammer-smash.js";
