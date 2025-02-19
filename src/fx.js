@@ -6,3 +6,7 @@ import * as spinSlash from "../lib/pixelfx/fx/melee/spin-slash.js";
 import * as thrust from "../lib/pixelfx/fx/melee/thrust.js";
 import * as heavyCleave from "../lib/pixelfx/fx/melee/heavy-cleave.js";
 import * as hammerSmash from "../lib/pixelfx/fx/melee/hammer-smash.js";
+import * as scytheReap from "../lib/pixelfx/fx/melee/scythe-reap.js";
+import * as spearSweep from "../lib/pixelfx/fx/melee/spear-sweep.js";
+import * as fireball from "../lib/pixelfx/fx/fire/fireball.js";
+import * as flamePillar from "../lib/pixelfx/fx/fire/flame-pillar.js";
