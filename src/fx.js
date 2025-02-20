@@ -14,3 +14,7 @@ import * as meteor from "../lib/pixelfx/fx/fire/meteor.js";
 import * as torch from "../lib/pixelfx/fx/fire/torch.js";
 import * as brazier from "../lib/pixelfx/fx/fire/brazier.js";
 import * as frostNova from "../lib/pixelfx/fx/ice/frost-nova.js";
+import * as frozen from "../lib/pixelfx/fx/status/frozen.js";
+import * as stunned from "../lib/pixelfx/fx/status/stunned.js";
+import * as burning from "../lib/pixelfx/fx/status/burning.js";
+import * as blinkIn from "../lib/pixelfx/fx/arcane/blink-in.js";
