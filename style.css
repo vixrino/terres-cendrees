@@ -113,3 +113,11 @@ h3 { font-family: Cinzel, serif; font-size: 20px; margin: 0 0 8px; color: var(--
 .voyage button { text-align: left; }
 .vide { color: var(--gris); }
 
+@media (max-width: 760px) {
+  #carte { width: 130px; }
+  #minicarte { width: 130px; height: 96px; }
+  #panneau { bottom: 4px; transform: translateX(-50%) scale(0.82); transform-origin: bottom center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.aie #voile { animation: none; }
+}
