@@ -30,3 +30,7 @@ import * as darkExplosion from "../lib/pixelfx/fx/shadow/dark-explosion.js";
 import * as graspingHands from "../lib/pixelfx/fx/shadow/grasping-hands.js";
 import * as shadowFlames from "../lib/pixelfx/fx/shadow/shadow-flames.js";
 import * as heal from "../lib/pixelfx/fx/holy/heal.js";
+import * as sunburst from "../lib/pixelfx/fx/holy/sunburst.js";
+import * as holyPillar from "../lib/pixelfx/fx/holy/holy-pillar.js";
+import * as earthSpike from "../lib/pixelfx/fx/nature/earth-spike.js";
+import * as soulRise from "../lib/pixelfx/fx/spawn/soul-rise.js";
