@@ -18,3 +18,7 @@ import * as frozen from "../lib/pixelfx/fx/status/frozen.js";
 import * as stunned from "../lib/pixelfx/fx/status/stunned.js";
 import * as burning from "../lib/pixelfx/fx/status/burning.js";
 import * as blinkIn from "../lib/pixelfx/fx/arcane/blink-in.js";
+import * as blinkOut from "../lib/pixelfx/fx/arcane/blink-out.js";
+import * as runeCircle from "../lib/pixelfx/fx/arcane/rune-circle.js";
+import * as hitSpark from "../lib/pixelfx/fx/impacts/hit-spark.js";
+import * as critHit from "../lib/pixelfx/fx/impacts/crit-hit.js";
