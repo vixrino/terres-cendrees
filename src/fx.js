@@ -26,3 +26,7 @@ import * as groundSlam from "../lib/pixelfx/fx/impacts/ground-slam.js";
 import * as bluntHit from "../lib/pixelfx/fx/impacts/blunt-hit.js";
 import * as plasmaExplosion from "../lib/pixelfx/fx/explosions/plasma-explosion.js";
 import * as implosion from "../lib/pixelfx/fx/explosions/implosion.js";
+import * as darkExplosion from "../lib/pixelfx/fx/shadow/dark-explosion.js";
+import * as graspingHands from "../lib/pixelfx/fx/shadow/grasping-hands.js";
+import * as shadowFlames from "../lib/pixelfx/fx/shadow/shadow-flames.js";
+import * as heal from "../lib/pixelfx/fx/holy/heal.js";
