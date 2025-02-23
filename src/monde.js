@@ -7,3 +7,7 @@ export const ZONES = [
   { id: "chapelle", nom: "Chapelle de l'Aube Morte", x: 260, y: 1500, r: 125, sol: "dalle", amb: 0.62 },
   { id: "champ", nom: "Champ des Cendres", x: 640, y: 1170, r: 205, sol: "cendre", amb: 0.6 },
   { id: "ruines", nom: "Ruines de Velmor", x: 330, y: 690, r: 165, sol: "dalle", amb: 0.55 },
+  { id: "bois", nom: "Bois des Pendus", x: 1170, y: 1340, r: 185, sol: "herbe", amb: 0.48 },
+  { id: "crypte", nom: "Crypte Engloutie", x: 1020, y: 650, r: 150, sol: "dalle", amb: 0.42 },
+  { id: "cour", nom: "Cour du Serment", x: 1640, y: 1130, r: 165, sol: "dalle", amb: 0.55 },
+  { id: "porte", nom: "Porte de Cendre", x: 1720, y: 720, r: 95, sol: "dalle", amb: 0.6 },
