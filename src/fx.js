@@ -22,3 +22,7 @@ import * as blinkOut from "../lib/pixelfx/fx/arcane/blink-out.js";
 import * as runeCircle from "../lib/pixelfx/fx/arcane/rune-circle.js";
 import * as hitSpark from "../lib/pixelfx/fx/impacts/hit-spark.js";
 import * as critHit from "../lib/pixelfx/fx/impacts/crit-hit.js";
+import * as groundSlam from "../lib/pixelfx/fx/impacts/ground-slam.js";
+import * as bluntHit from "../lib/pixelfx/fx/impacts/blunt-hit.js";
+import * as plasmaExplosion from "../lib/pixelfx/fx/explosions/plasma-explosion.js";
+import * as implosion from "../lib/pixelfx/fx/explosions/implosion.js";
