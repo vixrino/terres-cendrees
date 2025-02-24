@@ -5,3 +5,9 @@ const BASE = {
   E: "#6e707c", F: "#4b4d58", G: "#34353f", J: "#2a2b33", m: "#f53cd1",
 };
 
+function palette(p) {
+  const m = new Map();
+  for (const k in BASE) if (p[k]) m.set(hex(BASE[k]) >>> 0, hex(p[k]) >>> 0);
+  return m;
+}
+
