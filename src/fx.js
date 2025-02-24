@@ -38,3 +38,9 @@ import * as poof from "../lib/pixelfx/fx/spawn/poof.js";
 import * as lootBeam from "../lib/pixelfx/fx/pickups/loot-beam.js";
 import * as collectBurst from "../lib/pixelfx/fx/pickups/collect-burst.js";
 import * as chestOpen from "../lib/pixelfx/fx/pickups/chest-open.js";
+import * as flyingSkull from "../lib/pixelfx/fx/critters/flying-skull.js";
+import * as wisp from "../lib/pixelfx/fx/critters/wisp.js";
+import * as bat from "../lib/pixelfx/fx/critters/bat.js";
+import * as snow from "../lib/pixelfx/fx/weather/snow.js";
+import * as levelUp from "../lib/pixelfx/fx/ui/level-up.js";
+
