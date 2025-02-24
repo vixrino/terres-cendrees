@@ -11,3 +11,7 @@ export const ZONES = [
   { id: "crypte", nom: "Crypte Engloutie", x: 1020, y: 650, r: 150, sol: "dalle", amb: 0.42 },
   { id: "cour", nom: "Cour du Serment", x: 1640, y: 1130, r: 165, sol: "dalle", amb: 0.55 },
   { id: "porte", nom: "Porte de Cendre", x: 1720, y: 720, r: 95, sol: "dalle", amb: 0.6 },
+  { id: "trone", nom: "Trône Cendré", x: 1780, y: 300, r: 225, sol: "marbre", amb: 0.5 },
+];
+const Z = Object.fromEntries(ZONES.map((z) => [z.id, z]));
+
