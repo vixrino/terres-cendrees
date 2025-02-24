@@ -44,3 +44,7 @@ import * as bat from "../lib/pixelfx/fx/critters/bat.js";
 import * as snow from "../lib/pixelfx/fx/weather/snow.js";
 import * as levelUp from "../lib/pixelfx/fx/ui/level-up.js";
 
+export const MODS = {
+  swordSlash, doubleSlash, spinSlash, thrust, heavyCleave, hammerSmash, scytheReap, spearSweep,
+  fireball, flamePillar, meteor, torch, brazier, frostNova, frozen, stunned, burning,
+  blinkIn, blinkOut, runeCircle, hitSpark, critHit, groundSlam, bluntHit, plasmaExplosion, implosion,
