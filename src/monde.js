@@ -15,3 +15,8 @@ export const ZONES = [
 ];
 const Z = Object.fromEntries(ZONES.map((z) => [z.id, z]));
 
+export const COULOIRS = [
+  ["chapelle", "champ"], ["champ", "ruines"], ["champ", "bois"], ["champ", "crypte"],
+  ["ruines", "crypte"], ["bois", "cour"], ["cour", "porte"], ["porte", "trone"],
+];
+
