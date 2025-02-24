@@ -34,3 +34,7 @@ import * as sunburst from "../lib/pixelfx/fx/holy/sunburst.js";
 import * as holyPillar from "../lib/pixelfx/fx/holy/holy-pillar.js";
 import * as earthSpike from "../lib/pixelfx/fx/nature/earth-spike.js";
 import * as soulRise from "../lib/pixelfx/fx/spawn/soul-rise.js";
+import * as poof from "../lib/pixelfx/fx/spawn/poof.js";
+import * as lootBeam from "../lib/pixelfx/fx/pickups/loot-beam.js";
+import * as collectBurst from "../lib/pixelfx/fx/pickups/collect-burst.js";
+import * as chestOpen from "../lib/pixelfx/fx/pickups/chest-open.js";
