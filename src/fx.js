@@ -54,3 +54,7 @@ export const MODS = {
 
 export { PAL };
 
+export const COULEURS = {
+  feu: PAL.fire,
+  ombre: PAL.shadow,
+  sang: PAL.blood,
