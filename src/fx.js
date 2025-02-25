@@ -48,3 +48,9 @@ export const MODS = {
   swordSlash, doubleSlash, spinSlash, thrust, heavyCleave, hammerSmash, scytheReap, spearSweep,
   fireball, flamePillar, meteor, torch, brazier, frostNova, frozen, stunned, burning,
   blinkIn, blinkOut, runeCircle, hitSpark, critHit, groundSlam, bluntHit, plasmaExplosion, implosion,
+  darkExplosion, graspingHands, shadowFlames, heal, sunburst, holyPillar, earthSpike, soulRise, poof,
+  lootBeam, collectBurst, chestOpen, flyingSkull, wisp, bat, snow, levelUp,
+};
+
+export { PAL };
+
