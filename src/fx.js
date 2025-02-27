@@ -70,3 +70,7 @@ export const COULEURS = {
 export const effets = [];
 
 export function fx(nom, o = {}) {
+  for (const k in o) if (o[k] === undefined) delete o[k];
+  const e = createFx(MODS[nom], o);
+  e.nom = nom;
+  e.suit = o.suit || null;
