@@ -15,3 +15,7 @@ export const PALS = {
   heros: palette({ A: "#d8c7a4", B: "#a8946e", C: "#76664e", D: "#4c4034", E: "#7a2a2e", F: "#561c22", G: "#3a1218", J: "#24161a", m: "#ffd84a", k: "#0c080c" }),
   soldat: palette({ A: "#a7ab92", B: "#7d8169", C: "#585b48", D: "#3b3d31", E: "#5f4c3a", F: "#44372b", G: "#2e251e", J: "#221c18", m: "#c94a32" }),
   lancier: palette({ A: "#c79a76", B: "#9a6f52", C: "#6c4a38", D: "#463024", E: "#3e4a5a", F: "#2c3542", G: "#1e242e", J: "#18161c", m: "#e8c060" }),
+  faucheur: palette({ A: "#8c7cae", B: "#665888", C: "#463c62", D: "#2c2642", E: "#241e36", F: "#1a1628", G: "#100e1a", J: "#0c0a14", m: "#9ff4ff" }),
+  chevalier: palette({ A: "#6c6c7a", B: "#4a4a58", C: "#32323e", D: "#22222a", E: "#521c1c", F: "#3a1414", G: "#260c0c", J: "#16121a", m: "#ff3a24" }),
+  varric: palette({ A: "#f0d48a", B: "#c4a258", C: "#8e7038", D: "#5c4624", E: "#2e4a6a", F: "#203650", G: "#162438", J: "#14141c", m: "#ffffff" }),
+  malkhar: palette({ A: "#8a7a72", B: "#5c504c", C: "#3c3434", D: "#262020", E: "#a8380e", F: "#70200a", G: "#481406", J: "#1a1212", m: "#ffb43a", k: "#060406" }),
