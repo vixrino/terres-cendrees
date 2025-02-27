@@ -58,3 +58,7 @@ export const COULEURS = {
   feu: PAL.fire,
   ombre: PAL.shadow,
   sang: PAL.blood,
+  or: PAL.gold,
+  soin: PAL.heal,
+  glace: PAL.ice,
+  arcane: PAL.arcane,
