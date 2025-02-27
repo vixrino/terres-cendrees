@@ -62,3 +62,7 @@ export const COULEURS = {
   soin: PAL.heal,
   glace: PAL.ice,
   arcane: PAL.arcane,
+  cendre: ["#1a1418", "#2c2428", "#463a3c", "#655652", "#8a7a70", "#b4a294", "#d8c8b8"],
+  braise: PAL.ember,
+};
+
