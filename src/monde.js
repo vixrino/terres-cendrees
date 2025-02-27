@@ -20,3 +20,12 @@ export const COULOIRS = [
   ["ruines", "crypte"], ["bois", "cour"], ["cour", "porte"], ["porte", "trone"],
 ];
 
+export const sol = new Uint8Array(GW * GH);
+export const bg = new Uint32Array(LARG * HAUT);
+export const decors = [];
+export const obstacles = [];
+export const lumieres = [];
+export const portes = [];
+export const graces = [];
+export const coffres = [];
+
