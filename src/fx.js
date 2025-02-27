@@ -66,3 +66,7 @@ export const COULEURS = {
   braise: PAL.ember,
 };
 
+// liste des effets en cours
+export const effets = [];
+
+export function fx(nom, o = {}) {
