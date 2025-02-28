@@ -63,3 +63,9 @@ function creuse() {
     }
 }
 
+export function estSol(x, y) {
+  const gx = Math.floor(x / CASE), gy = Math.floor(y / CASE);
+  if (gx < 0 || gy < 0 || gx >= GW || gy >= GH) return false;
+  return sol[gy * GW + gx] === 1;
+}
+
