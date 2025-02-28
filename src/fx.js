@@ -74,3 +74,7 @@ export function fx(nom, o = {}) {
   const e = createFx(MODS[nom], o);
   e.nom = nom;
   e.suit = o.suit || null;
+  effets.push(e);
+  return e;
+}
+
