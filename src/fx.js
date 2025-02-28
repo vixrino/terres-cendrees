@@ -91,3 +91,7 @@ export function majEffets(dt) {
   }
 }
 
+export function dessineEffets(frame, couche) {
+  for (const e of effets) e.draw(frame, couche);
+}
+
