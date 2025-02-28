@@ -87,3 +87,7 @@ export function majEffets(dt) {
       if (e.suit.mort && !e.meta.loop) e.suit = null;
     }
     e.update(dt);
+    if (e.done()) effets.splice(i, 1);
+  }
+}
+
