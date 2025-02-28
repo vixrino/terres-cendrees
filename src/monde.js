@@ -44,3 +44,12 @@ export function zoneA(x, y) {
   return bd < 1.15 ? best : null;
 }
 
+function creuse() {
+  for (let gy = 0; gy < GH; gy++)
+    for (let gx = 0; gx < GW; gx++) {
+      const x = gx * CASE + 4, y = gy * CASE + 4;
+      let f = 0;
+      for (const z of ZONES) {
+        const n = fbm(x / 90, y / 90, 7, 3);
+        if (Math.hypot(x - z.x, (y - z.y) * 1.08) < z.r * (0.92 + 0.22 * n)) f = 1;
+      }
