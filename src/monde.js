@@ -53,3 +53,13 @@ function creuse() {
         const n = fbm(x / 90, y / 90, 7, 3);
         if (Math.hypot(x - z.x, (y - z.y) * 1.08) < z.r * (0.92 + 0.22 * n)) f = 1;
       }
+      for (const [a, b] of COULOIRS) {
+        const A = Z[a], B = Z[b];
+        const n = noise2(x / 60, y / 60, 3);
+        if (distSeg(x, y, A.x, A.y, B.x, B.y) < 34 + 12 * n) f = 1;
+      }
+      if (x < 40 || y < 60 || x > LARG - 40 || y > HAUT - 40) f = 0;
+      sol[gy * GW + gx] = f;
+    }
+}
+
