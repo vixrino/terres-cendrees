@@ -35,3 +35,12 @@ function distSeg(px, py, ax, ay, bx, by) {
   return Math.hypot(px - (ax + dx * t), py - (ay + dy * t));
 }
 
+export function zoneA(x, y) {
+  let best = null, bd = 1e9;
+  for (const z of ZONES) {
+    const d = Math.hypot(x - z.x, y - z.y) / z.r;
+    if (d < bd) { bd = d; best = z; }
+  }
+  return bd < 1.15 ? best : null;
+}
+
