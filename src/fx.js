@@ -78,3 +78,12 @@ export function fx(nom, o = {}) {
   return e;
 }
 
+export function majEffets(dt) {
+  for (let i = effets.length - 1; i >= 0; i--) {
+    const e = effets[i];
+    if (e.suit) {
+      e.options.x = e.suit.x + (e.dx || 0);
+      e.options.y = e.suit.y + (e.dy || 0);
+      if (e.suit.mort && !e.meta.loop) e.suit = null;
+    }
+    e.update(dt);
