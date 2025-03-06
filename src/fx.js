@@ -95,3 +95,6 @@ export function dessineEffets(frame, couche) {
   for (const e of effets) e.draw(frame, couche);
 }
 
+export function viderEffets() {
+  effets.length = 0;
+}
