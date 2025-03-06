@@ -79,3 +79,6 @@ export function libre(x, y, r) {
     if (!p.fermee) continue;
     if (distSeg(x, y, p.ax, p.ay, p.bx, p.by) < r + 4) return false;
   }
+  return true;
+}
+
