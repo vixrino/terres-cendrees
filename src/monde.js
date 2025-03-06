@@ -75,3 +75,7 @@ export function libre(x, y, r) {
     const dx = x - o.x, dy = (y - o.y) * 1.6;
     if (dx * dx + dy * dy < (r + o.r) * (r + o.r)) return false;
   }
+  for (const p of portes) {
+    if (!p.fermee) continue;
+    if (distSeg(x, y, p.ax, p.ay, p.bx, p.by) < r + 4) return false;
+  }
