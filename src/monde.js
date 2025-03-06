@@ -69,3 +69,9 @@ export function estSol(x, y) {
   return sol[gy * GW + gx] === 1;
 }
 
+export function libre(x, y, r) {
+  if (!estSol(x, y) || !estSol(x - r, y) || !estSol(x + r, y) || !estSol(x, y - r * 0.6) || !estSol(x, y + r * 0.6)) return false;
+  for (const o of obstacles) {
+    const dx = x - o.x, dy = (y - o.y) * 1.6;
+    if (dx * dx + dy * dy < (r + o.r) * (r + o.r)) return false;
+  }
