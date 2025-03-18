@@ -82,3 +82,11 @@ export function libre(x, y, r) {
   return true;
 }
 
+export function deplace(e, dx, dy) {
+  const r = e.rayon || 6;
+  let bouge = false;
+  if (libre(e.x + dx, e.y, r)) { e.x += dx; bouge = true; }
+  if (libre(e.x, e.y + dy, r)) { e.y += dy; bouge = true; }
+  return bouge;
+}
+
