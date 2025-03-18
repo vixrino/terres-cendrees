@@ -19,3 +19,8 @@ export const PALS = {
   chevalier: palette({ A: "#6c6c7a", B: "#4a4a58", C: "#32323e", D: "#22222a", E: "#521c1c", F: "#3a1414", G: "#260c0c", J: "#16121a", m: "#ff3a24" }),
   varric: palette({ A: "#f0d48a", B: "#c4a258", C: "#8e7038", D: "#5c4624", E: "#2e4a6a", F: "#203650", G: "#162438", J: "#14141c", m: "#ffffff" }),
   malkhar: palette({ A: "#8a7a72", B: "#5c504c", C: "#3c3434", D: "#262020", E: "#a8380e", F: "#70200a", G: "#481406", J: "#1a1212", m: "#ffb43a", k: "#060406" }),
+  pierre: palette({ A: "#9a96a8", B: "#77738a", C: "#57536a", D: "#3c3a4c", E: "#4a4658", F: "#36344a", G: "#26243a", J: "#1c1a2a", m: "#ffd84a" }),
+};
+
+const BLANC = hex("#ffffff") >>> 0;
+
