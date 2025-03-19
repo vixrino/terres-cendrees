@@ -90,3 +90,12 @@ export function deplace(e, dx, dy) {
   return bouge;
 }
 
+// ligne de vue simple
+export function voit(ax, ay, bx, by) {
+  const d = Math.hypot(bx - ax, by - ay), n = Math.ceil(d / 6);
+  for (let i = 1; i < n; i++) {
+    if (!estSol(ax + ((bx - ax) * i) / n, ay + ((by - ay) * i) / n)) return false;
+  }
+  return true;
+}
+
