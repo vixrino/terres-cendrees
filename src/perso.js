@@ -24,3 +24,7 @@ export const PALS = {
 
 const BLANC = hex("#ffffff") >>> 0;
 
+// dessine une pose du squelette pixelfx dans la frame, pieds en (x, y) monde
+export function dessinePerso(frame, pose, x, y, o = {}) {
+  const r = posed(pose);
+  const k = o.echelle || 1;
