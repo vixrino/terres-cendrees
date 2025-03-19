@@ -99,3 +99,10 @@ export function voit(ax, ay, bx, by) {
   return true;
 }
 
+// -------- couleurs du sol
+const rgb = (r, g, b) => ((255 << 24) | (b << 16) | (g << 8) | r) >>> 0;
+const R_ = (c) => c & 255, G_ = (c) => (c >>> 8) & 255, B_ = (c) => (c >>> 16) & 255;
+function mul(c, k, tr = 1, tg = 1, tb = 1) {
+  return rgb(Math.min(255, R_(c) * k * tr) | 0, Math.min(255, G_(c) * k * tg) | 0, Math.min(255, B_(c) * k * tb) | 0);
+}
+
