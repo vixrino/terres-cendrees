@@ -110,3 +110,9 @@ const TEINTES = {
   cendre: [hex("#2e2629"), hex("#3a3034"), hex("#463b3d"), hex("#55494a")],
   dalle: [hex("#2a2832"), hex("#35323e"), hex("#403c4a"), hex("#4d4858")],
   herbe: [hex("#232a1e"), hex("#2c3424"), hex("#363f2b"), hex("#434c33")],
+  marbre: [hex("#2e2a36"), hex("#3c3646"), hex("#4a4456"), hex("#5c5468")],
+  chemin: [hex("#2c241f"), hex("#372d26"), hex("#43372e"), hex("#504236")],
+};
+const MUR_HAUT = [hex("#0b090e"), hex("#110e15"), hex("#17131c")];
+const MUR_FACE = [hex("#1c1720"), hex("#261f2b"), hex("#302736"), hex("#3a3042")];
+
