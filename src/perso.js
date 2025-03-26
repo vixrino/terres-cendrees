@@ -28,3 +28,7 @@ const BLANC = hex("#ffffff") >>> 0;
 export function dessinePerso(frame, pose, x, y, o = {}) {
   const r = posed(pose);
   const k = o.echelle || 1;
+  const flip = !!o.flip;
+  const pal = o.pal;
+  const W = frame.w, H = frame.h, C = frame.color;
+  const rx = Math.round(pose.x || 0), ry = Math.round(pose.y || 0);
