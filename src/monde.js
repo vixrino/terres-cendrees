@@ -106,3 +106,7 @@ function mul(c, k, tr = 1, tg = 1, tb = 1) {
   return rgb(Math.min(255, R_(c) * k * tr) | 0, Math.min(255, G_(c) * k * tg) | 0, Math.min(255, B_(c) * k * tb) | 0);
 }
 
+const TEINTES = {
+  cendre: [hex("#2e2629"), hex("#3a3034"), hex("#463b3d"), hex("#55494a")],
+  dalle: [hex("#2a2832"), hex("#35323e"), hex("#403c4a"), hex("#4d4858")],
+  herbe: [hex("#232a1e"), hex("#2c3424"), hex("#363f2b"), hex("#434c33")],
