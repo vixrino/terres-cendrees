@@ -116,3 +116,12 @@ const TEINTES = {
 const MUR_HAUT = [hex("#0b090e"), hex("#110e15"), hex("#17131c")];
 const MUR_FACE = [hex("#1c1720"), hex("#261f2b"), hex("#302736"), hex("#3a3042")];
 
+function solAt(x, y) {
+  let best = null, bd = 1e9;
+  for (const z of ZONES) {
+    const d = Math.hypot(x - z.x, y - z.y) / z.r;
+    if (d < bd) { bd = d; best = z; }
+  }
+  return bd < 1.0 ? best.sol : "chemin";
+}
+
