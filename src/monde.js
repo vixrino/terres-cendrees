@@ -129,3 +129,12 @@ function pixelSol(x, y, type) {
   const T = TEINTES[type];
   const n = fbm(x / 40, y / 40, 11, 2) * 0.6 + rand(x, y, 5) * 0.5;
   let i = Math.max(0, Math.min(3, Math.floor((n + 0.5) * 2.2)));
+  if (type === "dalle" || type === "marbre") {
+    const tx = Math.floor(x / 16), ty = Math.floor(y / 12);
+    const decal = ty & 1 ? 8 : 0;
+    const bx = (x + decal) % 16, by = y % 12;
+    const v = rand(Math.floor((x + decal) / 16), ty, 9);
+    i = Math.max(0, Math.min(3, Math.floor(v * 2.6 + rand(x, y, 3) * 0.7)));
+    if (bx === 0 || by === 0) i = 0;
+    else if (bx === 1 || by === 1) i = Math.min(3, i + 1);
+    if (v < 0.12 && fbm(x / 6, y / 6, tx, 2) > 0.1) i = 0;
