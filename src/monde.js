@@ -125,3 +125,7 @@ function solAt(x, y) {
   return bd < 1.0 ? best.sol : "chemin";
 }
 
+function pixelSol(x, y, type) {
+  const T = TEINTES[type];
+  const n = fbm(x / 40, y / 40, 11, 2) * 0.6 + rand(x, y, 5) * 0.5;
+  let i = Math.max(0, Math.min(3, Math.floor((n + 0.5) * 2.2)));
