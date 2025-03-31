@@ -32,3 +32,12 @@ export function dessinePerso(frame, pose, x, y, o = {}) {
   const pal = o.pal;
   const W = frame.w, H = frame.h, C = frame.color;
   const rx = Math.round(pose.x || 0), ry = Math.round(pose.y || 0);
+  const bx = Math.round(x) - frame.ox, by = Math.round(y) - frame.oy;
+  const a = o.a ?? 1;
+  for (let i = 0; i < r.n; i++) {
+    let lx = r.xs[i] + rx;
+    if (flip) lx = -lx - 1;
+    const ly = r.ys[i] + ry;
+    let c = r.color[i] >>> 0;
+    if (o.teinte) c = o.teinte;
+    else if (pal && pal.has(c)) c = pal.get(c);
