@@ -138,3 +138,8 @@ function pixelSol(x, y, type) {
     if (bx === 0 || by === 0) i = 0;
     else if (bx === 1 || by === 1) i = Math.min(3, i + 1);
     if (v < 0.12 && fbm(x / 6, y / 6, tx, 2) > 0.1) i = 0;
+  } else if (type === "cendre") {
+    if (rand(x, y, 77) > 0.985) i = 3;
+    const fis = Math.abs(fbm(x / 30, y / 30, 21, 3));
+    if (fis < 0.02) i = 0;
+  } else if (type === "herbe") {
