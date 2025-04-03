@@ -147,3 +147,6 @@ function pixelSol(x, y, type) {
   } else if (type === "chemin") {
     if (rand(x, y, 8) > 0.97) i = 3;
   }
+  return T[i];
+}
+
