@@ -6,3 +6,7 @@ export const jeu = {
   gel: 0,
   joueur: null,
   ennemis: [],
+  projectiles: [],
+  alertes: [],
+  textes: [],
+  boss: null,
