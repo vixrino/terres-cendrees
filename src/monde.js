@@ -143,3 +143,7 @@ function pixelSol(x, y, type) {
     const fis = Math.abs(fbm(x / 30, y / 30, 21, 3));
     if (fis < 0.02) i = 0;
   } else if (type === "herbe") {
+    if (rand(x >> 1, y, 6) > 0.93) i = 3;
+  } else if (type === "chemin") {
+    if (rand(x, y, 8) > 0.97) i = 3;
+  }
