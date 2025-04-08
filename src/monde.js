@@ -157,3 +157,7 @@ function solPres(gx, gy, d) {
   return 0;
 }
 
+function dessineSol() {
+  const types = new Array(GW * GH);
+  for (let gy = 0; gy < GH; gy++) for (let gx = 0; gx < GW; gx++) types[gy * GW + gx] = solAt(gx * CASE + 4, gy * CASE + 4);
+  for (let y = 0; y < HAUT; y++) {
