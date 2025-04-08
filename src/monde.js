@@ -150,3 +150,10 @@ function pixelSol(x, y, type) {
   return T[i];
 }
 
+function solPres(gx, gy, d) {
+  for (let k = 1; k <= d; k++) {
+    if (gy + k < GH && sol[(gy + k) * GW + gx]) return k;
+  }
+  return 0;
+}
+
