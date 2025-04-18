@@ -170,3 +170,12 @@ function dessineSol() {
         // ombre au pied des murs
         const up = gy > 0 && !sol[(gy - 1) * GW + gx];
         if (up && y % CASE < 4) c = mul(c, 0.62);
+      } else {
+        // face du mur visible si sol juste en dessous
+        const k = solPres(gx, gy, 3);
+        if (k) {
+          const ly = (k - 1) * CASE + (CASE - 1 - (y % CASE));
+          const t = 1 - ly / (3 * CASE);
+          let i = Math.floor(t * 3.2);
+          if (rand(x >> 2, gy, 4) > 0.8) i = Math.max(0, i - 1);
+          if ((x + Math.floor(y / 6) * 5) % 11 === 0) i = Math.max(0, i - 1);
