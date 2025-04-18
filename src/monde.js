@@ -179,3 +179,12 @@ function dessineSol() {
           let i = Math.floor(t * 3.2);
           if (rand(x >> 2, gy, 4) > 0.8) i = Math.max(0, i - 1);
           if ((x + Math.floor(y / 6) * 5) % 11 === 0) i = Math.max(0, i - 1);
+          c = MUR_FACE[Math.max(0, Math.min(3, i))];
+          if (ly > 3 * CASE - 2) c = hex("#4a3e52");
+        } else {
+          const n = fbm(x / 20, y / 20, 33, 2);
+          c = MUR_HAUT[n > 0.15 ? 2 : n > -0.15 ? 1 : 0];
+          if (rand(x, y, 13) > 0.996) c = hex("#2a2230");
+        }
+      }
+      bg[y * LARG + x] = c;
