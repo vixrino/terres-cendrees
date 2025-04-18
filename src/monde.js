@@ -161,3 +161,12 @@ function dessineSol() {
   const types = new Array(GW * GH);
   for (let gy = 0; gy < GH; gy++) for (let gx = 0; gx < GW; gx++) types[gy * GW + gx] = solAt(gx * CASE + 4, gy * CASE + 4);
   for (let y = 0; y < HAUT; y++) {
+    const gy = Math.floor(y / CASE);
+    for (let x = 0; x < LARG; x++) {
+      const gx = Math.floor(x / CASE);
+      let c;
+      if (sol[gy * GW + gx]) {
+        c = pixelSol(x, y, types[gy * GW + gx]);
+        // ombre au pied des murs
+        const up = gy > 0 && !sol[(gy - 1) * GW + gx];
+        if (up && y % CASE < 4) c = mul(c, 0.62);
