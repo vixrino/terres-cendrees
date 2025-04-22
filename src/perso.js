@@ -51,3 +51,7 @@ export function dessinePerso(frame, pose, x, y, o = {}) {
   }
 }
 
+export function teinteBlanc() {
+  return BLANC;
+}
+
