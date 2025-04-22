@@ -192,3 +192,7 @@ function dessineSol() {
   }
 }
 
+// un faux "frame" sur le fond pour utiliser le painter pixelfx
+const fondFrame = { w: LARG, h: HAUT, ox: 0, oy: 0, color: bg, light: new Uint32Array(LARG * HAUT) };
+
+function peintDecorsSol(rng) {
