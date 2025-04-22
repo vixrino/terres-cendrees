@@ -188,3 +188,7 @@ function dessineSol() {
         }
       }
       bg[y * LARG + x] = c;
+    }
+  }
+}
+
