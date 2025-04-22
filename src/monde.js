@@ -196,3 +196,12 @@ function dessineSol() {
 const fondFrame = { w: LARG, h: HAUT, ox: 0, oy: 0, color: bg, light: new Uint32Array(LARG * HAUT) };
 
 function peintDecorsSol(rng) {
+  const p = painterFor(fondFrame);
+  const os = hex("#cfc6b4"), osD = hex("#8e8676"), sang = hex("#3e1418"), herbe = hex("#4d5a36"), herbeD = hex("#3a4628");
+  for (let i = 0; i < 2600; i++) {
+    const x = rng.range(40, LARG - 40), y = rng.range(60, HAUT - 40);
+    if (!estSol(x, y) || !estSol(x + 8, y + 4)) continue;
+    const z = solAt(x, y), r = rng.next();
+    p.reset();
+    if (z === "herbe" || (z === "chemin" && r < 0.3)) {
+      for (let k = 0; k < 4; k++) p.line(x + k * 2, y, x + k * 2 + rng.range(-2, 2), y - rng.range(3, 7), k & 1 ? herbe : herbeD);
