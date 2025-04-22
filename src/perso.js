@@ -55,3 +55,7 @@ export function teinteBlanc() {
   return BLANC;
 }
 
+// ombre au sol : ecrit du noir transparent dans la frame
+export function ombre(frame, x, y, rx, ry = rx * 0.4) {
+  const W = frame.w, H = frame.h, C = frame.color;
+  const cx = Math.round(x) - frame.ox, cy = Math.round(y) - frame.oy;
