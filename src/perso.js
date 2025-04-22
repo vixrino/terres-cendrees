@@ -41,3 +41,13 @@ export function dessinePerso(frame, pose, x, y, o = {}) {
     let c = r.color[i] >>> 0;
     if (o.teinte) c = o.teinte;
     else if (pal && pal.has(c)) c = pal.get(c);
+    for (let j = 0; j < k; j++)
+      for (let q = 0; q < k; q++) {
+        const px = bx + lx * k + q, py = by + ly * k + j;
+        if (px < 0 || py < 0 || px >= W || py >= H) continue;
+        if (a < 1 && ((px * 3 + py * 5) % 8) / 8 >= a) continue;
+        C[py * W + px] = c;
+      }
+  }
+}
+
