@@ -205,3 +205,12 @@ function peintDecorsSol(rng) {
     p.reset();
     if (z === "herbe" || (z === "chemin" && r < 0.3)) {
       for (let k = 0; k < 4; k++) p.line(x + k * 2, y, x + k * 2 + rng.range(-2, 2), y - rng.range(3, 7), k & 1 ? herbe : herbeD);
+    } else if (r < 0.07) {
+      // crane
+      p.rect(x, y, 5, 4, os); p.rect(x + 1, y + 4, 3, 1, osD); p.dot(x + 1, y + 1, hex("#1a1418")); p.dot(x + 3, y + 1, hex("#1a1418"));
+    } else if (r < 0.2) {
+      p.line(x, y, x + rng.range(4, 9), y + rng.range(-2, 2), os); p.dot(x - 1, y, osD);
+    } else if (r < 0.26 && z !== "marbre") {
+      p.ellipse(x, y, rng.range(4, 9), rng.range(2, 4), sang, 0.6);
+    } else if (r < 0.5) {
+      const c = hex("#5a5060");
