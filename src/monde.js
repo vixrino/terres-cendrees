@@ -223,3 +223,7 @@ function peintDecorsSol(rng) {
   p.reset();
   p.ring(t.x, t.y + 20, 120, 2, or); p.ring(t.x, t.y + 20, 100, 1, orC, 0.7);
   p.ring(t.x, t.y + 20, 60, 1, or);
+  for (let k = 0; k < 12; k++) {
+    const a = (k / 12) * Math.PI * 2;
+    p.line(t.x + Math.cos(a) * 60, t.y + 20 + Math.sin(a) * 60, t.x + Math.cos(a) * 100, t.y + 20 + Math.sin(a) * 100, or, 0.8);
+  }
