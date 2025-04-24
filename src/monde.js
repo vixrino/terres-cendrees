@@ -214,3 +214,8 @@ function peintDecorsSol(rng) {
       p.ellipse(x, y, rng.range(4, 9), rng.range(2, 4), sang, 0.6);
     } else if (r < 0.5) {
       const c = hex("#5a5060");
+      p.rect(x, y, 2, 2, c); p.dot(x + 2, y + 1, hex("#3a3442")); p.dot(x - 3, y + 2, c);
+    }
+  }
+  // cercle runique dans l'arene du boss
+  const t = Z.trone;
