@@ -219,3 +219,7 @@ function peintDecorsSol(rng) {
   }
   // cercle runique dans l'arene du boss
   const t = Z.trone;
+  const or = hex("#8a6a2a"), orC = hex("#c49a3a");
+  p.reset();
+  p.ring(t.x, t.y + 20, 120, 2, or); p.ring(t.x, t.y + 20, 100, 1, orC, 0.7);
+  p.ring(t.x, t.y + 20, 60, 1, or);
