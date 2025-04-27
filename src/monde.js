@@ -241,3 +241,12 @@ function bake(w, h, draw) {
   return { w, h, data: f.color };
 }
 
+const SPR = {};
+function prepareSprites() {
+  const ecorce = hex("#2a2024"), ecorceC = hex("#3e3236"), ecorceL = hex("#54464a"), noir = hex("#0e0a10");
+  SPR.arbres = [0, 1, 2].map((s) =>
+    bake(64, 80, (p) => {
+      const r = new Rng(40 + s);
+      const branche = (x, y, a, l, w, d) => {
+        const x2 = x + Math.cos(a) * l, y2 = y + Math.sin(a) * l;
+        for (let k = -w; k <= w; k++) p.line(x + k, y, x2 + k * 0.5, y2, k < 0 ? ecorceL : k > 0 ? ecorce : ecorceC);
