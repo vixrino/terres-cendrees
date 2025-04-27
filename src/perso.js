@@ -69,3 +69,11 @@ export function ombre(frame, x, y, rx, ry = rx * 0.4) {
     }
 }
 
+export const ARMES = {
+  epee: { ...READY, weapon: "sword", fx: 12, fy: -21, sa: -0.85 },
+  lance: { ...READY, weapon: "spear", sa: -1.42, fx: 11, fy: -21, bx: 7, by: -16 },
+  faux: { ...READY, weapon: "scythe", x: 2, sa: -1.5, fx: 11, fy: -22, bx: 7, by: -16 },
+  marteau: { ...READY, weapon: "hammer", two: true, sa: 0.62, fx: 11, fy: -21, crouch: 3 },
+  espadon: { ...READY, weapon: "greatsword", two: true, sa: -1, fx: 11, fy: -21 },
+};
+
