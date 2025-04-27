@@ -227,3 +227,9 @@ function peintDecorsSol(rng) {
     const a = (k / 12) * Math.PI * 2;
     p.line(t.x + Math.cos(a) * 60, t.y + 20 + Math.sin(a) * 60, t.x + Math.cos(a) * 100, t.y + 20 + Math.sin(a) * 100, or, 0.8);
   }
+  // cour : grand blason
+  const c = Z.cour;
+  p.ring(c.x, c.y, 70, 1, hex("#5a5468"));
+  p.ring(c.x, c.y, 90, 2, hex("#24202c"));
+}
+
