@@ -233,3 +233,11 @@ function peintDecorsSol(rng) {
   p.ring(c.x, c.y, 90, 2, hex("#24202c"));
 }
 
+// ------- sprites hauts (tries par y)
+function bake(w, h, draw) {
+  const f = createFrame(w, h);
+  const p = painterFor(f);
+  draw(p, w, h);
+  return { w, h, data: f.color };
+}
+
