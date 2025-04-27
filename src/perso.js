@@ -59,3 +59,13 @@ export function teinteBlanc() {
 export function ombre(frame, x, y, rx, ry = rx * 0.4) {
   const W = frame.w, H = frame.h, C = frame.color;
   const cx = Math.round(x) - frame.ox, cy = Math.round(y) - frame.oy;
+  for (let dy = -Math.ceil(ry); dy <= ry; dy++)
+    for (let dx = -Math.ceil(rx); dx <= rx; dx++) {
+      if ((dx * dx) / (rx * rx) + (dy * dy) / (ry * ry) > 1) continue;
+      const px = cx + dx, py = cy + dy;
+      if (px < 0 || py < 0 || px >= W || py >= H) continue;
+      const i = py * W + px;
+      if (C[i] === 0) C[i] = (120 << 24) >>> 0;
+    }
+}
+
