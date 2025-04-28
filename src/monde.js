@@ -259,3 +259,8 @@ function prepareSprites() {
       branche(32, 78, -Math.PI / 2 + r.range(-0.15, 0.15), 26, 2, 4);
       if (s === 1) {
         // un pendu
+        p.line(44, 22, 44, 34, hex("#6a5a48"));
+        p.rect(42, 34, 4, 4, hex("#8a7a6a")); p.rect(41, 38, 6, 9, hex("#3a3036")); p.rect(42, 47, 1, 6, hex("#3a3036")); p.rect(45, 47, 1, 6, hex("#3a3036"));
+      }
+    }),
+  );
