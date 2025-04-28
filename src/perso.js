@@ -77,3 +77,12 @@ export const ARMES = {
   espadon: { ...READY, weapon: "greatsword", two: true, sa: -1, fx: 11, fy: -21 },
 };
 
+export function marche(base, ph, amp = 1) {
+  const s = Math.sin(ph), c = Math.cos(ph);
+  return {
+    ...base,
+    ffx: (base.ffx ?? 7) + 5 * s * amp,
+    fbx: (base.fbx ?? -7) - 5 * s * amp,
+    ffy: -4 - 3 * Math.max(0, c) * amp,
+    fby: -4 - 3 * Math.max(0, -c) * amp,
+    bx: (base.bx ?? 9) - 3 * s * amp,
