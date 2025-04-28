@@ -250,3 +250,12 @@ function prepareSprites() {
       const branche = (x, y, a, l, w, d) => {
         const x2 = x + Math.cos(a) * l, y2 = y + Math.sin(a) * l;
         for (let k = -w; k <= w; k++) p.line(x + k, y, x2 + k * 0.5, y2, k < 0 ? ecorceL : k > 0 ? ecorce : ecorceC);
+        if (d > 0) {
+          branche(x2, y2, a - r.range(0.3, 0.7), l * r.range(0.6, 0.8), Math.max(0, w - 1), d - 1);
+          if (r.chance(0.8)) branche(x2, y2, a + r.range(0.3, 0.7), l * r.range(0.55, 0.75), Math.max(0, w - 1), d - 1);
+        }
+      };
+      p.ellipse(32, 78, 10, 2, noir);
+      branche(32, 78, -Math.PI / 2 + r.range(-0.15, 0.15), 26, 2, 4);
+      if (s === 1) {
+        // un pendu
