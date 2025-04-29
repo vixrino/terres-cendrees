@@ -273,3 +273,11 @@ function prepareSprites() {
       p.rect(5, top, 3, h, pierre[3]); p.rect(16, top, 3, h, pierre[1]);
       for (let k = 0; k < 3; k++) p.rect(9 + k * 3, top + 3, 1, h - 6, pierre[1]);
       p.rect(3, 58, 18, 4, pierre[1]); p.rect(3, 58, 18, 1, pierre[3]);
+      if (s) {
+        for (let k = 0; k < 14; k += 2) p.rect(5 + k, top - (k % 4 ? 2 : 0), 2, 3, pierre[3]);
+      } else {
+        p.rect(3, top - 4, 18, 5, pierre[3]); p.rect(3, top + 1, 18, 1, pierre[1]);
+        p.line(8, top + 14, 11, top + 22, pierre[0]); p.line(11, top + 22, 9, top + 30, pierre[0]);
+      }
+    }),
+  );
