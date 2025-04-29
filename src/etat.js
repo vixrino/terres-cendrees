@@ -10,3 +10,8 @@ export const jeu = {
   alertes: [],
   textes: [],
   boss: null,
+  tache: null,
+  zoneActuelle: null,
+  marqueur: null,
+  // progression sauvegardee
+  sauve: {
