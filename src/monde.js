@@ -286,3 +286,11 @@ function prepareSprites() {
     p.rect(3, 5, 10, 15, pierre[2]); p.rect(4, 3, 8, 2, pierre[2]); p.rect(3, 5, 2, 15, pierre[3]); p.rect(11, 5, 2, 15, pierre[1]);
     p.rect(7, 7, 2, 7, pierre[0]); p.rect(5, 9, 6, 2, pierre[0]);
   });
+  SPR.statue = bake(36, 72, (p) => {
+    p.ellipse(18, 69, 14, 3, hex("#0e0a10"));
+    p.rect(6, 56, 24, 13, pierre[1]); p.rect(6, 56, 24, 2, pierre[3]);
+    p.rect(13, 20, 10, 36, pierre[2]); p.rect(13, 20, 3, 36, pierre[3]);
+    p.rect(14, 10, 8, 10, pierre[3]); p.rect(15, 12, 2, 2, pierre[0]); p.rect(19, 12, 2, 2, pierre[0]);
+    p.line(24, 8, 24, 56, pierre[4]); p.rect(21, 26, 7, 2, pierre[3]);
+    p.rect(9, 22, 4, 18, pierre[2]); p.rect(23, 22, 4, 14, pierre[1]);
+  });
