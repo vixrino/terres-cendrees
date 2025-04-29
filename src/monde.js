@@ -264,3 +264,12 @@ function prepareSprites() {
       }
     }),
   );
+  const pierre = [hex("#24222c"), hex("#3a3746"), hex("#524e60"), hex("#6e6a7e"), hex("#8c88a0")];
+  SPR.piliers = [0, 1].map((s) =>
+    bake(24, 64, (p) => {
+      const h = s ? 30 : 54, top = 62 - h;
+      p.ellipse(12, 61, 10, 3, hex("#0e0a10"));
+      p.rect(5, top, 14, h, pierre[2]);
+      p.rect(5, top, 3, h, pierre[3]); p.rect(16, top, 3, h, pierre[1]);
+      for (let k = 0; k < 3; k++) p.rect(9 + k * 3, top + 3, 1, h - 6, pierre[1]);
+      p.rect(3, 58, 18, 4, pierre[1]); p.rect(3, 58, 18, 1, pierre[3]);
