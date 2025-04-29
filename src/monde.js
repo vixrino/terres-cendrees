@@ -281,3 +281,8 @@ function prepareSprites() {
       }
     }),
   );
+  SPR.tombe = bake(16, 22, (p) => {
+    p.ellipse(8, 20, 7, 2, hex("#0e0a10"));
+    p.rect(3, 5, 10, 15, pierre[2]); p.rect(4, 3, 8, 2, pierre[2]); p.rect(3, 5, 2, 15, pierre[3]); p.rect(11, 5, 2, 15, pierre[1]);
+    p.rect(7, 7, 2, 7, pierre[0]); p.rect(5, 9, 6, 2, pierre[0]);
+  });
