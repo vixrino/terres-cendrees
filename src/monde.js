@@ -316,3 +316,12 @@ function prochesCouloir(x, y) {
   return false;
 }
 
+function placeDecors(rng) {
+  const essais = { bois: ["arbre", 46], champ: ["tombe", 34], ruines: ["pilier", 18], crypte: ["pilier", 16], chapelle: ["pilier", 6], cour: ["pilier", 8], trone: ["pilier", 12], porte: ["pilier", 4] };
+  for (const z of ZONES) {
+    const [type, n] = essais[z.id];
+    let placed = 0;
+    for (let i = 0; i < n * 10 && placed < n; i++) {
+      const a = rng.range(0, Math.PI * 2), d = Math.sqrt(rng.next()) * z.r * 0.95;
+      const x = z.x + Math.cos(a) * d, y = z.y + Math.sin(a) * d;
+      if (d < (z.id === "trone" || z.id === "cour" ? 130 : 55)) continue;
