@@ -307,3 +307,12 @@ function ajouteDecor(type, x, y, r, spr) {
   if (r) obstacles.push({ x, y, r });
 }
 
+function prochesCouloir(x, y) {
+  for (const g of [...graces, ...coffres]) if (Math.hypot(x - g.x, y - g.y) < 45) return true;
+  for (const [a, b] of COULOIRS) {
+    const A = Z[a], B = Z[b];
+    if (distSeg(x, y, A.x, A.y, B.x, B.y) < 34) return true;
+  }
+  return false;
+}
+
