@@ -332,3 +332,9 @@ function placeDecors(rng) {
       placed++;
     }
   }
+  // arbres egares dans le champ
+  for (let i = 0; i < 40; i++) {
+    const z = Z.champ, a = rng.range(0, 6.28), d = rng.range(70, z.r);
+    const x = z.x + Math.cos(a) * d, y = z.y + Math.sin(a) * d;
+    if (libre(x, y, 14) && !prochesCouloir(x, y)) ajouteDecor("arbre", x, y, 6, SPR.arbres[rng.int(0, 2)]);
+  }
