@@ -302,3 +302,8 @@ function prepareSprites() {
   });
 }
 
+function ajouteDecor(type, x, y, r, spr) {
+  decors.push({ type, x, y, spr, mort: false });
+  if (r) obstacles.push({ x, y, r });
+}
+
