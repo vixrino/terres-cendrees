@@ -294,3 +294,11 @@ function prepareSprites() {
     p.line(24, 8, 24, 56, pierre[4]); p.rect(21, 26, 7, 2, pierre[3]);
     p.rect(9, 22, 4, 18, pierre[2]); p.rect(23, 22, 4, 14, pierre[1]);
   });
+  SPR.coffre = bake(20, 16, (p) => {
+    const b = hex("#5a3820"), bc = hex("#8a5a32"), o = hex("#ffd84a"), oD = hex("#b8862a");
+    p.ellipse(10, 14, 9, 2, hex("#0e0a10"));
+    p.rect(2, 4, 16, 10, b); p.rect(2, 4, 16, 3, bc); p.rect(2, 7, 16, 1, oD);
+    p.rect(2, 4, 1, 10, oD); p.rect(17, 4, 1, 10, oD); p.rect(9, 7, 2, 3, o);
+  });
+}
+
