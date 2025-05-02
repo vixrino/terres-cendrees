@@ -325,3 +325,10 @@ function placeDecors(rng) {
       const a = rng.range(0, Math.PI * 2), d = Math.sqrt(rng.next()) * z.r * 0.95;
       const x = z.x + Math.cos(a) * d, y = z.y + Math.sin(a) * d;
       if (d < (z.id === "trone" || z.id === "cour" ? 130 : 55)) continue;
+      if (!libre(x, y, 14) || prochesCouloir(x, y)) continue;
+      if (type === "arbre") ajouteDecor("arbre", x, y, 6, SPR.arbres[rng.int(0, 2)]);
+      else if (type === "tombe") ajouteDecor("tombe", x, y, 5, SPR.tombe);
+      else ajouteDecor("pilier", x, y, 8, SPR.piliers[rng.chance(0.6) ? 1 : 0]);
+      placed++;
+    }
+  }
