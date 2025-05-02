@@ -15,3 +15,12 @@ export const jeu = {
   marqueur: null,
   // progression sauvegardee
   sauve: {
+    grace: "chapelle",
+    graces: ["chapelle"],
+    zones: [],
+    bossMorts: [],
+    coffres: [],
+    ultime: false,
+    fiolesMax: 4,
+    bonusFp: 0,
+    morts: 0,
