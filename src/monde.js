@@ -338,3 +338,8 @@ function placeDecors(rng) {
     const x = z.x + Math.cos(a) * d, y = z.y + Math.sin(a) * d;
     if (libre(x, y, 14) && !prochesCouloir(x, y)) ajouteDecor("arbre", x, y, 6, SPR.arbres[rng.int(0, 2)]);
   }
+  ajouteDecor("statue", Z.chapelle.x, Z.chapelle.y - 70, 10, SPR.statue);
+  ajouteDecor("statue", Z.trone.x - 150, Z.trone.y - 110, 10, SPR.statue);
+  ajouteDecor("statue", Z.trone.x + 150, Z.trone.y - 110, 10, SPR.statue);
+}
+
