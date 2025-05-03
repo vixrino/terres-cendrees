@@ -343,3 +343,12 @@ function placeDecors(rng) {
   ajouteDecor("statue", Z.trone.x + 150, Z.trone.y - 110, 10, SPR.statue);
 }
 
+function porteEntre(a, b, dist, type) {
+  const A = Z[a], B = Z[b];
+  const dx = B.x - A.x, dy = B.y - A.y, l = Math.hypot(dx, dy);
+  const ux = dx / l, uy = dy / l;
+  const cx = B.x - ux * dist, cy = B.y - uy * dist;
+  const nx = -uy, ny = ux, w = 52;
+  portes.push({ type, ax: cx - nx * w, ay: cy - ny * w, bx: cx + nx * w, by: cy + ny * w, x: cx, y: cy, ux, uy, fermee: true, vers: b });
+}
+
