@@ -352,3 +352,7 @@ function porteEntre(a, b, dist, type) {
   portes.push({ type, ax: cx - nx * w, ay: cy - ny * w, bx: cx + nx * w, by: cy + ny * w, x: cx, y: cy, ux, uy, fermee: true, vers: b });
 }
 
+export function genereMonde() {
+  const rng = new Rng(1312);
+  creuse();
+  dessineSol();
