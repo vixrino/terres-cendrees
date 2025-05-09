@@ -95,3 +95,7 @@ export function respire(base, t) {
   return { ...base, crouch: (base.crouch ?? 3) + (Math.sin(t * 2.4) > 0.3 ? 1 : 0) };
 }
 
+export function roulade(base, u) {
+  return { ...base, crouch: 11, lean: 12, fx: 8, fy: -13, bx: 5, by: -12, ffx: 5 + 4 * Math.sin(u * 9), fbx: -5, x: 0, y: 0 };
+}
+
