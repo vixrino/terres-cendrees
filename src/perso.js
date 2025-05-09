@@ -86,3 +86,8 @@ export function marche(base, ph, amp = 1) {
     ffy: -4 - 3 * Math.max(0, c) * amp,
     fby: -4 - 3 * Math.max(0, -c) * amp,
     bx: (base.bx ?? 9) - 3 * s * amp,
+    y: -Math.abs(s) * amp,
+    lean: (base.lean ?? 0) + 2 * amp,
+  };
+}
+
