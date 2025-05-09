@@ -91,3 +91,7 @@ export function marche(base, ph, amp = 1) {
   };
 }
 
+export function respire(base, t) {
+  return { ...base, crouch: (base.crouch ?? 3) + (Math.sin(t * 2.4) > 0.3 ? 1 : 0) };
+}
+
