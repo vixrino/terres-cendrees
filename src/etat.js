@@ -24,3 +24,7 @@ export const jeu = {
     fiolesMax: 4,
     bonusFp: 0,
     morts: 0,
+    temps: 0,
+  },
+};
+
