@@ -360,3 +360,9 @@ export function genereMonde() {
   peintDecorsSol(rng);
   porteEntre("bois", "cour", Z.cour.r + 8, "brume");
   porteEntre("cour", "porte", Z.porte.r + 20, "sceau");
+  porteEntre("porte", "trone", Z.trone.r + 8, "brume");
+  graces.push({ id: "chapelle", nom: "Chapelle de l'Aube Morte", x: Z.chapelle.x, y: Z.chapelle.y + 10 });
+  graces.push({ id: "champ", nom: "Champ des Cendres", x: Z.champ.x - 60, y: Z.champ.y + 120 });
+  graces.push({ id: "bois", nom: "Lisière des Pendus", x: Z.bois.x + 60, y: Z.bois.y + 40 });
+  graces.push({ id: "porte", nom: "Porte de Cendre", x: Z.porte.x, y: Z.porte.y + 20 });
+
