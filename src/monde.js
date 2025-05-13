@@ -366,3 +366,10 @@ export function genereMonde() {
   graces.push({ id: "bois", nom: "Lisière des Pendus", x: Z.bois.x + 60, y: Z.bois.y + 40 });
   graces.push({ id: "porte", nom: "Porte de Cendre", x: Z.porte.x, y: Z.porte.y + 20 });
 
+  coffres.push({ x: Z.ruines.x - 40, y: Z.ruines.y - 70, contenu: "graine", ouvert: false });
+  coffres.push({ x: Z.crypte.x + 30, y: Z.crypte.y - 60, contenu: "larme", ouvert: false });
+  coffres.push({ x: Z.bois.x - 90, y: Z.bois.y + 90, contenu: "graine", ouvert: false });
+  coffres.push({ x: Z.champ.x + 140, y: Z.champ.y - 70, contenu: "runes", ouvert: false });
+  placeDecors(rng);
+  for (const c of coffres) obstacles.push({ x: c.x, y: c.y, r: 7 });
+
