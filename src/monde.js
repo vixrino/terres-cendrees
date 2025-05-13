@@ -356,3 +356,7 @@ export function genereMonde() {
   const rng = new Rng(1312);
   creuse();
   dessineSol();
+  prepareSprites();
+  peintDecorsSol(rng);
+  porteEntre("bois", "cour", Z.cour.r + 8, "brume");
+  porteEntre("cour", "porte", Z.porte.r + 20, "sceau");
