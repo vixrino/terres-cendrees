@@ -378,3 +378,7 @@ export function genereMonde() {
     [Z.cour.x - 110, Z.cour.y], [Z.cour.x + 110, Z.cour.y], [Z.chapelle.x - 50, Z.chapelle.y - 40], [Z.chapelle.x + 50, Z.chapelle.y - 40],
     [Z.porte.x - 50, Z.porte.y - 30], [Z.porte.x + 50, Z.porte.y - 30], [Z.crypte.x - 70, Z.crypte.y + 40], [Z.ruines.x + 60, Z.ruines.y + 30]];
   for (const [x, y] of br) {
+    if (!estSol(x, y)) continue;
+    lumieres.push({ x, y: y - 20, r: 110, k: 0.9, type: "brasero", bx: x, by: y });
+    obstacles.push({ x, y, r: 7 });
+  }
