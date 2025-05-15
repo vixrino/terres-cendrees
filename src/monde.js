@@ -386,3 +386,7 @@ export function genereMonde() {
   eclaire();
 }
 
+// eclairage cuit dans le fond, avec tramage pour garder un look pixel
+function eclaire() {
+  const S = 4, lw = LARG / S, lh = HAUT / S;
+  const L = new Float32Array(lw * lh), T = new Float32Array(lw * lh);
