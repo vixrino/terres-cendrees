@@ -382,3 +382,7 @@ export function genereMonde() {
     lumieres.push({ x, y: y - 20, r: 110, k: 0.9, type: "brasero", bx: x, by: y });
     obstacles.push({ x, y, r: 7 });
   }
+  for (const g of graces) lumieres.push({ x: g.x, y: g.y, r: 90, k: 0.7, type: "grace", or: true });
+  eclaire();
+}
+
