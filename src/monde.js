@@ -390,3 +390,12 @@ export function genereMonde() {
 function eclaire() {
   const S = 4, lw = LARG / S, lh = HAUT / S;
   const L = new Float32Array(lw * lh), T = new Float32Array(lw * lh);
+  for (let j = 0; j < lh; j++)
+    for (let i = 0; i < lw; i++) {
+      const x = i * S, y = j * S;
+      const z = zoneA(x, y);
+      let l = z ? z.amb : 0.42, t = 0;
+      l += fbm(x / 160, y / 160, 99, 2) * 0.08;
+      for (const s of lumieres) {
+        const d = Math.hypot(x - s.x, (y - s.y) * 1.3);
+        if (d < s.r) {
