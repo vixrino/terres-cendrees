@@ -28,3 +28,8 @@ export const jeu = {
   },
 };
 
+// distance au sol : le sol est vu un peu de biais, donc on ecrase l'axe vertical
+export function dsol(dx, dy) {
+  return Math.hypot(dx, dy * 1.6);
+}
+
