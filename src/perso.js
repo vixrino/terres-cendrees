@@ -99,3 +99,8 @@ export function roulade(base, u) {
   return { ...base, crouch: 11, lean: 12, fx: 8, fy: -13, bx: 5, by: -12, ffx: 5 + 4 * Math.sin(u * 9), fbx: -5, x: 0, y: 0 };
 }
 
+export function incante(base, u) {
+  const v = Math.min(1, u * 3);
+  return { ...base, lean: 3 * v, fx: 12 + 6 * v, fy: -21 - 9 * v, bx: 9 + 6 * v, by: -21 - 6 * v, sa: -0.85 - 0.6 * v };
+}
+
