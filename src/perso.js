@@ -108,3 +108,8 @@ export function bras_leves(base) {
   return { ...base, crouch: 2, fx: -7, fy: -42, bx: 8, by: -42, ffx: -5, fbx: 6 };
 }
 
+export function mort(base, u) {
+  const v = Math.min(1, u * 2);
+  return { ...base, crouch: 3 + 11 * v, lean: 14 * v, fx: 10, fy: -21 + 12 * v, bx: 7, by: -21 + 12 * v };
+}
+
