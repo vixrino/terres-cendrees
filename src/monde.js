@@ -399,3 +399,12 @@ function eclaire() {
       for (const s of lumieres) {
         const d = Math.hypot(x - s.x, (y - s.y) * 1.3);
         if (d < s.r) {
+          const f = (1 - d / s.r) ** 2 * s.k;
+          l += f;
+          t += f;
+        }
+      }
+      L[j * lw + i] = l;
+      T[j * lw + i] = t;
+    }
+  const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
