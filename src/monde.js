@@ -408,3 +408,13 @@ function eclaire() {
       T[j * lw + i] = t;
     }
   const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+  for (let y = 0; y < HAUT; y++)
+    for (let x = 0; x < LARG; x++) {
+      const i = Math.min(lw - 1, (x / S) | 0), j = Math.min(lh - 1, (y / S) | 0);
+      const b = BAYER[(y & 3) * 4 + (x & 3)] / 16;
+      const l = Math.floor((L[j * lw + i] * 6 + b)) / 6;
+      const t = Math.min(1, T[j * lw + i]);
+      bg[y * LARG + x] = mul(bg[y * LARG + x], Math.max(0.2, l), 1 + t * 0.35, 1 + t * 0.1, 1 - t * 0.2);
+    }
+}
+
