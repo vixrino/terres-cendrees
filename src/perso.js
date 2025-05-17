@@ -113,3 +113,7 @@ export function mort(base, u) {
   return { ...base, crouch: 3 + 11 * v, lean: 14 * v, fx: 10, fy: -21 + 12 * v, bx: 7, by: -21 + 12 * v };
 }
 
+export function chancelle(base, t) {
+  return { ...base, crouch: 6, lean: -6 + Math.sin(t * 14) * 2, fx: 6, fy: -17, bx: 3, by: -18, hx: 2 };
+}
+
