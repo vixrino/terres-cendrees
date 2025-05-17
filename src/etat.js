@@ -33,3 +33,7 @@ export function dsol(dx, dy) {
   return Math.hypot(dx, dy * 1.6);
 }
 
+export function secoue(a) {
+  jeu.secousse = Math.max(jeu.secousse, a);
+}
+
