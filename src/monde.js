@@ -418,3 +418,7 @@ function eclaire() {
     }
 }
 
+export function blitSprite(frame, s, x, y) {
+  const x0 = Math.round(x - s.w / 2) - frame.ox, y0 = Math.round(y - s.h + 2) - frame.oy;
+  const W = frame.w, H = frame.h, C = frame.color;
+  for (let j = 0; j < s.h; j++) {
