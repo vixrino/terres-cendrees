@@ -104,3 +104,7 @@ export function incante(base, u) {
   return { ...base, lean: 3 * v, fx: 12 + 6 * v, fy: -21 - 9 * v, bx: 9 + 6 * v, by: -21 - 6 * v, sa: -0.85 - 0.6 * v };
 }
 
+export function bras_leves(base) {
+  return { ...base, crouch: 2, fx: -7, fy: -42, bx: 8, by: -42, ffx: -5, fbx: 6 };
+}
+
