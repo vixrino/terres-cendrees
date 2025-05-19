@@ -117,3 +117,9 @@ export function chancelle(base, t) {
   return { ...base, crouch: 6, lean: -6 + Math.sin(t * 14) * 2, fx: 6, fy: -17, bx: 3, by: -18, hx: 2 };
 }
 
+export function poseAttaque(mod, t, arme) {
+  const p = poseAt(mod.act.poses, t);
+  if (arme) return { ...p, weapon: arme.weapon, two: arme.two ?? p.two };
+  return p;
+}
+
