@@ -422,3 +422,14 @@ export function blitSprite(frame, s, x, y) {
   const x0 = Math.round(x - s.w / 2) - frame.ox, y0 = Math.round(y - s.h + 2) - frame.oy;
   const W = frame.w, H = frame.h, C = frame.color;
   for (let j = 0; j < s.h; j++) {
+    const py = y0 + j;
+    if (py < 0 || py >= H) continue;
+    for (let i = 0; i < s.w; i++) {
+      const px = x0 + i;
+      if (px < 0 || px >= W) continue;
+      const c = s.data[j * s.w + i];
+      if (c) C[py * W + px] = c;
+    }
+  }
+}
+
