@@ -433,3 +433,7 @@ export function blitSprite(frame, s, x, y) {
   }
 }
 
+export function spriteCoffre() {
+  return SPR.coffre;
+}
+
