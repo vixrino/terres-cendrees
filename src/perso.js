@@ -123,3 +123,8 @@ export function poseAttaque(mod, t, arme) {
   return p;
 }
 
+// lacet (yaw) a partir d'une direction : 0 = profil, + = vers la camera
+export function lacet(dx, dy) {
+  const a = Math.atan2(dy, Math.abs(dx) + 0.0001);
+  return Math.max(-1.25, Math.min(1.25, a * 0.85));
+}
