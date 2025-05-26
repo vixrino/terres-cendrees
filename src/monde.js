@@ -448,3 +448,7 @@ export function copieFond(dst, cx, cy, w, h) {
   }
 }
 
+export function zoneParId(id) {
+  return Z[id];
+}
+
