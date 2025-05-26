@@ -437,3 +437,14 @@ export function spriteCoffre() {
   return SPR.coffre;
 }
 
+export function copieFond(dst, cx, cy, w, h) {
+  for (let j = 0; j < h; j++) {
+    const y = cy + j;
+    if (y < 0 || y >= HAUT) { dst.fill(hex("#08060a"), j * w, j * w + w); continue; }
+    const x0 = Math.max(0, cx), x1 = Math.min(LARG, cx + w);
+    if (x0 > cx) dst.fill(hex("#08060a"), j * w, j * w + (x0 - cx));
+    if (x1 < cx + w) dst.fill(hex("#08060a"), j * w + (x1 - cx), j * w + w);
+    if (x1 > x0) dst.set(bg.subarray(y * LARG + x0, y * LARG + x1), j * w + (x0 - cx));
+  }
+}
+
