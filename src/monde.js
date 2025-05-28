@@ -452,3 +452,7 @@ export function zoneParId(id) {
   return Z[id];
 }
 
+// points d'apparition aleatoires dans une zone
+export function pointDans(zid, rng, rmin = 40) {
+  const z = Z[zid];
+  for (let i = 0; i < 200; i++) {
