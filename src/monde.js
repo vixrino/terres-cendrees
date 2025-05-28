@@ -456,3 +456,10 @@ export function zoneParId(id) {
 export function pointDans(zid, rng, rmin = 40) {
   const z = Z[zid];
   for (let i = 0; i < 200; i++) {
+    const a = rng.range(0, Math.PI * 2), d = rng.range(rmin, z.r * 0.85);
+    const x = z.x + Math.cos(a) * d, y = z.y + Math.sin(a) * d;
+    if (graces.some((g) => Math.hypot(x - g.x, y - g.y) < 90)) continue;
+    if (libre(x, y, 10)) return [x, y];
+  }
+  return [z.x, z.y];
+}
