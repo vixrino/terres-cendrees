@@ -37,3 +37,7 @@ export function secoue(a) {
   jeu.secousse = Math.max(jeu.secousse, a);
 }
 
+export function fige(t) {
+  jeu.gel = Math.max(jeu.gel, t);
+}
+
