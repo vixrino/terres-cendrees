@@ -41,3 +41,7 @@ export function fige(t) {
   jeu.gel = Math.max(jeu.gel, t);
 }
 
+export function texte(x, y, s, couleur, gros = false) {
+  jeu.textes.push({ x, y, s: String(s), c: couleur, t: 0, gros, vx: (Math.random() - 0.5) * 20 });
+}
+
