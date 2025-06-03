@@ -20,3 +20,12 @@ const COMBO = [
 ];
 const NOMS_FX = ["swordSlash", "doubleSlash", "spinSlash"];
 
+export function creeJoueur(x, y, stats) {
+  const j = {
+    x, y, rayon: 6,
+    face: { x: 1, y: 0.2 },
+    stats: stats || { vig: 10, esp: 10, end: 10, for: 10, int: 10 },
+    runes: 0,
+    hp: 1, fp: 1, stam: 1,
+    action: null,
+    cible: null,
