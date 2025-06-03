@@ -38,3 +38,7 @@ export function creeJoueur(x, y, stats) {
     tamponClic: 0,
     phase: 0,
     vitesse: 0,
+    fantomes: [],
+    racine: 0,
+    mort: false,
+  };
