@@ -45,3 +45,10 @@ export function texte(x, y, s, couleur, gros = false) {
   jeu.textes.push({ x, y, s: String(s), c: couleur, t: 0, gros, vx: (Math.random() - 0.5) * 20 });
 }
 
+// zone d'alerte au sol facon moba : se remplit puis declenche
+export function alerte(o) {
+  const a = { type: "cercle", r: 30, duree: 1, t: 0, couleur: 0xff2a2ae0, ...o };
+  jeu.alertes.push(a);
+  return a;
+}
+
