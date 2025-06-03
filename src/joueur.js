@@ -13,3 +13,10 @@ export const SORTS = {
   R: { nom: "Chute d'Étoile", desc: "Une météore s'écrase sur la zone ciblée.", cout: 45, cd: 30 },
 };
 
+const COMBO = [
+  { mod: MODS.swordSlash, dmg: 26, portee: 40, arc: 2.0, debut: -0.3, vit: 1.6 },
+  { mod: MODS.doubleSlash, dmg: 17, portee: 40, arc: 2.2, debut: -0.22, vit: 1.6 },
+  { mod: MODS.spinSlash, dmg: 40, portee: 44, arc: 6.3, debut: -0.3, vit: 1.5 },
+];
+const NOMS_FX = ["swordSlash", "doubleSlash", "spinSlash"];
+
