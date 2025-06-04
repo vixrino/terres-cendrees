@@ -42,3 +42,7 @@ export function creeJoueur(x, y, stats) {
     racine: 0,
     mort: false,
   };
+  remplit(j);
+  return j;
+}
+
