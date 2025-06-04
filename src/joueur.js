@@ -46,3 +46,11 @@ export function creeJoueur(x, y, stats) {
   return j;
 }
 
+export const niveau = (j) => j.stats.vig + j.stats.esp + j.stats.end + j.stats.for + j.stats.int - 49;
+export const hpMax = (j) => 260 + j.stats.vig * 18;
+export const fpMax = (j) => 50 + j.stats.esp * 6 + jeu.sauve.bonusFp;
+export const stamMax = (j) => 70 + j.stats.end * 3;
+const multFor = (j) => 1 + (j.stats.for - 10) * 0.07;
+const multInt = (j) => 1 + (j.stats.int - 10) * 0.08;
+export const coutNiveau = (n) => Math.floor(120 * Math.pow(1.13, n - 1) + 25 * (n - 1));
+
