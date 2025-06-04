@@ -71,3 +71,7 @@ export function majAlertes(dt) {
 export function dans(a, x, y, marge = 0) {
   const dx = x - a.x, dy = y - a.y;
   if (a.type === "cercle") return dsol(dx, dy) < a.r + marge;
+  if (a.type === "anneau") {
+    const d = dsol(dx, dy);
+    return d < a.r + marge && d > a.r2 - marge;
+  }
