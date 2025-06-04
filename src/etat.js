@@ -75,3 +75,10 @@ export function dans(a, x, y, marge = 0) {
     const d = dsol(dx, dy);
     return d < a.r + marge && d > a.r2 - marge;
   }
+  if (a.type === "cone") {
+    if (dsol(dx, dy) > a.r + marge) return false;
+    let da = Math.atan2(dy, dx) - a.a;
+    while (da > Math.PI) da -= Math.PI * 2;
+    while (da < -Math.PI) da += Math.PI * 2;
+    return Math.abs(da) < a.arc / 2 || dsol(dx, dy) < 8;
+  }
