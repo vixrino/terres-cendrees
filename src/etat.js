@@ -67,3 +67,7 @@ export function majAlertes(dt) {
   }
 }
 
+// est-ce qu'un point est dans la zone (cercle, cone, ligne)
+export function dans(a, x, y, marge = 0) {
+  const dx = x - a.x, dy = y - a.y;
+  if (a.type === "cercle") return dsol(dx, dy) < a.r + marge;
