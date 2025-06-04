@@ -61,3 +61,9 @@ export function majAlertes(dt) {
       a.y = a.suit.y;
     }
     if (a.t >= a.duree) {
+      jeu.alertes.splice(i, 1);
+      if (a.fin) a.fin(a);
+    }
+  }
+}
+
