@@ -52,3 +52,12 @@ export function alerte(o) {
   return a;
 }
 
+export function majAlertes(dt) {
+  for (let i = jeu.alertes.length - 1; i >= 0; i--) {
+    const a = jeu.alertes[i];
+    a.t += dt;
+    if (a.suit) {
+      a.x = a.suit.x;
+      a.y = a.suit.y;
+    }
+    if (a.t >= a.duree) {
