@@ -82,3 +82,8 @@ export function dans(a, x, y, marge = 0) {
     while (da < -Math.PI) da += Math.PI * 2;
     return Math.abs(da) < a.arc / 2 || dsol(dx, dy) < 8;
   }
+  if (a.type === "ligne") {
+    const ux = Math.cos(a.a), uy = Math.sin(a.a);
+    const l = dx * ux + dy * uy, p = -dx * uy + dy * ux;
+    return l > -6 && l < a.l && Math.abs(p) < a.w / 2 + marge;
+  }
