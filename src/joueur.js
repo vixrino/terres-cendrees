@@ -54,3 +54,11 @@ const multFor = (j) => 1 + (j.stats.for - 10) * 0.07;
 const multInt = (j) => 1 + (j.stats.int - 10) * 0.08;
 export const coutNiveau = (n) => Math.floor(120 * Math.pow(1.13, n - 1) + 25 * (n - 1));
 
+export function remplit(j) {
+  j.hp = hpMax(j);
+  j.fp = fpMax(j);
+  j.stam = stamMax(j);
+  j.fioles = jeu.sauve.fiolesMax;
+  j.cd = { Q: 0, W: 0, E: 0, R: 0 };
+}
+
