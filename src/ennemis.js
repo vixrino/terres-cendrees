@@ -12,3 +12,11 @@ const TYPES = {
     attaques: [{ mod: MODS.swordSlash, fx: "swordSlash", dmg: 38, portee: 36, arc: 1.6, pal: COULEURS.sang }],
     coupe: true,
   },
+  lancier: {
+    nom: "Lancier de Velmor", pal: PALS.lancier, arme: ARMES.lance, hp: 115, vit: 40, poise: 40, runes: 65, aggro: 170,
+    attaques: [
+      { mod: MODS.thrust, fx: "thrust", dmg: 44, portee: 54, arc: 0.7, pal: COULEURS.braise },
+      { mod: MODS.spearSweep, fx: "spearSweep", dmg: 40, portee: 48, arc: 2.6 },
+    ],
+    coupe: true,
+  },
