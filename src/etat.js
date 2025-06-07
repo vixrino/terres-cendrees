@@ -99,3 +99,7 @@ export function angleDiff(a, b) {
 
 const CLE = "terres-cendrees-v1";
 
+export function sauvegarde() {
+  const j = jeu.joueur;
+  if (!j) return;
+  const s = { ...jeu.sauve, stats: j.stats, runes: j.runes, tache: jeu.tache ? { x: jeu.tache.x, y: jeu.tache.y, runes: jeu.tache.runes } : null };
