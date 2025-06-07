@@ -62,3 +62,8 @@ export function remplit(j) {
   j.cd = { Q: 0, W: 0, E: 0, R: 0 };
 }
 
+function utiliseStam(j, n) {
+  j.stam -= n;
+  j.reposStam = 0.65;
+}
+
