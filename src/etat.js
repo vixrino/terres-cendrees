@@ -87,3 +87,6 @@ export function dans(a, x, y, marge = 0) {
     const l = dx * ux + dy * uy, p = -dx * uy + dy * ux;
     return l > -6 && l < a.l && Math.abs(p) < a.w / 2 + marge;
   }
+  return false;
+}
+
