@@ -90,3 +90,12 @@ export function dans(a, x, y, marge = 0) {
   return false;
 }
 
+export function angleDiff(a, b) {
+  let d = a - b;
+  while (d > Math.PI) d -= Math.PI * 2;
+  while (d < -Math.PI) d += Math.PI * 2;
+  return d;
+}
+
+const CLE = "terres-cendrees-v1";
+
