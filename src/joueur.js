@@ -67,3 +67,10 @@ function utiliseStam(j, n) {
   j.reposStam = 0.65;
 }
 
+function vise(j) {
+  const m = jeu.sourisMonde;
+  let dx = m.x - j.x, dy = m.y - (j.y - 14);
+  const l = Math.hypot(dx, dy) || 1;
+  return { x: dx / l, y: dy / l, d: l, cx: m.x, cy: m.y };
+}
+
