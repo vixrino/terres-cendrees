@@ -103,3 +103,10 @@ export function sauvegarde() {
   const j = jeu.joueur;
   if (!j) return;
   const s = { ...jeu.sauve, stats: j.stats, runes: j.runes, tache: jeu.tache ? { x: jeu.tache.x, y: jeu.tache.y, runes: jeu.tache.runes } : null };
+  try {
+    localStorage.setItem(CLE, JSON.stringify(s));
+  } catch (e) {
+    // stockage indisponible
+  }
+}
+
