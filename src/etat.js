@@ -110,3 +110,12 @@ export function sauvegarde() {
   }
 }
 
+export function charge() {
+  try {
+    const s = JSON.parse(localStorage.getItem(CLE));
+    return s && s.stats ? s : null;
+  } catch (e) {
+    return null;
+  }
+}
+
