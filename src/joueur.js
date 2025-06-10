@@ -74,3 +74,7 @@ function vise(j) {
   return { x: dx / l, y: dy / l, d: l, cx: m.x, cy: m.y };
 }
 
+export function majJoueur(j, dt) {
+  j.invul = Math.max(0, j.invul - dt);
+  j.flash = Math.max(0, j.flash - dt);
+  j.racine = Math.max(0, j.racine - dt);
