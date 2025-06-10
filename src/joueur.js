@@ -78,3 +78,7 @@ export function majJoueur(j, dt) {
   j.invul = Math.max(0, j.invul - dt);
   j.flash = Math.max(0, j.flash - dt);
   j.racine = Math.max(0, j.racine - dt);
+  j.tamponClic = Math.max(0, j.tamponClic - dt);
+  for (const k in j.cd) j.cd[k] = Math.max(0, j.cd[k] - dt);
+  j.reposStam -= dt;
+  if (j.reposStam <= 0 && (!j.action || j.action.type === "boire")) j.stam = Math.min(stamMax(j), j.stam + 48 * dt);
