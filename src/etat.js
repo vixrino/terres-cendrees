@@ -119,3 +119,10 @@ export function charge() {
   }
 }
 
+export function efface() {
+  try {
+    localStorage.removeItem(CLE);
+  } catch (e) {
+    // rien
+  }
+}
