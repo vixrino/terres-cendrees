@@ -82,3 +82,7 @@ export function majJoueur(j, dt) {
   for (const k in j.cd) j.cd[k] = Math.max(0, j.cd[k] - dt);
   j.reposStam -= dt;
   if (j.reposStam <= 0 && (!j.action || j.action.type === "boire")) j.stam = Math.min(stamMax(j), j.stam + 48 * dt);
+  j.fp = Math.min(fpMax(j), j.fp + 1.2 * dt);
+  for (const f of j.fantomes) f.t += dt;
+  j.fantomes = j.fantomes.filter((f) => f.t < 0.3);
+
