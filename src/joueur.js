@@ -86,3 +86,10 @@ export function majJoueur(j, dt) {
   for (const f of j.fantomes) f.t += dt;
   j.fantomes = j.fantomes.filter((f) => f.t < 0.3);
 
+  if (j.mort) {
+    j.action.t += dt;
+    return;
+  }
+
+  if (souris.clicG) j.tamponClic = 0.35;
+
