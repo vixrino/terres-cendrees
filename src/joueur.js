@@ -93,3 +93,9 @@ export function majJoueur(j, dt) {
 
   if (souris.clicG) j.tamponClic = 0.35;
 
+  // les actions
+  if (j.action) {
+    actionEnCours(j, dt);
+    if (j.action) return;
+  }
+
