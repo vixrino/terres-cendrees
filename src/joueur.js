@@ -99,3 +99,12 @@ export function majJoueur(j, dt) {
     if (j.action) return;
   }
 
+  // nouvelles actions
+  if (appuye("Space")) return lanceRoulade(j);
+  if (j.tamponClic > 0 && j.stam > 0) return lanceAttaque(j, 0);
+  if (appuye("KeyQ")) return lanceSort(j, "Q");
+  if (appuye("KeyW")) return lanceSort(j, "W");
+  if (appuye("KeyE")) return lanceSort(j, "E");
+  if (appuye("KeyR")) return lanceSort(j, "R");
+  if (appuye("KeyD") || appuye("Digit1")) return boit(j);
+
