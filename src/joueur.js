@@ -108,3 +108,7 @@ export function majJoueur(j, dt) {
   if (appuye("KeyR")) return lanceSort(j, "R");
   if (appuye("KeyD") || appuye("Digit1")) return boit(j);
 
+  deplacement(j, dt, 1);
+}
+
+function deplacement(j, dt, k) {
