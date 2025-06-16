@@ -112,3 +112,7 @@ export function majJoueur(j, dt) {
 }
 
 function deplacement(j, dt, k) {
+  if (souris.droit) {
+    j.cible = { x: jeu.sourisMonde.x, y: jeu.sourisMonde.y };
+    if (souris.clicD) jeu.marqueur = { x: j.cible.x, y: j.cible.y, t: 0 };
+  }
