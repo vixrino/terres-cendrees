@@ -25,3 +25,7 @@ const TYPES = {
     attaques: [{ mod: MODS.scytheReap, fx: "scytheReap", dmg: 56, portee: 50, arc: 2.4 }],
     teleporte: true,
   },
+  chevalier: {
+    nom: "Chevalier Noir", pal: PALS.chevalier, arme: ARMES.marteau, hp: 380, vit: 30, poise: 140, runes: 280, aggro: 150,
+    attaques: [{ mod: MODS.hammerSmash, fx: "hammerSmash", dmg: 92, portee: 44, arc: 1.4, lourd: true }],
+  },
