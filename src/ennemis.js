@@ -20,3 +20,8 @@ const TYPES = {
     ],
     coupe: true,
   },
+  faucheur: {
+    nom: "Faucheur Pâle", pal: PALS.faucheur, arme: ARMES.faux, hp: 150, vit: 50, poise: 60, runes: 120, aggro: 190,
+    attaques: [{ mod: MODS.scytheReap, fx: "scytheReap", dmg: 56, portee: 50, arc: 2.4 }],
+    teleporte: true,
+  },
