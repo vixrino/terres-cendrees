@@ -116,3 +116,7 @@ function deplacement(j, dt, k) {
     j.cible = { x: jeu.sourisMonde.x, y: jeu.sourisMonde.y };
     if (souris.clicD) jeu.marqueur = { x: j.cible.x, y: j.cible.y, t: 0 };
   }
+  let dx = 0, dy = 0;
+  if (touches.has("ArrowLeft")) dx -= 1;
+  if (touches.has("ArrowRight")) dx += 1;
+  if (touches.has("ArrowUp")) dy -= 1;
