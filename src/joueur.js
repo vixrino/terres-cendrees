@@ -120,3 +120,12 @@ function deplacement(j, dt, k) {
   if (touches.has("ArrowLeft")) dx -= 1;
   if (touches.has("ArrowRight")) dx += 1;
   if (touches.has("ArrowUp")) dy -= 1;
+  if (touches.has("ArrowDown")) dy += 1;
+  if (dx || dy) j.cible = null;
+  else if (j.cible) {
+    dx = j.cible.x - j.x;
+    dy = j.cible.y - j.y;
+    if (Math.hypot(dx, dy) < 3) {
+      j.cible = null;
+      dx = dy = 0;
+    }
