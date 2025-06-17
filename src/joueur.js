@@ -129,3 +129,12 @@ function deplacement(j, dt, k) {
       j.cible = null;
       dx = dy = 0;
     }
+  }
+  const l = Math.hypot(dx, dy);
+  if (l > 0 && j.racine <= 0) {
+    const v = 78 * k;
+    const bouge = deplace(j, (dx / l) * v * dt, (dy / l) * v * dt);
+    if (!bouge && j.cible) j.cible = null;
+    j.face = { x: dx / l, y: dy / l };
+    j.phase += dt * 11;
+    j.vitesse = 1;
