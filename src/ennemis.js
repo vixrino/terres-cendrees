@@ -29,3 +29,8 @@ const TYPES = {
     nom: "Chevalier Noir", pal: PALS.chevalier, arme: ARMES.marteau, hp: 380, vit: 30, poise: 140, runes: 280, aggro: 150,
     attaques: [{ mod: MODS.hammerSmash, fx: "hammerSmash", dmg: 92, portee: 44, arc: 1.4, lourd: true }],
   },
+  crane: {
+    nom: "Crâne Hurlant", hp: 60, vit: 56, poise: 20, runes: 55, aggro: 200, vol: true,
+  },
+};
+
