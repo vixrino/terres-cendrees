@@ -151,3 +151,9 @@ function lanceRoulade(j) {
   if (touches.has("ArrowLeft")) dx = -1;
   if (touches.has("ArrowRight")) dx = 1;
   if (touches.has("ArrowUp")) dy = -1;
+  if (touches.has("ArrowDown")) dy = 1;
+  if (!dx && !dy) {
+    const v = vise(j);
+    dx = v.x;
+    dy = v.y;
+  }
