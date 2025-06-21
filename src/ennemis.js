@@ -39,3 +39,10 @@ export const BOSS = {
   malkhar: { nom: "Malkhar, Seigneur Cendré", pal: PALS.malkhar, arme: ARMES.espadon, hp: 3900, vit: 56, poise: 480, runes: 12000, echelle: 2, zone: "trone" },
 };
 
+const PEUPLEMENT = {
+  champ: { soldat: 6, lancier: 1, crane: 2 },
+  ruines: { lancier: 3, soldat: 2, chevalier: 1 },
+  bois: { faucheur: 3, soldat: 3, crane: 2 },
+  crypte: { chevalier: 2, faucheur: 2, crane: 2 },
+};
+
