@@ -34,3 +34,8 @@ const TYPES = {
   },
 };
 
+export const BOSS = {
+  varric: { nom: "Ser Varric, le Serment Brisé", pal: PALS.varric, arme: ARMES.espadon, hp: 1700, vit: 50, poise: 320, runes: 2400, echelle: 2, zone: "cour" },
+  malkhar: { nom: "Malkhar, Seigneur Cendré", pal: PALS.malkhar, arme: ARMES.espadon, hp: 3900, vit: 56, poise: 480, runes: 12000, echelle: 2, zone: "trone" },
+};
+
