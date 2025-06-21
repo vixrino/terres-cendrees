@@ -143,3 +143,7 @@ function deplacement(j, dt, k) {
   }
 }
 
+function lanceRoulade(j) {
+  if (j.stam <= 0 || j.racine > 0) return;
+  utiliseStam(j, 20);
+  let dx = 0, dy = 0;
