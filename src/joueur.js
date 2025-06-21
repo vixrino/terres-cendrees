@@ -138,3 +138,8 @@ function deplacement(j, dt, k) {
     j.face = { x: dx / l, y: dy / l };
     j.phase += dt * 11;
     j.vitesse = 1;
+  } else {
+    j.vitesse = 0;
+  }
+}
+
