@@ -147,3 +147,7 @@ function lanceRoulade(j) {
   if (j.stam <= 0 || j.racine > 0) return;
   utiliseStam(j, 20);
   let dx = 0, dy = 0;
+  if (j.cible) { dx = j.cible.x - j.x; dy = j.cible.y - j.y; }
+  if (touches.has("ArrowLeft")) dx = -1;
+  if (touches.has("ArrowRight")) dx = 1;
+  if (touches.has("ArrowUp")) dy = -1;
