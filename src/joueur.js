@@ -161,3 +161,7 @@ function lanceRoulade(j) {
   j.face = { x: dx / l, y: dy / l };
   j.cible = null;
   j.action = { type: "roulade", t: 0, dx: dx / l, dy: dy / l };
+  son.roulade();
+  fx("poof", { x: j.x, y: j.y, palette: COULEURS.cendre, light: 0.2 });
+}
+
