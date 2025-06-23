@@ -157,3 +157,7 @@ function lanceRoulade(j) {
     dx = v.x;
     dy = v.y;
   }
+  const l = Math.hypot(dx, dy) || 1;
+  j.face = { x: dx / l, y: dy / l };
+  j.cible = null;
+  j.action = { type: "roulade", t: 0, dx: dx / l, dy: dy / l };
