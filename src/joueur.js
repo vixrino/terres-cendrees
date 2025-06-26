@@ -169,3 +169,7 @@ function lanceAttaque(j, n) {
   const a = COMBO[n];
   const v = vise(j);
   j.face = { x: v.x, y: v.y };
+  j.cible = null;
+  j.tamponClic = 0;
+  utiliseStam(j, 14);
+  j.action = { type: "attaque", n, t: a.debut, a, fxLance: false, coups: 0, touches: new Set() };
