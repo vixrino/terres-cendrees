@@ -165,3 +165,7 @@ function lanceRoulade(j) {
   fx("poof", { x: j.x, y: j.y, palette: COULEURS.cendre, light: 0.2 });
 }
 
+function lanceAttaque(j, n) {
+  const a = COMBO[n];
+  const v = vise(j);
+  j.face = { x: v.x, y: v.y };
