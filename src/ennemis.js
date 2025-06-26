@@ -46,3 +46,7 @@ const PEUPLEMENT = {
   crypte: { chevalier: 2, faucheur: 2, crane: 2 },
 };
 
+export function peuple() {
+  jeu.ennemis = [];
+  const rng = new Rng(77);
+  for (const zid in PEUPLEMENT) {
