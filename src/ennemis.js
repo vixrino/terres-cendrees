@@ -50,3 +50,10 @@ export function peuple() {
   jeu.ennemis = [];
   const rng = new Rng(77);
   for (const zid in PEUPLEMENT) {
+    for (const type in PEUPLEMENT[zid]) {
+      for (let i = 0; i < PEUPLEMENT[zid][type]; i++) {
+        const [x, y] = pointDans(zid, rng, 50);
+        jeu.ennemis.push(creeEnnemi(type, x, y));
+      }
+    }
+  }
