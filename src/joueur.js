@@ -173,3 +173,6 @@ function lanceAttaque(j, n) {
   j.tamponClic = 0;
   utiliseStam(j, 14);
   j.action = { type: "attaque", n, t: a.debut, a, fxLance: false, coups: 0, touches: new Set() };
+  son.coup();
+}
+
