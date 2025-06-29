@@ -187,3 +187,7 @@ function lanceSort(j, k) {
     texte(j.x, j.y - 44, "PC INSUFFISANTS", 0xffff9a50);
     return son.vide();
   }
+  const v = vise(j);
+  j.face = { x: v.x, y: v.y };
+  j.cible = null;
+  j.fp -= s.cout;
