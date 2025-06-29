@@ -57,3 +57,10 @@ export function peuple() {
       }
     }
   }
+  for (const id in BOSS) {
+    if (jeu.sauve.bossMorts.includes(id)) continue;
+    const z = zoneParId(BOSS[id].zone);
+    jeu.ennemis.push(creeBoss(id, z.x, z.y - 30));
+  }
+}
+
