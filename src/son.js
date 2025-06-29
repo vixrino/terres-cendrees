@@ -2,3 +2,12 @@ let ctx = null, maitre = null, bruit = null;
 export let muet = false;
 
 export function initSon() {
+  if (ctx) return;
+  try {
+    ctx = new AudioContext();
+    maitre = ctx.createGain();
+    maitre.gain.value = 0.5;
+    maitre.connect(ctx.destination);
+    bruit = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+    const d = bruit.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
