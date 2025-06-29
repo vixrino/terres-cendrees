@@ -182,3 +182,8 @@ function lanceSort(j, k) {
     texte(j.x, j.y - 44, "VERROUILLE", 0xff8a8a90);
     return son.vide();
   }
+  if (j.cd[k] > 0) return son.vide();
+  if (j.fp < s.cout) {
+    texte(j.x, j.y - 44, "PC INSUFFISANTS", 0xffff9a50);
+    return son.vide();
+  }
