@@ -191,3 +191,10 @@ function lanceSort(j, k) {
   j.face = { x: v.x, y: v.y };
   j.cible = null;
   j.fp -= s.cout;
+  j.cd[k] = s.cd;
+  if (k === "Q") j.action = { type: "sortQ", t: 0, v };
+  if (k === "W") {
+    j.action = { type: "sortW", t: 0 };
+    fx("frostNova", { x: j.x, y: j.y, reach: 92 });
+    son.glace();
+  }
