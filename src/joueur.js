@@ -176,3 +176,9 @@ function lanceAttaque(j, n) {
   son.coup();
 }
 
+function lanceSort(j, k) {
+  const s = SORTS[k];
+  if (k === "R" && !jeu.sauve.ultime) {
+    texte(j.x, j.y - 44, "VERROUILLE", 0xff8a8a90);
+    return son.vide();
+  }
