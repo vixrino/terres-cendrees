@@ -207,3 +207,14 @@ function lanceSort(j, k) {
     alerte({ x: cx, y: cy, r: 72, duree: 1.05, couleur: 0xff40a0ff, ami: true });
     setTimeoutJeu(0.42, () => fx("meteor", { x: cx, y: cy }));
     setTimeoutJeu(1.04, () => {
+      son.explosion();
+      secoue(5);
+      for (const e of jeu.ennemis) {
+        if (!e.mort && dsol(e.x - cx, e.y - cy) < 72 + e.rayon) {
+          blesse(e, 230 * multInt(j), { crit: true, kx: e.x - cx, ky: e.y - cy, brule: 4 });
+        }
+      }
+    });
+  }
+}
+
