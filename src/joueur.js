@@ -198,3 +198,12 @@ function lanceSort(j, k) {
     fx("frostNova", { x: j.x, y: j.y, reach: 92 });
     son.glace();
   }
+  if (k === "E") blink(j, v);
+  if (k === "R") {
+    let cx = v.cx, cy = v.cy;
+    const d = Math.hypot(cx - j.x, cy - j.y);
+    if (d > 260) { cx = j.x + ((cx - j.x) / d) * 260; cy = j.y + ((cy - j.y) / d) * 260; }
+    j.action = { type: "sortR", t: 0 };
+    alerte({ x: cx, y: cy, r: 72, duree: 1.05, couleur: 0xff40a0ff, ami: true });
+    setTimeoutJeu(0.42, () => fx("meteor", { x: cx, y: cy }));
+    setTimeoutJeu(1.04, () => {
