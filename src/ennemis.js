@@ -75,3 +75,12 @@ function creeEnnemi(type, x, y) {
   return e;
 }
 
+function creeBoss(id, x, y) {
+  const B = BOSS[id];
+  return {
+    type: id, T: B, boss: true, x, y, ox: x, oy: y, rayon: 16, hp: B.hp, hpMax: B.hp, poise: B.poise,
+    etat: "dort", face: { x: 0, y: 1 }, action: null, cd: 1.5, flash: 0, gele: 0, chancelle: 0, phase: 0,
+    mort: false, t: 0, phase2: false, brule: 0, saut: 0, aura: null,
+  };
+}
+
