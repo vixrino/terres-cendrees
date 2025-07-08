@@ -231,3 +231,8 @@ export function majMinuteurs(dt) {
       m.f();
     }
   }
+}
+export function videMinuteurs() {
+  minuteurs.length = 0;
+}
+
