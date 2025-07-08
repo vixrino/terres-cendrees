@@ -64,3 +64,10 @@ export function peuple() {
   }
 }
 
+function creeEnnemi(type, x, y) {
+  const T = TYPES[type];
+  const e = {
+    type, T, x, y, ox: x, oy: y, rayon: 7, hp: T.hp, hpMax: T.hp, poise: T.poise,
+    etat: "repos", face: { x: Math.random() < 0.5 ? -1 : 1, y: 0.3 }, action: null, cd: 1, flash: 0, gele: 0,
+    chancelle: 0, phase: Math.random() * 6, mort: false, vu: 0, t: Math.random() * 5, barre: 0, brule: 0,
+  };
