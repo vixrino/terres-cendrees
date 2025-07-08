@@ -222,3 +222,12 @@ function lanceSort(j, k) {
 const minuteurs = [];
 export function setTimeoutJeu(t, f) {
   minuteurs.push({ t, f });
+}
+export function majMinuteurs(dt) {
+  for (let i = minuteurs.length - 1; i >= 0; i--) {
+    minuteurs[i].t -= dt;
+    if (minuteurs[i].t <= 0) {
+      const m = minuteurs.splice(i, 1)[0];
+      m.f();
+    }
+  }
