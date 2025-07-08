@@ -218,3 +218,7 @@ function lanceSort(j, k) {
   }
 }
 
+// petits minuteurs lies au temps du jeu (s'arretent pendant la pause)
+const minuteurs = [];
+export function setTimeoutJeu(t, f) {
+  minuteurs.push({ t, f });
