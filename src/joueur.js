@@ -240,3 +240,8 @@ function blink(j, v) {
   fx("blinkOut", { x: j.x, y: j.y, flip: v.x < 0 });
   son.blink();
   const max = Math.min(120, v.d);
+  let x = j.x, y = j.y;
+  for (let d = 0; d <= max; d += 4) {
+    const nx = j.x + v.x * d, ny = j.y + v.y * d;
+    if (libre(nx, ny, j.rayon)) { x = nx; y = ny; }
+  }
