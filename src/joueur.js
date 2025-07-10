@@ -236,3 +236,7 @@ export function videMinuteurs() {
   minuteurs.length = 0;
 }
 
+function blink(j, v) {
+  fx("blinkOut", { x: j.x, y: j.y, flip: v.x < 0 });
+  son.blink();
+  const max = Math.min(120, v.d);
