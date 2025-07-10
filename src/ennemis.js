@@ -84,3 +84,7 @@ function creeBoss(id, x, y) {
   };
 }
 
+export function blesse(e, dmg, o = {}) {
+  if (e.mort || e.invincible) return;
+  dmg = Math.round(dmg * (e.gele > 0 ? 1.2 : 1));
+  e.hp -= dmg;
