@@ -245,3 +245,7 @@ function blink(j, v) {
     const nx = j.x + v.x * d, ny = j.y + v.y * d;
     if (libre(nx, ny, j.rayon)) { x = nx; y = ny; }
   }
+  j.fantomes.push({ x: j.x, y: j.y, t: 0, pose: posePerso(j), flip: j.face.x < 0 });
+  j.x = x;
+  j.y = y;
+  j.invul = Math.max(j.invul, 0.25);
