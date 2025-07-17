@@ -263,3 +263,12 @@ function boit(j) {
   j.action = { type: "boire", t: 0, soigne: false };
 }
 
+function actionEnCours(j, dt) {
+  const A = j.action;
+  if (A.type === "roulade") {
+    A.t += dt;
+    const v = 210 * Math.max(0, 1 - A.t / 0.48) + 30;
+    deplace(j, A.dx * v * dt, A.dy * v * dt);
+    if (A.t > 0.04 && A.t < 0.36) j.invul = Math.max(j.invul, 0.02);
+    if (Math.floor(A.t / 0.06) !== Math.floor((A.t - dt) / 0.06)) j.fantomes.push({ x: j.x, y: j.y, t: 0, pose: posePerso(j), flip: j.face.x < 0 });
+    if (A.t >= 0.46) j.action = null;
