@@ -258,3 +258,8 @@ function boit(j) {
     texte(j.x, j.y - 44, "PLUS DE FIOLES", 0xff8a8a90);
     return son.vide();
   }
+  j.fioles--;
+  j.cible = null;
+  j.action = { type: "boire", t: 0, soigne: false };
+}
+
