@@ -253,3 +253,8 @@ function blink(j, v) {
   j.action = { type: "pause", t: 0, duree: 0.15 };
 }
 
+function boit(j) {
+  if (j.fioles <= 0) {
+    texte(j.x, j.y - 44, "PLUS DE FIOLES", 0xff8a8a90);
+    return son.vide();
+  }
