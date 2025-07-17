@@ -272,3 +272,7 @@ function actionEnCours(j, dt) {
     if (A.t > 0.04 && A.t < 0.36) j.invul = Math.max(j.invul, 0.02);
     if (Math.floor(A.t / 0.06) !== Math.floor((A.t - dt) / 0.06)) j.fantomes.push({ x: j.x, y: j.y, t: 0, pose: posePerso(j), flip: j.face.x < 0 });
     if (A.t >= 0.46) j.action = null;
+    else if (A.t > 0.34 && j.tamponClic > 0 && j.stam > 0) lanceAttaque(j, 2);
+    return;
+  }
+  if (A.type === "attaque") {
