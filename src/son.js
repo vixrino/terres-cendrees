@@ -11,3 +11,8 @@ export function initSon() {
     bruit = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
     const d = bruit.getChannelData(0);
     for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  } catch (e) {
+    ctx = null;
+  }
+}
+
