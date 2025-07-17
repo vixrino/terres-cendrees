@@ -88,3 +88,7 @@ export function blesse(e, dmg, o = {}) {
   if (e.mort || e.invincible) return;
   dmg = Math.round(dmg * (e.gele > 0 ? 1.2 : 1));
   e.hp -= dmg;
+  e.flash = 0.1;
+  e.barre = 3;
+  if (e.etat === "repos" || e.etat === "dort") e.etat = e.boss ? e.etat : "chasse";
+  texte(e.x + (Math.random() - 0.5) * 10, e.y - (e.boss ? 70 : 38), dmg, o.crit ? 0xff4ad8ff : 0xffffffff, o.crit);
