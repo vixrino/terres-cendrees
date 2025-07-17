@@ -249,3 +249,7 @@ function blink(j, v) {
   j.x = x;
   j.y = y;
   j.invul = Math.max(j.invul, 0.25);
+  fx("blinkIn", { x, y, flip: v.x < 0 });
+  j.action = { type: "pause", t: 0, duree: 0.15 };
+}
+
