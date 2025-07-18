@@ -285,3 +285,12 @@ function actionEnCours(j, dt) {
       const flip = j.face.x < 0;
       const ang = (flip ? Math.atan2(-j.face.y, -j.face.x) : Math.atan2(j.face.y, j.face.x)) * 0.45;
       fx(NOMS_FX[A.n], { x: j.x, y: j.y, flip, angle: ang, light: 0.8 });
+    }
+    for (const h of a.mod.act.hits) {
+      if (t0 < h.t && A.t >= h.t) frappe(j, a, A);
+    }
+    const fin = a.mod.act.poses[a.mod.act.poses.length - 1][0];
+    const hitFin = a.mod.act.hits[a.mod.act.hits.length - 1].t;
+    // enchainer le combo
+    if (A.t > hitFin + 0.05 && j.tamponClic > 0 && j.stam > 0) {
+      lanceAttaque(j, (A.n + 1) % COMBO.length);
