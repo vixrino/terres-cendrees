@@ -16,3 +16,9 @@ export function initSon() {
   }
 }
 
+export function basculeMuet() {
+  muet = !muet;
+  if (maitre) maitre.gain.value = muet ? 0 : 0.5;
+  return muet;
+}
+
