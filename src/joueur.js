@@ -276,3 +276,12 @@ function actionEnCours(j, dt) {
     return;
   }
   if (A.type === "attaque") {
+    const a = A.a;
+    const t0 = A.t;
+    A.t += dt * a.vit;
+    // petit pas en avant pendant l'elan
+    if (A.t < 0.1) deplace(j, j.face.x * 22 * dt, j.face.y * 22 * dt);
+    if (t0 < 0 && A.t >= 0) {
+      const flip = j.face.x < 0;
+      const ang = (flip ? Math.atan2(-j.face.y, -j.face.x) : Math.atan2(j.face.y, j.face.x)) * 0.45;
+      fx(NOMS_FX[A.n], { x: j.x, y: j.y, flip, angle: ang, light: 0.8 });
