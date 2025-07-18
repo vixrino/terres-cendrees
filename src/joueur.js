@@ -294,3 +294,12 @@ function actionEnCours(j, dt) {
     // enchainer le combo
     if (A.t > hitFin + 0.05 && j.tamponClic > 0 && j.stam > 0) {
       lanceAttaque(j, (A.n + 1) % COMBO.length);
+      return;
+    }
+    if (A.t > hitFin + 0.08 && (appuye("Space"))) {
+      j.action = null;
+      lanceRoulade(j);
+      return;
+    }
+    if (A.t > hitFin + 0.2 && (souris.droit || touches.has("ArrowLeft") || touches.has("ArrowRight") || touches.has("ArrowUp") || touches.has("ArrowDown"))) {
+      j.action = null;
