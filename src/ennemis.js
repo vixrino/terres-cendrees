@@ -99,3 +99,7 @@ export function blesse(e, dmg, o = {}) {
     if (!e.fxGel || e.fxGel.done()) e.fxGel = fx("frozen", { x: e.x, y: e.y, suit: e });
     if (!e.boss) e.action = null;
   }
+  if (o.brule) {
+    e.brule = o.brule;
+    if (!e.fxFeu || e.fxFeu.done()) e.fxFeu = fx("burning", { x: e.x, y: e.y, suit: e });
+  }
