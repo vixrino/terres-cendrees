@@ -92,3 +92,10 @@ export function blesse(e, dmg, o = {}) {
   e.barre = 3;
   if (e.etat === "repos" || e.etat === "dort") e.etat = e.boss ? e.etat : "chasse";
   texte(e.x + (Math.random() - 0.5) * 10, e.y - (e.boss ? 70 : 38), dmg, o.crit ? 0xff4ad8ff : 0xffffffff, o.crit);
+  fx(o.crit ? "critHit" : "hitSpark", { x: e.x, y: e.y - (e.boss ? 30 : 16), flip: (o.kx || 0) < 0, light: 0.8 });
+  son.touche();
+  if (o.gele) {
+    e.gele = Math.max(e.gele, o.gele);
+    if (!e.fxGel || e.fxGel.done()) e.fxGel = fx("frozen", { x: e.x, y: e.y, suit: e });
+    if (!e.boss) e.action = null;
+  }
