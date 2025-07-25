@@ -311,3 +311,12 @@ function actionEnCours(j, dt) {
     }
     return;
   }
+  if (A.type === "sortQ") {
+    A.t += dt;
+    if (A.t >= 0.16 && !A.parti) {
+      A.parti = true;
+      const v = A.v;
+      tireBoule(j.x + v.x * 10, j.y - 14 + v.y * 10, v.x, v.y);
+      son.feu();
+    }
+    if (A.t > 0.32) j.action = null;
