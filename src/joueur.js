@@ -303,3 +303,11 @@ function actionEnCours(j, dt) {
     }
     if (A.t > hitFin + 0.2 && (souris.droit || touches.has("ArrowLeft") || touches.has("ArrowRight") || touches.has("ArrowUp") || touches.has("ArrowDown"))) {
       j.action = null;
+      return;
+    }
+    if (A.t >= Math.min(fin, hitFin + 0.45)) {
+      j.action = null;
+      j.combo = 0;
+    }
+    return;
+  }
