@@ -22,3 +22,7 @@ export function basculeMuet() {
   return muet;
 }
 
+function souffle(dur, freq, q, vol, glisse = 1, type = "bandpass") {
+  if (!ctx) return;
+  const t = ctx.currentTime;
+  const s = ctx.createBufferSource();
