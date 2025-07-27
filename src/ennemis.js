@@ -103,3 +103,7 @@ export function blesse(e, dmg, o = {}) {
     e.brule = o.brule;
     if (!e.fxFeu || e.fxFeu.done()) e.fxFeu = fx("burning", { x: e.x, y: e.y, suit: e });
   }
+  if (o.kx !== undefined && !e.boss) {
+    const l = Math.hypot(o.kx, o.ky) || 1;
+    deplace(e, (o.kx / l) * 5, (o.ky / l) * 5);
+  }
