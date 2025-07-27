@@ -320,3 +320,12 @@ function actionEnCours(j, dt) {
       son.feu();
     }
     if (A.t > 0.32) j.action = null;
+    return;
+  }
+  if (A.type === "sortW") {
+    A.t += dt;
+    if (A.t >= 0.62 && !A.fait) {
+      A.fait = true;
+      secoue(3);
+      for (const e of jeu.ennemis) {
+        if (!e.mort && dsol(e.x - j.x, e.y - j.y) < 96 + e.rayon) blesse(e, 48 * multInt(j), { gele: e.boss ? 1 : 3, kx: e.x - j.x, ky: e.y - j.y });
