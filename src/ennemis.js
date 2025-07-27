@@ -107,3 +107,11 @@ export function blesse(e, dmg, o = {}) {
     const l = Math.hypot(o.kx, o.ky) || 1;
     deplace(e, (o.kx / l) * 5, (o.ky / l) * 5);
   }
+  e.poise -= dmg;
+  if (e.poise <= 0) {
+    e.poise = e.T.poise;
+    e.chancelle = e.boss ? 1.6 : 1.1;
+    e.action = null;
+    fx("stunned", { x: e.x, y: e.y - (e.boss ? 40 : 0), suit: e });
+    if (e.boss) texte(e.x, e.y - 90, "BRISE !", 0xff40d0ff, true);
+  } else if (e.T.coupe && e.action && e.action.t < 0) {
