@@ -115,3 +115,9 @@ export function blesse(e, dmg, o = {}) {
     fx("stunned", { x: e.x, y: e.y - (e.boss ? 40 : 0), suit: e });
     if (e.boss) texte(e.x, e.y - 90, "BRISE !", 0xff40d0ff, true);
   } else if (e.T.coupe && e.action && e.action.t < 0) {
+    e.action = null;
+    e.cd = 0.5;
+  }
+  if (e.hp <= 0) meurt(e);
+}
+
