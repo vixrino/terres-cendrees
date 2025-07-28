@@ -339,3 +339,12 @@ function actionEnCours(j, dt) {
     if (A.t > 0.45) j.action = null;
     return;
   }
+  if (A.type === "boire") {
+    A.t += dt;
+    deplacement(j, dt, 0.35);
+    if (A.t > 0.45 && !A.soigne) {
+      A.soigne = true;
+      const gain = Math.round(hpMax(j) * 0.45);
+      j.hp = Math.min(hpMax(j), j.hp + gain);
+      texte(j.x, j.y - 40, "+" + gain, 0xff7ee88a, true);
+      fx("heal", { x: j.x, y: j.y, suit: j, palette: COULEURS.soin });
