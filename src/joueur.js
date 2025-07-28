@@ -353,3 +353,9 @@ function actionEnCours(j, dt) {
     if (A.t > 0.95) j.action = null;
     return;
   }
+  if (A.type === "pause" || A.type === "touche") {
+    A.t += dt;
+    if (A.t > (A.duree || 0.3)) j.action = null;
+  }
+}
+
