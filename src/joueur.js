@@ -348,3 +348,8 @@ function actionEnCours(j, dt) {
       j.hp = Math.min(hpMax(j), j.hp + gain);
       texte(j.x, j.y - 40, "+" + gain, 0xff7ee88a, true);
       fx("heal", { x: j.x, y: j.y, suit: j, palette: COULEURS.soin });
+      son.soin();
+    }
+    if (A.t > 0.95) j.action = null;
+    return;
+  }
