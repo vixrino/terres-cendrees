@@ -334,3 +334,8 @@ function actionEnCours(j, dt) {
     if (A.t > 0.75) j.action = null;
     return;
   }
+  if (A.type === "sortR") {
+    A.t += dt;
+    if (A.t > 0.45) j.action = null;
+    return;
+  }
