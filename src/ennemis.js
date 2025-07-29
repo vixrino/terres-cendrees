@@ -121,3 +121,7 @@ export function blesse(e, dmg, o = {}) {
   if (e.hp <= 0) meurt(e);
 }
 
+function meurt(e) {
+  e.mort = true;
+  e.hp = 0;
+  e.tMort = 0;
