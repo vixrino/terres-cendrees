@@ -359,3 +359,7 @@ function actionEnCours(j, dt) {
   }
 }
 
+function frappe(j, a, A) {
+  const ang = Math.atan2(j.face.y, j.face.x);
+  const zone = { type: "cone", x: j.x, y: j.y, r: a.portee, a: ang, arc: a.arc };
+  let touche = false;
