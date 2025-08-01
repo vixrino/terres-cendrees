@@ -125,3 +125,7 @@ function meurt(e) {
   e.mort = true;
   e.hp = 0;
   e.tMort = 0;
+  e.action = null;
+  const j = jeu.joueur;
+  gagneRunes(j, e.T.runes);
+  texte(e.x, e.y - 50, "+" + e.T.runes, 0xff4ad8ff);
