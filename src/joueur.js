@@ -363,3 +363,11 @@ function frappe(j, a, A) {
   const ang = Math.atan2(j.face.y, j.face.x);
   const zone = { type: "cone", x: j.x, y: j.y, r: a.portee, a: ang, arc: a.arc };
   let touche = false;
+  for (const e of jeu.ennemis) {
+    if (e.mort) continue;
+    if (dans(zone, e.x, e.y, e.rayon)) {
+      const crit = A.n === 2;
+      blesse(e, a.dmg * multFor(j) * (0.9 + Math.random() * 0.2), { crit, kx: e.x - j.x, ky: e.y - j.y });
+      touche = true;
+    }
+  }
