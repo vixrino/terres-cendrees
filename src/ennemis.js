@@ -133,3 +133,12 @@ function meurt(e) {
   if (e.T.vol) fx("poof", { x: e.x, y: e.y - 20, palette: COULEURS.ombre });
   else fx("soulRise", { x: e.x, y: e.y, palette: e.boss ? COULEURS.or : COULEURS.arcane });
   if (e.fxGel) e.fxGel.stop();
+  if (e.fxFeu) e.fxFeu.stop();
+  if (e.aura) e.aura.stop();
+  if (e.boss) {
+    jeu.sauve.bossMorts.push(e.type);
+    jeu.boss = null;
+    musiqueBoss(false);
+    secoue(8);
+    fx("holyPillar", { x: e.x, y: e.y, palette: COULEURS.or });
+    if (jeu.surBossMort) jeu.surBossMort(e);
