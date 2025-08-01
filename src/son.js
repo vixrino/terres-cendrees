@@ -30,3 +30,7 @@ function souffle(dur, freq, q, vol, glisse = 1, type = "bandpass") {
   const f = ctx.createBiquadFilter();
   f.type = type;
   f.frequency.setValueAtTime(freq, t);
+  f.frequency.exponentialRampToValueAtTime(Math.max(40, freq * glisse), t + dur);
+  f.Q.value = q;
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(vol, t);
