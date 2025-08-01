@@ -129,3 +129,7 @@ function meurt(e) {
   const j = jeu.joueur;
   gagneRunes(j, e.T.runes);
   texte(e.x, e.y - 50, "+" + e.T.runes, 0xff4ad8ff);
+  son.runes();
+  if (e.T.vol) fx("poof", { x: e.x, y: e.y - 20, palette: COULEURS.ombre });
+  else fx("soulRise", { x: e.x, y: e.y, palette: e.boss ? COULEURS.or : COULEURS.arcane });
+  if (e.fxGel) e.fxGel.stop();
