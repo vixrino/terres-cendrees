@@ -26,3 +26,7 @@ function souffle(dur, freq, q, vol, glisse = 1, type = "bandpass") {
   if (!ctx) return;
   const t = ctx.currentTime;
   const s = ctx.createBufferSource();
+  s.buffer = bruit;
+  const f = ctx.createBiquadFilter();
+  f.type = type;
+  f.frequency.setValueAtTime(freq, t);
