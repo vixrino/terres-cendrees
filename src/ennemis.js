@@ -142,3 +142,8 @@ function meurt(e) {
     secoue(8);
     fx("holyPillar", { x: e.x, y: e.y, palette: COULEURS.or });
     if (jeu.surBossMort) jeu.surBossMort(e);
+  }
+}
+
+// ------------------------------------------------------------ mise a jour
+
