@@ -378,3 +378,9 @@ function frappe(j, a, A) {
   }
 }
 
+function tireBoule(x, y, vx, vy) {
+  const ang = Math.atan2(vy, vx);
+  const p = {
+    x, y, vx: vx * 240, vy: vy * 240, vie: 1.2, ami: true, rayon: 7, dmg: 58 * multInt(jeu.joueur),
+    fx: fx("fireball", { x, y, angle: ang, light: 1 }),
+  };
