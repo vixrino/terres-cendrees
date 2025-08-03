@@ -371,3 +371,10 @@ function frappe(j, a, A) {
       touche = true;
     }
   }
+  if (touche) {
+    j.fp = Math.min(fpMax(j), j.fp + 3);
+    fige(0.06);
+    secoue(A.n === 2 ? 3 : 1.5);
+  }
+}
+
