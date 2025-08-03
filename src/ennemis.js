@@ -147,3 +147,12 @@ function meurt(e) {
 
 // ------------------------------------------------------------ mise a jour
 
+export function majEnnemis(dt) {
+  const j = jeu.joueur;
+  for (const e of jeu.ennemis) {
+    e.t += dt;
+    e.flash = Math.max(0, e.flash - dt);
+    e.barre = Math.max(0, e.barre - dt);
+    if (e.sprite) {
+      e.sprite.options.x = e.x;
+      e.sprite.options.y = e.y - 22 + Math.sin(e.t * 3) * 3;
