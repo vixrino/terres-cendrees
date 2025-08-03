@@ -384,3 +384,7 @@ function tireBoule(x, y, vx, vy) {
     x, y, vx: vx * 240, vy: vy * 240, vie: 1.2, ami: true, rayon: 7, dmg: 58 * multInt(jeu.joueur),
     fx: fx("fireball", { x, y, angle: ang, light: 1 }),
   };
+  p.fx.suit = p;
+  jeu.projectiles.push(p);
+}
+
