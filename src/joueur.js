@@ -392,3 +392,7 @@ export function blesseJoueur(dmg, o = {}) {
   const j = jeu.joueur;
   if (!j || j.mort || jeu.mode !== "jeu") return false;
   if (j.invul > 0) return false;
+  dmg = Math.round(dmg * (0.92 + Math.random() * 0.16));
+  j.hp -= dmg;
+  j.flash = 0.12;
+  j.invul = 0.45;
