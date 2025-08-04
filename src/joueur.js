@@ -396,3 +396,7 @@ export function blesseJoueur(dmg, o = {}) {
   j.hp -= dmg;
   j.flash = 0.12;
   j.invul = 0.45;
+  texte(j.x, j.y - 40, dmg, 0xffff4a4a, dmg > 60);
+  fx("hitSpark", { x: j.x, y: j.y - 16, palette: COULEURS.sang, flip: (o.kx || 0) > 0 });
+  son.touche();
+  secoue(dmg > 60 ? 6 : 3);
