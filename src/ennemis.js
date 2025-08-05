@@ -165,3 +165,12 @@ export function majEnnemis(dt) {
     }
     if (e.brule > 0) {
       e.brule -= dt;
+      e.feuTick = (e.feuTick || 0) + dt;
+      if (e.feuTick > 0.5) {
+        e.feuTick = 0;
+        e.hp -= 8;
+        texte(e.x, e.y - 30, 8, 0xff3a8aff);
+        if (e.hp <= 0) { meurt(e); continue; }
+      }
+      if (e.brule <= 0 && e.fxFeu) e.fxFeu.stop();
+    }
