@@ -40,3 +40,7 @@ function souffle(dur, freq, q, vol, glisse = 1, type = "bandpass") {
   s.stop(t + dur);
 }
 
+function ton(dur, f0, f1, vol, type = "sine", delai = 0) {
+  if (!ctx) return;
+  const t = ctx.currentTime + delai;
+  const o = ctx.createOscillator();
