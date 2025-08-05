@@ -400,3 +400,7 @@ export function blesseJoueur(dmg, o = {}) {
   fx("hitSpark", { x: j.x, y: j.y - 16, palette: COULEURS.sang, flip: (o.kx || 0) > 0 });
   son.touche();
   secoue(dmg > 60 ? 6 : 3);
+  fige(dmg > 60 ? 0.09 : 0.04);
+  document.body.classList.remove("aie");
+  void document.body.offsetWidth;
+  document.body.classList.add("aie");
