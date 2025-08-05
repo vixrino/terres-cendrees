@@ -156,3 +156,12 @@ export function majEnnemis(dt) {
     if (e.sprite) {
       e.sprite.options.x = e.x;
       e.sprite.options.y = e.y - 22 + Math.sin(e.t * 3) * 3;
+      e.sprite.options.flip = e.face.x < 0;
+      e.sprite.update(dt * (e.gele > 0 ? 0 : 1));
+    }
+    if (e.mort) {
+      e.tMort += dt;
+      continue;
+    }
+    if (e.brule > 0) {
+      e.brule -= dt;
