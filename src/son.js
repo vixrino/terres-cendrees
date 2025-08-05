@@ -34,3 +34,9 @@ function souffle(dur, freq, q, vol, glisse = 1, type = "bandpass") {
   f.Q.value = q;
   const g = ctx.createGain();
   g.gain.setValueAtTime(vol, t);
+  g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  s.connect(f).connect(g).connect(maitre);
+  s.start(t, Math.random() * 0.5);
+  s.stop(t + dur);
+}
+
