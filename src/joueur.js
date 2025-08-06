@@ -404,3 +404,7 @@ export function blesseJoueur(dmg, o = {}) {
   document.body.classList.remove("aie");
   void document.body.offsetWidth;
   document.body.classList.add("aie");
+  if (o.kx !== undefined) {
+    const l = Math.hypot(o.kx, o.ky) || 1;
+    deplace(j, (o.kx / l) * (o.pousse || 8), (o.ky / l) * (o.pousse || 8));
+  }
