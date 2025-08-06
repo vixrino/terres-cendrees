@@ -415,3 +415,7 @@ export function blesseJoueur(dmg, o = {}) {
     j.action = { type: "mort", t: 0 };
     return true;
   }
+  if (dmg > 50 && j.action && j.action.type !== "roulade") j.action = { type: "touche", t: 0, duree: 0.3 };
+  return true;
+}
+
