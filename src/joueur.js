@@ -419,3 +419,7 @@ export function blesseJoueur(dmg, o = {}) {
   return true;
 }
 
+function posePerso(j) {
+  const base = ARMES.epee;
+  const A = j.action;
+  const yaw = lacet(j.face.x, j.face.y);
