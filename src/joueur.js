@@ -408,3 +408,10 @@ export function blesseJoueur(dmg, o = {}) {
     const l = Math.hypot(o.kx, o.ky) || 1;
     deplace(j, (o.kx / l) * (o.pousse || 8), (o.ky / l) * (o.pousse || 8));
   }
+  if (o.racine) j.racine = o.racine;
+  if (j.hp <= 0) {
+    j.hp = 0;
+    j.mort = true;
+    j.action = { type: "mort", t: 0 };
+    return true;
+  }
