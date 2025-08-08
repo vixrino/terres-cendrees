@@ -436,3 +436,7 @@ function posePerso(j) {
   return { ...p, yaw: (p.yaw || 0) + yaw };
 }
 
+export function dessineJoueur(frame, j) {
+  const pose = posePerso(j);
+  const flip = j.face.x < 0;
+  for (const f of j.fantomes) dessinePerso(frame, f.pose, f.x, f.y, { flip: f.flip, pal: PALS.heros, teinte: 0xffa86a4a, a: 0.45 - f.t });
