@@ -174,3 +174,12 @@ export function majEnnemis(dt) {
       }
       if (e.brule <= 0 && e.fxFeu) e.fxFeu.stop();
     }
+    if (e.gele > 0) {
+      e.gele -= dt;
+      if (e.gele <= 0 && e.fxGel) e.fxGel.stop();
+      if (!e.boss) continue;
+    }
+    if (e.chancelle > 0) {
+      e.chancelle -= dt;
+      continue;
+    }
