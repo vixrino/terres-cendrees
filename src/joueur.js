@@ -423,3 +423,7 @@ function posePerso(j) {
   const base = ARMES.epee;
   const A = j.action;
   const yaw = lacet(j.face.x, j.face.y);
+  let p;
+  if (!A) p = j.vitesse ? marche(base, j.phase) : respire(base, jeu.t);
+  else if (A.type === "roulade") p = roulade(base, A.t);
+  else if (A.type === "attaque") p = poseAttaque(A.a.mod, A.t, ARMES.epee);
