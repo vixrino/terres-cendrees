@@ -431,3 +431,8 @@ function posePerso(j) {
   else if (A.type === "sortW" || A.type === "sortR") p = bras_leves(base);
   else if (A.type === "boire") p = { ...base, fx: 6, fy: -30, bx: 9, by: -21, hy: -2 };
   else if (A.type === "mort") p = mort(base, A.t);
+  else if (A.type === "touche") p = chancelle(base, A.t);
+  else p = respire(base, jeu.t);
+  return { ...p, yaw: (p.yaw || 0) + yaw };
+}
+
