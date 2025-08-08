@@ -440,3 +440,9 @@ export function dessineJoueur(frame, j) {
   const pose = posePerso(j);
   const flip = j.face.x < 0;
   for (const f of j.fantomes) dessinePerso(frame, f.pose, f.x, f.y, { flip: f.flip, pal: PALS.heros, teinte: 0xffa86a4a, a: 0.45 - f.t });
+  let a = 1;
+  if (j.mort) a = Math.max(0, 1 - Math.max(0, j.action.t - 1.2));
+  if (j.invul > 0 && !j.action && Math.floor(jeu.t * 20) % 2) a = 0.6;
+  dessinePerso(frame, pose, j.x, j.y, { flip, pal: PALS.heros, teinte: j.flash > 0 ? teinteBlanc() : 0, a });
+}
+
