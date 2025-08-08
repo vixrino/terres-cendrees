@@ -446,3 +446,7 @@ export function dessineJoueur(frame, j) {
   dessinePerso(frame, pose, j.x, j.y, { flip, pal: PALS.heros, teinte: j.flash > 0 ? teinteBlanc() : 0, a });
 }
 
+export function ombreJoueur(frame, j) {
+  ombre(frame, j.x, j.y, 9, 3);
+}
+
