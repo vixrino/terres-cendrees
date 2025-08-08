@@ -427,3 +427,7 @@ function posePerso(j) {
   if (!A) p = j.vitesse ? marche(base, j.phase) : respire(base, jeu.t);
   else if (A.type === "roulade") p = roulade(base, A.t);
   else if (A.type === "attaque") p = poseAttaque(A.a.mod, A.t, ARMES.epee);
+  else if (A.type === "sortQ") p = incante(base, A.t * 3);
+  else if (A.type === "sortW" || A.type === "sortR") p = bras_leves(base);
+  else if (A.type === "boire") p = { ...base, fx: 6, fy: -30, bx: 9, by: -21, hy: -2 };
+  else if (A.type === "mort") p = mort(base, A.t);
