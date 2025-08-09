@@ -450,3 +450,8 @@ export function ombreJoueur(frame, j) {
   ombre(frame, j.x, j.y, 9, 3);
 }
 
+export function gagneRunes(j, n) {
+  j.runes += n;
+}
+
+export { sauvegarde };
