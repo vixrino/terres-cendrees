@@ -44,3 +44,7 @@ function ton(dur, f0, f1, vol, type = "sine", delai = 0) {
   if (!ctx) return;
   const t = ctx.currentTime + delai;
   const o = ctx.createOscillator();
+  o.type = type;
+  o.frequency.setValueAtTime(f0, t);
+  o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + dur);
+  const g = ctx.createGain();
