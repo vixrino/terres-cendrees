@@ -183,3 +183,8 @@ export function majEnnemis(dt) {
       e.chancelle -= dt;
       continue;
     }
+    if (e.boss) majBoss(e, dt * (e.gele > 0 ? 0.5 : 1), j);
+    else majNormal(e, dt, j);
+  }
+}
+
