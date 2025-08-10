@@ -188,3 +188,7 @@ export function majEnnemis(dt) {
   }
 }
 
+function majNormal(e, dt, j) {
+  const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy);
+  const T = e.T;
+  e.cd -= dt;
