@@ -52,3 +52,7 @@ function ton(dur, f0, f1, vol, type = "sine", delai = 0) {
   g.gain.exponentialRampToValueAtTime(vol, t + 0.01);
   g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   o.connect(g).connect(maitre);
+  o.start(t);
+  o.stop(t + dur + 0.05);
+}
+
