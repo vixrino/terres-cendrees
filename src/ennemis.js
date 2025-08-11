@@ -196,3 +196,11 @@ function majNormal(e, dt, j) {
     e.etat = "retour";
   }
   if (e.action) return actionEnnemi(e, dt, j);
+  if (e.etat === "repos") {
+    if (d < T.aggro && voit(e.x, e.y - 6, j.x, j.y - 6)) {
+      e.etat = "chasse";
+      texte(e.x, e.y - 44, "!", 0xff3a3aff, true);
+    }
+    e.phase += dt * 0.5;
+    return;
+  }
