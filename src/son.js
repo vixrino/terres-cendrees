@@ -56,3 +56,7 @@ function ton(dur, f0, f1, vol, type = "sine", delai = 0) {
   o.stop(t + dur + 0.05);
 }
 
+export const son = {
+  coup: () => souffle(0.18, 2400, 1.2, 0.35, 0.3),
+  touche: () => { souffle(0.12, 900, 0.8, 0.5, 0.4); ton(0.12, 180, 60, 0.3, "square"); },
+  lourd: () => { souffle(0.5, 400, 0.7, 0.8, 0.2, "lowpass"); ton(0.4, 90, 30, 0.5, "sine"); },
