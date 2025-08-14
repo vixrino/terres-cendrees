@@ -211,3 +211,7 @@ function majNormal(e, dt, j) {
     if (!j.mort && d < T.aggro * 0.6) e.etat = "chasse";
     return;
   }
+  // chasse
+  if (Math.hypot(e.x - e.ox, e.y - e.oy) > 420) { e.etat = "retour"; return; }
+  if (T.vol) return majCrane(e, dt, j, dx, dy, d);
+  const portee = T.attaques[0].portee;
