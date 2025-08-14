@@ -215,3 +215,10 @@ function majNormal(e, dt, j) {
   if (Math.hypot(e.x - e.ox, e.y - e.oy) > 420) { e.etat = "retour"; return; }
   if (T.vol) return majCrane(e, dt, j, dx, dy, d);
   const portee = T.attaques[0].portee;
+  if (d < portee * 0.85 && e.cd <= 0) {
+    const possibles = T.attaques.filter((a) => d < a.portee * 0.9);
+    const a = possibles[Math.floor(Math.random() * possibles.length)] || T.attaques[0];
+    e.face = { x: dx / d, y: dy / d };
+    e.action = { type: "attaque", a, t: a.mod.act.poses[0][0], fxLance: false };
+    return;
+  }
