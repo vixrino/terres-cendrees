@@ -204,3 +204,10 @@ function majNormal(e, dt, j) {
     e.phase += dt * 0.5;
     return;
   }
+  if (e.etat === "retour") {
+    const rx = e.ox - e.x, ry = e.oy - e.y, rd = Math.hypot(rx, ry);
+    if (rd < 4) { e.etat = "repos"; e.hp = e.hpMax; return; }
+    marcheVers(e, rx / rd, ry / rd, T.vit * 1.3, dt);
+    if (!j.mort && d < T.aggro * 0.6) e.etat = "chasse";
+    return;
+  }
