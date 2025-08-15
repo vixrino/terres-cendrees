@@ -64,3 +64,7 @@ export const son = {
   feu: () => { souffle(0.5, 1200, 0.5, 0.35, 0.3); ton(0.3, 300, 120, 0.1, "sawtooth"); },
   explosion: () => { souffle(0.9, 300, 0.5, 0.9, 0.15, "lowpass"); ton(0.6, 70, 25, 0.5); },
   glace: () => { souffle(0.8, 5000, 3, 0.25, 0.5); ton(0.6, 1800, 900, 0.06, "triangle"); },
+  blink: () => { ton(0.25, 300, 1600, 0.12, "triangle"); souffle(0.3, 3000, 2, 0.15, 0.5); },
+  soin: () => { ton(0.5, 523, 523, 0.12, "triangle"); ton(0.5, 659, 659, 0.1, "triangle", 0.08); ton(0.7, 784, 784, 0.1, "triangle", 0.16); },
+  grace: () => { ton(1.2, 392, 392, 0.1, "sine"); ton(1.2, 587, 587, 0.08, "sine", 0.15); ton(1.6, 784, 784, 0.07, "sine", 0.3); },
+  mort: () => { ton(2.5, 110, 55, 0.4, "sawtooth"); ton(2.5, 116, 58, 0.3, "sawtooth"); souffle(2, 200, 0.5, 0.4, 0.5, "lowpass"); },
