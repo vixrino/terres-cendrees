@@ -222,3 +222,12 @@ function majNormal(e, dt, j) {
     e.action = { type: "attaque", a, t: a.mod.act.poses[0][0], fxLance: false };
     return;
   }
+  if (T.teleporte && e.cd <= 0 && d > 70 && d < 200 && Math.random() < dt * 0.8) {
+    // le faucheur reapparait derriere le joueur
+    const bx = j.x - j.face.x * 40, by = j.y - j.face.y * 30;
+    if (estSol(bx, by)) {
+      fx("blinkOut", { x: e.x, y: e.y, palette: COULEURS.ombre });
+      e.x = bx; e.y = by;
+      fx("blinkIn", { x: e.x, y: e.y, palette: COULEURS.ombre });
+      e.cd = 0.25;
+      son.blink();
