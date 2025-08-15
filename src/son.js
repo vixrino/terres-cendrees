@@ -68,3 +68,9 @@ export const son = {
   soin: () => { ton(0.5, 523, 523, 0.12, "triangle"); ton(0.5, 659, 659, 0.1, "triangle", 0.08); ton(0.7, 784, 784, 0.1, "triangle", 0.16); },
   grace: () => { ton(1.2, 392, 392, 0.1, "sine"); ton(1.2, 587, 587, 0.08, "sine", 0.15); ton(1.6, 784, 784, 0.07, "sine", 0.3); },
   mort: () => { ton(2.5, 110, 55, 0.4, "sawtooth"); ton(2.5, 116, 58, 0.3, "sawtooth"); souffle(2, 200, 0.5, 0.4, 0.5, "lowpass"); },
+  victoire: () => { [262, 330, 392, 523].forEach((f, i) => ton(1.8, f, f, 0.12, "triangle", i * 0.12)); },
+  runes: () => ton(0.15, 1200, 1800, 0.06, "triangle"),
+  vide: () => ton(0.1, 200, 150, 0.08, "square"),
+  boss: () => { ton(2, 55, 50, 0.4, "sawtooth"); souffle(2, 150, 0.5, 0.5, 0.6, "lowpass"); },
+};
+
