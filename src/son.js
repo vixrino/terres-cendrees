@@ -74,3 +74,7 @@ export const son = {
   boss: () => { ton(2, 55, 50, 0.4, "sawtooth"); souffle(2, 150, 0.5, 0.5, 0.6, "lowpass"); },
 };
 
+// petite nappe sombre pendant les combats de boss
+let nappe = null;
+export function musiqueBoss(on) {
+  if (!ctx) return;
