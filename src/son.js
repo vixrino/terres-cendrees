@@ -60,3 +60,7 @@ export const son = {
   coup: () => souffle(0.18, 2400, 1.2, 0.35, 0.3),
   touche: () => { souffle(0.12, 900, 0.8, 0.5, 0.4); ton(0.12, 180, 60, 0.3, "square"); },
   lourd: () => { souffle(0.5, 400, 0.7, 0.8, 0.2, "lowpass"); ton(0.4, 90, 30, 0.5, "sine"); },
+  roulade: () => souffle(0.25, 600, 0.6, 0.25, 0.5),
+  feu: () => { souffle(0.5, 1200, 0.5, 0.35, 0.3); ton(0.3, 300, 120, 0.1, "sawtooth"); },
+  explosion: () => { souffle(0.9, 300, 0.5, 0.9, 0.15, "lowpass"); ton(0.6, 70, 25, 0.5); },
+  glace: () => { souffle(0.8, 5000, 3, 0.25, 0.5); ton(0.6, 1800, 900, 0.06, "triangle"); },
