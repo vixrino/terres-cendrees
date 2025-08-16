@@ -236,3 +236,8 @@ function majNormal(e, dt, j) {
   }
   // tourne autour quand il attend son cooldown
   let mx = dx / d, my = dy / d;
+  if (d < portee * 1.4 && e.cd > 0) {
+    const s = Math.sin(e.t * 0.7 + e.ox) > 0 ? 1 : -1;
+    mx = -dy / d * s * 0.8 - (dx / d) * 0.2;
+    my = dx / d * s * 0.8 - (dy / d) * 0.2;
+  }
