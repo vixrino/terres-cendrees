@@ -78,3 +78,12 @@ export const son = {
 let nappe = null;
 export function musiqueBoss(on) {
   if (!ctx) return;
+  if (on && !nappe) {
+    const g = ctx.createGain();
+    g.gain.value = 0;
+    g.gain.linearRampToValueAtTime(0.12, ctx.currentTime + 2);
+    const f = ctx.createBiquadFilter();
+    f.type = "lowpass";
+    f.frequency.value = 500;
+    const os = [55, 55.4, 82.4, 65.4].map((fr, i) => {
+      const o = ctx.createOscillator();
