@@ -231,3 +231,8 @@ function majNormal(e, dt, j) {
       fx("blinkIn", { x: e.x, y: e.y, palette: COULEURS.ombre });
       e.cd = 0.25;
       son.blink();
+      return;
+    }
+  }
+  // tourne autour quand il attend son cooldown
+  let mx = dx / d, my = dy / d;
