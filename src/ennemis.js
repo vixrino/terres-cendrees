@@ -241,3 +241,7 @@ function majNormal(e, dt, j) {
     mx = -dy / d * s * 0.8 - (dx / d) * 0.2;
     my = dx / d * s * 0.8 - (dy / d) * 0.2;
   }
+  marcheVers(e, mx, my, T.vit * (d < portee * 1.4 && e.cd > 0 ? 0.55 : 1), dt);
+  e.face = { x: dx / d, y: dy / d };
+}
+
