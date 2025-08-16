@@ -245,3 +245,10 @@ function majNormal(e, dt, j) {
   e.face = { x: dx / d, y: dy / d };
 }
 
+function marcheVers(e, ux, uy, v, dt) {
+  deplace(e, ux * v * dt, uy * v * dt);
+  e.face = { x: ux, y: uy };
+  e.phase += dt * 10 * (v / 50);
+  e.marche = 0.15;
+}
+
