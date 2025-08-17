@@ -256,3 +256,7 @@ function majCrane(e, dt, j, dx, dy, d) {
   e.face = { x: dx / d, y: dy / d };
   const ideal = 110;
   const s = Math.sin(e.t * 0.6 + e.ox) > 0 ? 1 : -1;
+  let mx = (dx / d) * (d > ideal ? 1 : -0.8) - (dy / d) * s * 0.6;
+  let my = (dy / d) * (d > ideal ? 1 : -0.8) + (dx / d) * s * 0.6;
+  const l = Math.hypot(mx, my) || 1;
+  deplace(e, (mx / l) * e.T.vit * dt, (my / l) * e.T.vit * dt);
