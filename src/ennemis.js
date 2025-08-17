@@ -260,3 +260,12 @@ function majCrane(e, dt, j, dx, dy, d) {
   let my = (dy / d) * (d > ideal ? 1 : -0.8) + (dx / d) * s * 0.6;
   const l = Math.hypot(mx, my) || 1;
   deplace(e, (mx / l) * e.T.vit * dt, (my / l) * e.T.vit * dt);
+  if (e.cd <= 0 && d < 220 && voit(e.x, e.y, j.x, j.y)) {
+    e.cd = 2.2 + Math.random();
+    const ax = j.x - e.x, ay = j.y - 12 - (e.y - 22), al = Math.hypot(ax, ay);
+    const p = {
+      x: e.x, y: e.y - 22, vx: (ax / al) * 125, vy: (ay / al) * 125, vie: 2.4, ami: false, rayon: 6, dmg: 32,
+      fx: fx("fireball", { x: e.x, y: e.y - 22, angle: Math.atan2(ay, ax), palette: COULEURS.arcane, light: 0.9 }),
+    };
+    p.fx.suit = p;
+    jeu.projectiles.push(p);
