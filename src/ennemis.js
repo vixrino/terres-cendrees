@@ -252,3 +252,7 @@ function marcheVers(e, ux, uy, v, dt) {
   e.marche = 0.15;
 }
 
+function majCrane(e, dt, j, dx, dy, d) {
+  e.face = { x: dx / d, y: dy / d };
+  const ideal = 110;
+  const s = Math.sin(e.t * 0.6 + e.ox) > 0 ? 1 : -1;
