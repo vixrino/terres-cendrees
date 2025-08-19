@@ -269,3 +269,7 @@ function majCrane(e, dt, j, dx, dy, d) {
     };
     p.fx.suit = p;
     jeu.projectiles.push(p);
+    son.feu();
+  }
+}
+
