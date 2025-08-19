@@ -87,3 +87,12 @@ export function musiqueBoss(on) {
     f.frequency.value = 500;
     const os = [55, 55.4, 82.4, 65.4].map((fr, i) => {
       const o = ctx.createOscillator();
+      o.type = i < 2 ? "sawtooth" : "triangle";
+      o.frequency.value = fr;
+      o.connect(f);
+      o.start();
+      return o;
+    });
+    const lfo = ctx.createOscillator();
+    const lg = ctx.createGain();
+    lfo.frequency.value = 0.15;
