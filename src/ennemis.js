@@ -273,3 +273,12 @@ function majCrane(e, dt, j, dx, dy, d) {
   }
 }
 
+function actionEnnemi(e, dt, j) {
+  const A = e.action;
+  if (A.type === "attaque") {
+    const a = A.a;
+    const t0 = A.t;
+    A.t += dt * (a.vit || 1) * (e.rage ? 1.25 : 1);
+    // suit le joueur pendant l'elan
+    if (A.t < -0.18) {
+      const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
