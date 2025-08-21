@@ -96,3 +96,9 @@ export function musiqueBoss(on) {
     const lfo = ctx.createOscillator();
     const lg = ctx.createGain();
     lfo.frequency.value = 0.15;
+    lg.gain.value = 300;
+    lfo.connect(lg).connect(f.frequency);
+    lfo.start();
+    f.connect(g).connect(maitre);
+    nappe = { g, os: [...os, lfo] };
+  } else if (!on && nappe) {
