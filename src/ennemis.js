@@ -282,3 +282,12 @@ function actionEnnemi(e, dt, j) {
     // suit le joueur pendant l'elan
     if (A.t < -0.18) {
       const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
+      e.face = { x: dx / d, y: dy / d };
+    }
+    if (A.t < 0.12 && A.t > -0.1) deplace(e, e.face.x * (a.avance || 30) * dt, e.face.y * (a.avance || 30) * dt);
+    if (t0 < 0 && A.t >= 0) {
+      const flip = e.face.x < 0;
+      const ang = (flip ? Math.atan2(-e.face.y, -e.face.x) : Math.atan2(e.face.y, e.face.x)) * 0.4;
+      const k = e.T.echelle || 1;
+      fx(a.fx, { x: e.x + e.face.x * (k - 1) * 14, y: e.y, flip, angle: ang, palette: a.pal, light: 0.8 });
+      if (a.lourd) { son.lourd(); secoue(4); } else son.coup();
