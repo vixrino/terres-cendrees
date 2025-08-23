@@ -291,3 +291,12 @@ function actionEnnemi(e, dt, j) {
       const k = e.T.echelle || 1;
       fx(a.fx, { x: e.x + e.face.x * (k - 1) * 14, y: e.y, flip, angle: ang, palette: a.pal, light: 0.8 });
       if (a.lourd) { son.lourd(); secoue(4); } else son.coup();
+    }
+    for (const h of a.mod.act.hits) {
+      if (t0 < h.t && A.t >= h.t) {
+        const zone = { type: "cone", x: e.x, y: e.y, r: a.portee, a: Math.atan2(e.face.y, e.face.x), arc: a.arc };
+        if (dans(zone, j.x, j.y, j.rayon)) blesseJoueur(a.dmg / a.mod.act.hits.length, { kx: j.x - e.x, ky: j.y - e.y, pousse: a.lourd ? 18 : 8 });
+        if (a.apres) a.apres(e);
+      }
+    }
+    const fin = a.mod.act.poses[a.mod.act.poses.length - 1][0];
