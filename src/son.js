@@ -102,3 +102,9 @@ export function musiqueBoss(on) {
     f.connect(g).connect(maitre);
     nappe = { g, os: [...os, lfo] };
   } else if (!on && nappe) {
+    const n = nappe;
+    nappe = null;
+    n.g.gain.linearRampToValueAtTime(0, ctx.currentTime + 1.5);
+    setTimeout(() => n.os.forEach((o) => o.stop()), 1600);
+  }
+}
