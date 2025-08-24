@@ -16,3 +16,7 @@ const SLOTS = [
   { k: "␣", code: "Space", fx: "poof", t: 0.25, o: { palette: COULEURS.cendre }, nom: "Roulade", desc: "Esquive avec invincibilité. Coûte de l'endurance." },
 ];
 
+// icone dessinee avec l'effet pixelfx lui-meme
+function icone(nom, t, o) {
+  const mod = MODS[nom];
+  const [w, h] = mod.meta.size;
