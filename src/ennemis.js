@@ -318,3 +318,8 @@ function actionEnnemi(e, dt, j) {
       e.action = null;
       e.cd = A.cdApres ?? 0.6;
     }
+  }
+}
+
+// ------------------------------------------------------------ boss
+
