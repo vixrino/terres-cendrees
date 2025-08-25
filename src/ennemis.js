@@ -323,3 +323,7 @@ function actionEnnemi(e, dt, j) {
 
 // ------------------------------------------------------------ boss
 
+export function reveilleBoss(id) {
+  const e = jeu.ennemis.find((x) => x.type === id && !x.mort);
+  if (!e) return;
+  e.etat = "combat";
