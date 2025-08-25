@@ -8,3 +8,7 @@ import { peuple, majEnnemis, majProjectiles, dessineEnnemi, ombreEnnemi, hauteur
 import { initHud, majHud, message, bandeau, invite, menuRepos, fermeRepos, majNomsTouches, resetBrume } from "./hud.js";
 import { initSon, son, musiqueBoss, basculeMuet } from "./son.js";
 
+const canvas = document.getElementById("ecran");
+const ctx = canvas.getContext("2d");
+let W = 480, H = 270, frame, img, fond;
+
