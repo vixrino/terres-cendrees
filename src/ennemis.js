@@ -309,3 +309,12 @@ function actionEnnemi(e, dt, j) {
       }
       e.cd = (e.boss ? 0.5 : 0.9) + Math.random() * (e.boss ? 0.6 : 0.9);
     }
+    return;
+  }
+  if (A.type === "anim") {
+    A.t += dt;
+    if (A.maj) A.maj(e, A, dt);
+    if (A.t >= A.duree) {
+      e.action = null;
+      e.cd = A.cdApres ?? 0.6;
+    }
