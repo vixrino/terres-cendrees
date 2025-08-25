@@ -24,3 +24,7 @@ function icone(nom, t, o) {
   const f = createFrame(w, h, -ox, -oy);
   const e = createFx(mod, { x: 0, y: 0, ...o });
   for (let s = 0; s < t; s += 1 / 30) e.update(1 / 30);
+  clearFrame(f);
+  e.draw(f);
+  const img = new ImageData(w, h);
+  composite(f, img.data, null);
