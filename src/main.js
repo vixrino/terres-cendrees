@@ -2,3 +2,9 @@ import { createFrame, clearFrame, createFx, composite, painterFor, hex } from ".
 import { jeu, dans, dsol, secoue, texte, majAlertes, sauvegarde, charge, efface } from "./etat.js";
 import { MODS, COULEURS, fx, majEffets, dessineEffets, viderEffets } from "./fx.js";
 import { genereMonde, copieFond, decors, blitSprite, lumieres, graces, portes, coffres, spriteCoffre, zoneA, zoneParId, LARG, HAUT } from "./monde.js";
+import { initInput, finFrame, souris, appuye, chargeNoms } from "./input.js";
+import { creeJoueur, majJoueur, dessineJoueur, ombreJoueur, remplit, majMinuteurs, videMinuteurs, niveau, hpMax } from "./joueur.js";
+import { peuple, majEnnemis, majProjectiles, dessineEnnemi, ombreEnnemi, hauteur, reveilleBoss } from "./ennemis.js";
+import { initHud, majHud, message, bandeau, invite, menuRepos, fermeRepos, majNomsTouches, resetBrume } from "./hud.js";
+import { initSon, son, musiqueBoss, basculeMuet } from "./son.js";
+
