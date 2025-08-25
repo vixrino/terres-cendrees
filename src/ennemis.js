@@ -300,3 +300,12 @@ function actionEnnemi(e, dt, j) {
       }
     }
     const fin = a.mod.act.poses[a.mod.act.poses.length - 1][0];
+    if (A.t >= fin * (a.coupeFin || 0.8)) {
+      e.action = null;
+      if (e.suite) {
+        e.action = e.suite();
+        e.suite = null;
+        return;
+      }
+      e.cd = (e.boss ? 0.5 : 0.9) + Math.random() * (e.boss ? 0.6 : 0.9);
+    }
