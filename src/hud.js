@@ -28,3 +28,10 @@ function icone(nom, t, o) {
   e.draw(f);
   const img = new ImageData(w, h);
   composite(f, img.data, null);
+  let x0 = w, y0 = h, x1 = 0, y1 = 0;
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < w; x++)
+      if (img.data[(y * w + x) * 4 + 3] > 40) {
+        x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
+      }
+  const tmp = document.createElement("canvas");
