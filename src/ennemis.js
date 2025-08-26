@@ -327,3 +327,7 @@ export function reveilleBoss(id) {
   const e = jeu.ennemis.find((x) => x.type === id && !x.mort);
   if (!e) return;
   e.etat = "combat";
+  e.cd = 1.2;
+  jeu.boss = e;
+  musiqueBoss(true);
+  son.boss();
