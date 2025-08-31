@@ -35,3 +35,7 @@ function icone(nom, t, o) {
         x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
       }
   const tmp = document.createElement("canvas");
+  tmp.width = w;
+  tmp.height = h;
+  tmp.getContext("2d").putImageData(img, 0, 0);
+  const c = document.createElement("canvas");
