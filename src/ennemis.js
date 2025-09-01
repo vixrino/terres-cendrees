@@ -331,3 +331,6 @@ export function reveilleBoss(id) {
   jeu.boss = e;
   musiqueBoss(true);
   son.boss();
+  secoue(4);
+}
+
