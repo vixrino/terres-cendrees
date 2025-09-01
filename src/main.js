@@ -12,3 +12,7 @@ const canvas = document.getElementById("ecran");
 const ctx = canvas.getContext("2d");
 let W = 480, H = 270, frame, img, fond;
 
+function taille() {
+  const k = Math.max(1, Math.floor(Math.min(innerWidth / 420, innerHeight / 240)));
+  W = Math.ceil(innerWidth / k);
+  H = Math.ceil(innerHeight / k);
