@@ -334,3 +334,7 @@ export function reveilleBoss(id) {
   secoue(4);
 }
 
+function attaqueBoss(e, mod, nomFx, o = {}) {
+  return { type: "attaque", a: { mod, fx: nomFx, ...o }, t: mod.act.poses[0][0] * (o.elan ?? 1) };
+}
+
