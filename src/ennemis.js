@@ -338,3 +338,11 @@ function attaqueBoss(e, mod, nomFx, o = {}) {
   return { type: "attaque", a: { mod, fx: nomFx, ...o }, t: mod.act.poses[0][0] * (o.elan ?? 1) };
 }
 
+function majBoss(e, dt, j) {
+  if (e.etat === "dort") return;
+  if (e.action) return actionEnnemi(e, dt, j);
+  if (j.mort) return;
+  const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
+  e.cd -= dt;
+  e.face = { x: dx / d, y: dy / d };
+
