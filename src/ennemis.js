@@ -346,3 +346,9 @@ function majBoss(e, dt, j) {
   e.cd -= dt;
   e.face = { x: dx / d, y: dy / d };
 
+  // passage en phase 2
+  if (!e.phase2 && e.hp < e.hpMax * 0.5) {
+    e.phase2 = true;
+    return transformation(e);
+  }
+
