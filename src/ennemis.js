@@ -352,3 +352,9 @@ function majBoss(e, dt, j) {
     return transformation(e);
   }
 
+  if (e.cd > 0) {
+    if (d > 60) marcheVers(e, dx / d, dy / d, e.T.vit * (e.rage ? 1.3 : 1), dt);
+    else marcheVers(e, -dy / d * 0.6, dx / d * 0.6, e.T.vit * 0.5, dt);
+    e.face = { x: dx / d, y: dy / d };
+    return;
+  }
