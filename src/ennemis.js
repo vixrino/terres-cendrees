@@ -358,3 +358,9 @@ function majBoss(e, dt, j) {
     e.face = { x: dx / d, y: dy / d };
     return;
   }
+  if (e.type === "varric") choixVarric(e, j, d);
+  else choixMalkhar(e, j, d);
+}
+
+const r = (n) => Math.floor(Math.random() * n);
+
