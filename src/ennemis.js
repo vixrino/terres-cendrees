@@ -364,3 +364,8 @@ function majBoss(e, dt, j) {
 
 const r = (n) => Math.floor(Math.random() * n);
 
+function choixVarric(e, j, d) {
+  const c = r(10);
+  if (d < 75 && c < 5) {
+    e.action = attaqueBoss(e, MODS.heavyCleave, "heavyCleave", { dmg: 95, portee: 78, arc: 1.8, lourd: true, avance: 50, pal: COULEURS.or, vit: e.rage ? 1.15 : 0.9, apres: (b) => fx("groundSlam", { x: b.x + b.face.x * 50, y: b.y + b.face.y * 30, reach: 50 }) });
+  } else if (d < 70 && c < 8) {
