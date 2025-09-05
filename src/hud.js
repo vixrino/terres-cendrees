@@ -39,3 +39,7 @@ function icone(nom, t, o) {
   tmp.height = h;
   tmp.getContext("2d").putImageData(img, 0, 0);
   const c = document.createElement("canvas");
+  c.width = c.height = 48;
+  const g = c.getContext("2d");
+  g.imageSmoothingEnabled = false;
+  g.fillStyle = "#0d0b12";
