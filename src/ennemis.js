@@ -377,3 +377,7 @@ function choixVarric(e, j, d) {
   }
 }
 
+function choixMalkhar(e, j, d) {
+  const c = r(12);
+  const P2 = e.phase2;
+  if (d < 80 && c < 4) {
