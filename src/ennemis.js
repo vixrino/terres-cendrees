@@ -373,3 +373,7 @@ function choixVarric(e, j, d) {
   } else if (c < 7 || d > 160) {
     saut(e, j, 110, 60);
   } else {
+    pics(e, j, 5, 60);
+  }
+}
+
