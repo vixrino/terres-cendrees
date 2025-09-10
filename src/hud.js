@@ -43,3 +43,9 @@ function icone(nom, t, o) {
   const g = c.getContext("2d");
   g.imageSmoothingEnabled = false;
   g.fillStyle = "#0d0b12";
+  g.fillRect(0, 0, 48, 48);
+  if (x1 > x0) {
+    const s = Math.max(x1 - x0, y1 - y0) + 4;
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    g.drawImage(tmp, cx - s / 2, cy - s / 2, s, s, 0, 0, 48, 48);
+  }
