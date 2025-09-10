@@ -16,3 +16,7 @@ function taille() {
   const k = Math.max(1, Math.floor(Math.min(innerWidth / 420, innerHeight / 240)));
   W = Math.ceil(innerWidth / k);
   H = Math.ceil(innerHeight / k);
+  canvas.width = W;
+  canvas.height = H;
+  canvas.style.width = W * k + "px";
+  canvas.style.height = H * k + "px";
