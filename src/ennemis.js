@@ -390,3 +390,7 @@ function choixMalkhar(e, j, d) {
       },
     });
   } else if (c < 6 && d > 70) {
+    charge(e, j);
+  } else if (c < 8) {
+    piliers(e, j, P2 ? 6 : 4);
+  } else if (P2 && c < 10) {
