@@ -381,3 +381,12 @@ function choixMalkhar(e, j, d) {
   const c = r(12);
   const P2 = e.phase2;
   if (d < 80 && c < 4) {
+    // double coup de grande epee
+    e.action = attaqueBoss(e, MODS.heavyCleave, "heavyCleave", {
+      dmg: 110, portee: 82, arc: 1.9, lourd: true, avance: 60, pal: COULEURS.feu, vit: P2 ? 1.2 : 1, coupeFin: 0.5,
+      apres: (b) => {
+        fx("groundSlam", { x: b.x + b.face.x * 55, y: b.y + b.face.y * 32, reach: 60 });
+        if (Math.random() < 0.6) b.suite = () => attaqueBoss(b, MODS.spinSlash, "spinSlash", { dmg: 80, portee: 74, arc: 6.3, avance: 30, pal: COULEURS.feu, vit: 1 });
+      },
+    });
+  } else if (c < 6 && d > 70) {
