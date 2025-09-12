@@ -49,3 +49,6 @@ function icone(nom, t, o) {
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     g.drawImage(tmp, cx - s / 2, cy - s / 2, s, s, 0, 0, 48, 48);
   }
+  return c;
+}
+
