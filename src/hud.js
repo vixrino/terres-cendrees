@@ -52,3 +52,7 @@ function icone(nom, t, o) {
   return c;
 }
 
+export function initHud() {
+  const box = $("sorts");
+  box.innerHTML = "";
+  for (const s of SLOTS) {
