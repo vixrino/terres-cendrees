@@ -394,3 +394,7 @@ function choixMalkhar(e, j, d) {
   } else if (c < 8) {
     piliers(e, j, P2 ? 6 : 4);
   } else if (P2 && c < 10) {
+    if (Math.random() < 0.5) pluie(e, j); else mains(e, j);
+  } else if (P2 && d < 120) {
+    nova(e);
+  } else {
