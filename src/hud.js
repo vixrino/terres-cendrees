@@ -56,3 +56,12 @@ export function initHud() {
   const box = $("sorts");
   box.innerHTML = "";
   for (const s of SLOTS) {
+    const d = document.createElement("div");
+    d.className = "slot";
+    d.dataset.k = s.k;
+    const info = SORTS[s.k] || s;
+    d.title = info.nom + " — " + info.desc;
+    d.appendChild(icone(s.fx, s.t, s.o));
+    d.insertAdjacentHTML("beforeend", `<i class="cd"></i><span class="touche"></span><span class="temps"></span>${SORTS[s.k] ? `<span class="cout">${SORTS[s.k].cout}</span>` : '<span class="cout nb"></span>'}`);
+    box.appendChild(d);
+    s.el = d;
