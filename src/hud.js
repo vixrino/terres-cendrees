@@ -65,3 +65,8 @@ export function initHud() {
     d.insertAdjacentHTML("beforeend", `<i class="cd"></i><span class="touche"></span><span class="temps"></span>${SORTS[s.k] ? `<span class="cout">${SORTS[s.k].cout}</span>` : '<span class="cout nb"></span>'}`);
     box.appendChild(d);
     s.el = d;
+  }
+  majNomsTouches();
+  carteBase();
+}
+
