@@ -398,3 +398,7 @@ function choixMalkhar(e, j, d) {
   } else if (P2 && d < 120) {
     nova(e);
   } else {
+    saut(e, j, 130, 70);
+  }
+}
+
