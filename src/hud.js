@@ -70,3 +70,8 @@ export function initHud() {
   carteBase();
 }
 
+export function majNomsTouches() {
+  for (const s of SLOTS) if (s.el) s.el.querySelector(".touche").textContent = NOMS[s.code] || s.k;
+  document.querySelectorAll("[data-touche]").forEach((el) => (el.textContent = NOMS[el.dataset.touche] || el.textContent));
+}
+
