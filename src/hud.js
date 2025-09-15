@@ -82,3 +82,7 @@ function set(el, cle, val, f) {
   f(el, val);
 }
 
+export function majHud() {
+  const j = jeu.joueur;
+  if (!j) return;
+  const hm = hpMax(j), fm = fpMax(j), sm = stamMax(j);
