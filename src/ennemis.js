@@ -402,3 +402,12 @@ function choixMalkhar(e, j, d) {
   }
 }
 
+function transformation(e) {
+  e.invincible = true;
+  e.action = {
+    type: "anim", t: 0, duree: 2.6, cdApres: 0.4,
+    maj: (b, A) => {
+      if (A.t > 0.2 && !A.a) { A.a = 1; fx("implosion", { x: b.x, y: b.y - 40, palette: b.type === "varric" ? COULEURS.or : COULEURS.feu }); son.boss(); }
+      if (A.t > 1.4 && !A.b) {
+        A.b = 1;
+        fx(b.type === "varric" ? "plasmaExplosion" : "darkExplosion", { x: b.x, y: b.y + 10, palette: b.type === "varric" ? COULEURS.or : COULEURS.feu });
