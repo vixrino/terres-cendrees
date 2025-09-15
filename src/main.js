@@ -20,3 +20,8 @@ function taille() {
   canvas.height = H;
   canvas.style.width = W * k + "px";
   canvas.style.height = H * k + "px";
+  frame = createFrame(W, H);
+  img = new ImageData(W, H);
+  fond = new Uint32Array(W * H);
+}
+
