@@ -75,3 +75,10 @@ export function majNomsTouches() {
   document.querySelectorAll("[data-touche]").forEach((el) => (el.textContent = NOMS[el.dataset.touche] || el.textContent));
 }
 
+let dernier = {};
+function set(el, cle, val, f) {
+  if (dernier[cle] === val) return;
+  dernier[cle] = val;
+  f(el, val);
+}
+
