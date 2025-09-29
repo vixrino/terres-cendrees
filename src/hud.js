@@ -86,3 +86,7 @@ export function majHud() {
   const j = jeu.joueur;
   if (!j) return;
   const hm = hpMax(j), fm = fpMax(j), sm = stamMax(j);
+  set($("hp"), "hp", Math.ceil(j.hp) + "/" + hm, (el) => {
+    el.querySelector("i").style.width = (100 * j.hp) / hm + "%";
+    el.querySelector("span").textContent = Math.ceil(j.hp) + " / " + hm;
+  });
