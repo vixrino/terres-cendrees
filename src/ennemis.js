@@ -420,3 +420,7 @@ function transformation(e) {
       }
       if (A.t > 2.5) {
         b.invincible = false;
+        b.rage = true;
+      }
+    },
+  };
