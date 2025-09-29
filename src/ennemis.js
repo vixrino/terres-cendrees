@@ -424,3 +424,6 @@ function transformation(e) {
       }
     },
   };
+  texte(e.x, e.y - 100, e.type === "varric" ? "SA FUREUR S'EMBRASE" : "LES CENDRES S'EVEILLENT", 0xff4ab4ff, true);
+}
+
