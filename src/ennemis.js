@@ -427,3 +427,7 @@ function transformation(e) {
   texte(e.x, e.y - 100, e.type === "varric" ? "SA FUREUR S'EMBRASE" : "LES CENDRES S'EVEILLENT", 0xff4ab4ff, true);
 }
 
+function saut(e, j, dmg, rayon) {
+  const tx = j.x, ty = j.y;
+  const sx = e.x, sy = e.y;
+  alerte({ x: tx, y: ty, r: rayon, duree: 1.0 });
