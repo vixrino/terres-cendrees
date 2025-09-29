@@ -25,3 +25,7 @@ function taille() {
   fond = new Uint32Array(W * H);
 }
 
+// ------------------------------------------------ ambiance
+const ambiance = [];
+const cendres = [];
+
