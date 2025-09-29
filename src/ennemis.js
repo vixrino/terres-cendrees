@@ -411,3 +411,12 @@ function transformation(e) {
       if (A.t > 1.4 && !A.b) {
         A.b = 1;
         fx(b.type === "varric" ? "plasmaExplosion" : "darkExplosion", { x: b.x, y: b.y + 10, palette: b.type === "varric" ? COULEURS.or : COULEURS.feu });
+        secoue(10);
+        son.explosion();
+        b.aura = fx(b.type === "varric" ? "burning" : "shadowFlames", { x: b.x, y: b.y, suit: b, palette: b.type === "varric" ? COULEURS.or : COULEURS.feu });
+        b.aura.dy = b.type === "varric" ? -10 : 0;
+        const j = jeu.joueur;
+        if (dsol(j.x - b.x, j.y - b.y) < 70) blesseJoueur(60, { kx: j.x - b.x, ky: j.y - b.y, pousse: 30 });
+      }
+      if (A.t > 2.5) {
+        b.invincible = false;
