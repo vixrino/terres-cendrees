@@ -29,3 +29,7 @@ function taille() {
 const ambiance = [];
 const cendres = [];
 
+function prepareAmbiance() {
+  for (const l of lumieres) {
+    if (l.type === "brasero") ambiance.push(createFx(MODS.brazier, { x: l.bx, y: l.by + 4, light: 0.9 }));
+  }
