@@ -450,3 +450,7 @@ function saut(e, j, dmg, rayon) {
   };
 }
 
+function pics(e, j, n, dmg) {
+  const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
+  e.action = { type: "anim", t: 0, duree: 0.9, cdApres: 1.0, maj: (b, A) => {} };
+  e.poseSpe = "leve";
