@@ -431,3 +431,12 @@ function saut(e, j, dmg, rayon) {
   const tx = j.x, ty = j.y;
   const sx = e.x, sy = e.y;
   alerte({ x: tx, y: ty, r: rayon, duree: 1.0 });
+  e.action = {
+    type: "anim", t: 0, duree: 1.35, cdApres: 0.7,
+    maj: (b, A) => {
+      const u = Math.min(1, A.t / 1.0);
+      b.x = sx + (tx - sx) * u;
+      b.y = sy + (ty - sy) * u;
+      b.saut = Math.sin(u * Math.PI) * 70;
+      if (A.t >= 1.0 && !A.fait) {
+        A.fait = true;
