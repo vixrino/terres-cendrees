@@ -440,3 +440,13 @@ function saut(e, j, dmg, rayon) {
       b.saut = Math.sin(u * Math.PI) * 70;
       if (A.t >= 1.0 && !A.fait) {
         A.fait = true;
+        b.saut = 0;
+        fx("groundSlam", { x: b.x, y: b.y, reach: rayon + 20 });
+        son.explosion();
+        secoue(8);
+        if (dsol(j.x - b.x, j.y - b.y) < rayon + j.rayon) blesseJoueur(dmg, { kx: j.x - b.x, ky: j.y - b.y, pousse: 26 });
+      }
+    },
+  };
+}
+
