@@ -95,3 +95,7 @@ export function majHud() {
     el.querySelector("i").style.width = (100 * j.fp) / fm + "%";
     el.querySelector("span").textContent = Math.floor(j.fp) + " / " + fm;
   });
+  set($("stam"), "st", Math.floor(j.stam), (el) => {
+    el.querySelector("i").style.width = (100 * Math.max(0, j.stam)) / sm + "%";
+  });
+  set($("niv"), "niv", niveau(j), (el, v) => (el.textContent = v));
