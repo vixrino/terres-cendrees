@@ -99,3 +99,12 @@ export function majHud() {
     el.querySelector("i").style.width = (100 * Math.max(0, j.stam)) / sm + "%";
   });
   set($("niv"), "niv", niveau(j), (el, v) => (el.textContent = v));
+  set($("runes"), "runes", j.runes, (el, v) => (el.textContent = v.toLocaleString("fr-FR")));
+  for (const s of SLOTS) {
+    const el = s.el;
+    let frac = 0, txt = "", off = false;
+    if (SORTS[s.k]) {
+      const cd = j.cd[s.k];
+      frac = cd / SORTS[s.k].cd;
+      txt = cd > 0 ? (cd < 1 ? cd.toFixed(1) : Math.ceil(cd)) : "";
+      off = j.fp < SORTS[s.k].cout || (s.k === "R" && !jeu.sauve.ultime);
