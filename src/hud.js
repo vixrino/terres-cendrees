@@ -90,3 +90,8 @@ export function majHud() {
     el.querySelector("i").style.width = (100 * j.hp) / hm + "%";
     el.querySelector("span").textContent = Math.ceil(j.hp) + " / " + hm;
   });
+  $("hp").querySelector("b").style.width = (100 * (j.hpRetard ?? j.hp)) / hm + "%";
+  set($("fp"), "fp", Math.floor(j.fp) + "/" + fm, (el) => {
+    el.querySelector("i").style.width = (100 * j.fp) / fm + "%";
+    el.querySelector("span").textContent = Math.floor(j.fp) + " / " + fm;
+  });
