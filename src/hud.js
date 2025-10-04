@@ -108,3 +108,12 @@ export function majHud() {
       frac = cd / SORTS[s.k].cd;
       txt = cd > 0 ? (cd < 1 ? cd.toFixed(1) : Math.ceil(cd)) : "";
       off = j.fp < SORTS[s.k].cout || (s.k === "R" && !jeu.sauve.ultime);
+    } else if (s.k === "D") {
+      txt = "";
+      off = j.fioles <= 0;
+      el.querySelector(".cout").textContent = j.fioles;
+    } else {
+      off = j.stam <= 0;
+    }
+    set(el, "cd" + s.k, Math.round(frac * 100) + txt + off, () => {
+      el.style.setProperty("--cd", frac);
