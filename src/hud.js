@@ -117,3 +117,8 @@ export function majHud() {
     }
     set(el, "cd" + s.k, Math.round(frac * 100) + txt + off, () => {
       el.style.setProperty("--cd", frac);
+      el.querySelector(".temps").textContent = txt;
+      el.classList.toggle("off", off);
+      el.classList.toggle("verrou", s.k === "R" && !jeu.sauve.ultime);
+    });
+  }
