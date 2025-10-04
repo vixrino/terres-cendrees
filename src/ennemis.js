@@ -454,3 +454,12 @@ function pics(e, j, n, dmg) {
   const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
   e.action = { type: "anim", t: 0, duree: 0.9, cdApres: 1.0, maj: (b, A) => {} };
   e.poseSpe = "leve";
+  for (let i = 0; i < n; i++) {
+    const x = e.x + (dx / d) * (40 + i * 34), y = e.y + (dy / d) * (40 + i * 34);
+    setTimeoutJeu(0.3 + i * 0.16, () => {
+      alerte({ x, y, r: 24, duree: 0.5, fin: () => {
+        fx("earthSpike", { x, y: y + 6, palette: e.rage ? COULEURS.or : undefined });
+        setTimeoutJeu(0.34, () => {
+          secoue(2);
+          if (dsol(jeu.joueur.x - x, jeu.joueur.y - y) < 24 + 6) blesseJoueur(dmg, { kx: jeu.joueur.x - x, ky: jeu.joueur.y - y, pousse: 14 });
+        });
