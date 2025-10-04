@@ -463,3 +463,8 @@ function pics(e, j, n, dmg) {
           secoue(2);
           if (dsol(jeu.joueur.x - x, jeu.joueur.y - y) < 24 + 6) blesseJoueur(dmg, { kx: jeu.joueur.x - x, ky: jeu.joueur.y - y, pousse: 14 });
         });
+      } });
+    });
+  }
+}
+
