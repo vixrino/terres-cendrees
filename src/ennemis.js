@@ -472,3 +472,12 @@ function charge(e, j) {
   const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
   const ux = dx / d, uy = dy / d;
   const l = Math.min(220, d + 40);
+  alerte({ type: "ligne", x: e.x, y: e.y, a: Math.atan2(uy, ux), l, w: 34, duree: 0.75 });
+  e.face = { x: ux, y: uy };
+  e.action = {
+    type: "anim", t: 0, duree: 1.3, cdApres: 0.8,
+    maj: (b, A, dt) => {
+      if (A.t > 0.75 && A.t < 1.05) {
+        if (!A.go) { A.go = 1; fx("thrust", { x: b.x, y: b.y, flip: ux < 0, palette: COULEURS.feu }); son.lourd(); }
+        deplace(b, ux * (l / 0.3) * dt, uy * (l / 0.3) * dt);
+        if (!A.touche && dsol(j.x - b.x, j.y - b.y) < 30) {
