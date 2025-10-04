@@ -468,3 +468,7 @@ function pics(e, j, n, dmg) {
   }
 }
 
+function charge(e, j) {
+  const dx = j.x - e.x, dy = j.y - e.y, d = Math.hypot(dx, dy) || 1;
+  const ux = dx / d, uy = dy / d;
+  const l = Math.min(220, d + 40);
