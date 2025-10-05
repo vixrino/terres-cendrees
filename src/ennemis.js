@@ -481,3 +481,9 @@ function charge(e, j) {
         if (!A.go) { A.go = 1; fx("thrust", { x: b.x, y: b.y, flip: ux < 0, palette: COULEURS.feu }); son.lourd(); }
         deplace(b, ux * (l / 0.3) * dt, uy * (l / 0.3) * dt);
         if (!A.touche && dsol(j.x - b.x, j.y - b.y) < 30) {
+          A.touche = 1;
+          blesseJoueur(90, { kx: j.x - b.x, ky: j.y - b.y, pousse: 30 });
+        }
+      }
+    },
+  };
