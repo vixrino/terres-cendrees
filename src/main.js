@@ -33,3 +33,7 @@ function prepareAmbiance() {
   for (const l of lumieres) {
     if (l.type === "brasero") ambiance.push(createFx(MODS.brazier, { x: l.bx, y: l.by + 4, light: 0.9 }));
   }
+  for (const g of graces) {
+    g.cercle = createFx(MODS.runeCircle, { x: g.x, y: g.y + 4, palette: COULEURS.or, light: 0.6 });
+    ambiance.push(g.cercle);
+  }
