@@ -37,3 +37,12 @@ function prepareAmbiance() {
     g.cercle = createFx(MODS.runeCircle, { x: g.x, y: g.y + 4, palette: COULEURS.or, light: 0.6 });
     ambiance.push(g.cercle);
   }
+  const chauves = [["bois", 4], ["crypte", 3], ["trone", 2]];
+  for (const [z, n] of chauves) {
+    const Z = zoneParId(z);
+    for (let i = 0; i < n; i++) {
+      const b = createFx(MODS.bat, { x: Z.x, y: Z.y, seed: i + 3 });
+      b.vol = { cx: Z.x, cy: Z.y - 40, r: 60 + i * 30, v: 0.4 + i * 0.13, p: i * 2 };
+      ambiance.push(b);
+    }
+  }
