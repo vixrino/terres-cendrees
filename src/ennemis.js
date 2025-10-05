@@ -490,3 +490,7 @@ function charge(e, j) {
   e.poseSpe = "charge";
 }
 
+function piliers(e, j, n) {
+  e.action = { type: "anim", t: 0, duree: 1.1, cdApres: 0.9 };
+  e.poseSpe = "leve";
+  son.feu();
