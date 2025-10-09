@@ -503,3 +503,11 @@ function piliers(e, j, n) {
       fx("flamePillar", { x, y });
       let ticks = 0;
       for (let k = 0; k < 5; k++) {
+        setTimeoutJeu(0.6 + k * 0.28, () => {
+          if (ticks < 2 && dsol(jeu.joueur.x - x, jeu.joueur.y - y) < 22) { ticks++; blesseJoueur(38, {}); }
+        });
+      }
+    });
+  }
+}
+
