@@ -122,3 +122,7 @@ export function majHud() {
       el.classList.toggle("verrou", s.k === "R" && !jeu.sauve.ultime);
     });
   }
+  // boss
+  const b = jeu.boss;
+  $("boss").hidden = !b;
+  if (b) {
