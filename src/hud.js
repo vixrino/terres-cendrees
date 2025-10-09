@@ -126,3 +126,8 @@ export function majHud() {
   const b = jeu.boss;
   $("boss").hidden = !b;
   if (b) {
+    set($("boss"), "bossnom", b.T.nom, (el, v) => (el.querySelector(".nom").textContent = v));
+    $("boss").querySelector("i").style.width = (100 * Math.max(0, b.hp)) / b.hpMax + "%";
+    b.hpRetard = Math.max(b.hp, (b.hpRetard ?? b.hp) - b.hpMax * 0.25 * (1 / 60));
+    $("boss").querySelector("b").style.width = (100 * Math.max(0, b.hpRetard)) / b.hpMax + "%";
+  }
