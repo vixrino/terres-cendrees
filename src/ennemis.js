@@ -494,3 +494,12 @@ function piliers(e, j, n) {
   e.action = { type: "anim", t: 0, duree: 1.1, cdApres: 0.9 };
   e.poseSpe = "leve";
   son.feu();
+  for (let i = 0; i < n; i++) {
+    const a = (i / n) * Math.PI * 2 + Math.random(), rr = i === 0 ? 0 : 30 + Math.random() * 50;
+    const x = j.x + Math.cos(a) * rr, y = j.y + Math.sin(a) * rr * 0.7;
+    if (!estSol(x, y)) continue;
+    setTimeoutJeu(i * 0.12, () => {
+      alerte({ x, y, r: 20, duree: 0.55, couleur: 0xff2a60ff });
+      fx("flamePillar", { x, y });
+      let ticks = 0;
+      for (let k = 0; k < 5; k++) {
