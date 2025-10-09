@@ -46,3 +46,6 @@ function prepareAmbiance() {
       ambiance.push(b);
     }
   }
+  for (let i = 0; i < 110; i++) cendres.push({ x: Math.random() * 800, y: Math.random() * 500, v: 6 + Math.random() * 14, s: Math.random() * 6, braise: Math.random() < 0.18 });
+}
+
