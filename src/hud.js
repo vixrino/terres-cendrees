@@ -135,3 +135,7 @@ export function majHud() {
   dessineCarte();
 }
 
+let messageTimer = 0;
+export function message(titre, sous = "", classe = "") {
+  const m = $("message");
+  m.className = "message " + classe;
