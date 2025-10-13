@@ -49,3 +49,12 @@ function prepareAmbiance() {
   for (let i = 0; i < 110; i++) cendres.push({ x: Math.random() * 800, y: Math.random() * 500, v: 6 + Math.random() * 14, s: Math.random() * 6, braise: Math.random() < 0.18 });
 }
 
+function majAmbiance(dt) {
+  const cx = jeu.cam.x + W / 2, cy = jeu.cam.y + H / 2;
+  for (const a of ambiance) {
+    if (a.vol) {
+      a.vol.p += dt * a.vol.v;
+      const nx = a.vol.cx + Math.cos(a.vol.p) * a.vol.r, ny = a.vol.cy + Math.sin(a.vol.p * 1.3) * a.vol.r * 0.5;
+      a.options.flip = nx < a.options.x;
+      a.options.x = nx;
+      a.options.y = ny;
