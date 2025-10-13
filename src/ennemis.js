@@ -511,3 +511,7 @@ function piliers(e, j, n) {
   }
 }
 
+function pluie(e, j) {
+  e.action = { type: "anim", t: 0, duree: 1.4, cdApres: 1.2 };
+  e.poseSpe = "leve";
+  texte(e.x, e.y - 100, "PLUIE DE CENDRES", 0xff4a8aff, true);
