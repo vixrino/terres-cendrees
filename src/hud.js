@@ -131,3 +131,7 @@ export function majHud() {
     b.hpRetard = Math.max(b.hp, (b.hpRetard ?? b.hp) - b.hpMax * 0.25 * (1 / 60));
     $("boss").querySelector("b").style.width = (100 * Math.max(0, b.hpRetard)) / b.hpMax + "%";
   }
+  j.hpRetard = Math.max(j.hp, (j.hpRetard ?? j.hp) - hm * 0.4 * (1 / 60));
+  dessineCarte();
+}
+
