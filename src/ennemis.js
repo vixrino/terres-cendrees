@@ -515,3 +515,12 @@ function pluie(e, j) {
   e.action = { type: "anim", t: 0, duree: 1.4, cdApres: 1.2 };
   e.poseSpe = "leve";
   texte(e.x, e.y - 100, "PLUIE DE CENDRES", 0xff4a8aff, true);
+  for (let i = 0; i < 7; i++) {
+    setTimeoutJeu(0.3 + i * 0.32, () => {
+      const p = jeu.joueur;
+      const x = p.x + (Math.random() - 0.5) * 140, y = p.y + (Math.random() - 0.5) * 90;
+      if (!estSol(x, y)) return;
+      alerte({ x, y, r: 40, duree: 1.0 });
+      setTimeoutJeu(0.38, () => fx("meteor", { x, y }));
+      setTimeoutJeu(1.0, () => {
+        son.explosion();
