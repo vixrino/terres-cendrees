@@ -524,3 +524,10 @@ function pluie(e, j) {
       setTimeoutJeu(0.38, () => fx("meteor", { x, y }));
       setTimeoutJeu(1.0, () => {
         son.explosion();
+        secoue(5);
+        if (dsol(jeu.joueur.x - x, jeu.joueur.y - y) < 40 + 6) blesseJoueur(85, { kx: jeu.joueur.x - x, ky: jeu.joueur.y - y, pousse: 20 });
+      });
+    });
+  }
+}
+
