@@ -535,3 +535,10 @@ function mains(e, j) {
   e.action = { type: "anim", t: 0, duree: 0.8, cdApres: 0.7 };
   e.poseSpe = "leve";
   const x = j.x, y = j.y;
+  alerte({ x, y, r: 34, duree: 0.65, couleur: 0xffa02a8a });
+  setTimeoutJeu(0.35, () => fx("graspingHands", { x, y: y + 4 }));
+  setTimeoutJeu(0.66, () => {
+    if (dsol(jeu.joueur.x - x, jeu.joueur.y - y) < 34 + 6) blesseJoueur(45, { racine: 1.3 });
+  });
+}
+
