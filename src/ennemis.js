@@ -531,3 +531,7 @@ function pluie(e, j) {
   }
 }
 
+function mains(e, j) {
+  e.action = { type: "anim", t: 0, duree: 0.8, cdApres: 0.7 };
+  e.poseSpe = "leve";
+  const x = j.x, y = j.y;
