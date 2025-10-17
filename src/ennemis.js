@@ -553,3 +553,7 @@ function nova(e) {
     const p = jeu.joueur;
     if (dsol(p.x - e.x, p.y - e.y) < 115 + 6) blesseJoueur(120, { kx: p.x - e.x, ky: p.y - e.y, pousse: 34 });
   });
+}
+
+// ------------------------------------------------------------ projectiles
+
