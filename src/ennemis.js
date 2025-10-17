@@ -542,3 +542,7 @@ function mains(e, j) {
   });
 }
 
+function nova(e) {
+  e.action = { type: "anim", t: 0, duree: 1.6, cdApres: 0.8 };
+  e.poseSpe = "leve";
+  alerte({ x: e.x, y: e.y, r: 115, duree: 1.0, couleur: 0xffa02a8a });
