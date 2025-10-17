@@ -546,3 +546,10 @@ function nova(e) {
   e.action = { type: "anim", t: 0, duree: 1.6, cdApres: 0.8 };
   e.poseSpe = "leve";
   alerte({ x: e.x, y: e.y, r: 115, duree: 1.0, couleur: 0xffa02a8a });
+  setTimeoutJeu(0.5, () => fx("darkExplosion", { x: e.x, y: e.y + 20, palette: COULEURS.feu }));
+  setTimeoutJeu(1.02, () => {
+    secoue(9);
+    son.explosion();
+    const p = jeu.joueur;
+    if (dsol(p.x - e.x, p.y - e.y) < 115 + 6) blesseJoueur(120, { kx: p.x - e.x, ky: p.y - e.y, pousse: 34 });
+  });
