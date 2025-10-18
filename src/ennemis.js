@@ -592,3 +592,7 @@ export function majProjectiles(dt) {
       jeu.projectiles.splice(i, 1);
     }
   }
+}
+
+// ------------------------------------------------------------ dessin
+
