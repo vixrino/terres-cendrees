@@ -557,3 +557,12 @@ function nova(e) {
 
 // ------------------------------------------------------------ projectiles
 
+export function majProjectiles(dt) {
+  const j = jeu.joueur;
+  for (let i = jeu.projectiles.length - 1; i >= 0; i--) {
+    const p = jeu.projectiles[i];
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    p.vie -= dt;
+    let fin = p.vie <= 0 || !estSol(p.x, p.y + 14);
+    if (p.ami) {
