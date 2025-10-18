@@ -575,3 +575,12 @@ export function majProjectiles(dt) {
         }
       }
       if (fin) {
+        fx("plasmaExplosion", { x: p.x, y: p.y + 14, palette: COULEURS.feu, light: 0.9 });
+        son.explosion();
+        secoue(2);
+        for (const e of jeu.ennemis) {
+          if (!e.mort && dsol(e.x - p.x, e.y - (p.y + 14)) < 30 + e.rayon) blesse(e, p.dmg, { kx: p.vx, ky: p.vy, brule: 3 });
+        }
+      }
+    } else if (!fin && Math.hypot(p.x - j.x, p.y - (j.y - 12)) < p.rayon + 6) {
+      if (blesseJoueur(p.dmg, { kx: p.vx, ky: p.vy })) fin = true;
