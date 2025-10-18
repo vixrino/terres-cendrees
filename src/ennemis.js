@@ -566,3 +566,12 @@ export function majProjectiles(dt) {
     p.vie -= dt;
     let fin = p.vie <= 0 || !estSol(p.x, p.y + 14);
     if (p.ami) {
+      for (const e of jeu.ennemis) {
+        if (e.mort) continue;
+        const hy = e.T.vol ? e.y - 22 : e.y - (e.boss ? 30 : 14);
+        if (Math.hypot(p.x - e.x, p.y - hy) < p.rayon + e.rayon + (e.boss ? 12 : 4)) {
+          fin = true;
+          break;
+        }
+      }
+      if (fin) {
