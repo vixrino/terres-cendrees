@@ -584,3 +584,11 @@ export function majProjectiles(dt) {
       }
     } else if (!fin && Math.hypot(p.x - j.x, p.y - (j.y - 12)) < p.rayon + 6) {
       if (blesseJoueur(p.dmg, { kx: p.vx, ky: p.vy })) fin = true;
+    }
+    if (fin) {
+      if (!p.ami) fx("hitSpark", { x: p.x, y: p.y, palette: COULEURS.arcane });
+      p.fx.stop();
+      p.fx.suit = null;
+      jeu.projectiles.splice(i, 1);
+    }
+  }
