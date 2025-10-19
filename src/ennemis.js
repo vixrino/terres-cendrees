@@ -596,3 +596,7 @@ export function majProjectiles(dt) {
 
 // ------------------------------------------------------------ dessin
 
+function poseEnnemi(e) {
+  const base = e.T.arme || ARMES.epee;
+  const yaw = lacet(e.face.x, e.face.y);
+  let p;
