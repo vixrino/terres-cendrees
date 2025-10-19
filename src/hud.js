@@ -143,3 +143,7 @@ export function message(titre, sous = "", classe = "") {
   m.querySelector("h2").textContent = titre;
   m.querySelector("p").textContent = sous;
   m.classList.add("vu");
+  clearTimeout(messageTimer);
+  messageTimer = setTimeout(() => m.classList.remove("vu"), classe === "mort" ? 3200 : 3000);
+}
+
