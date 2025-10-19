@@ -604,3 +604,8 @@ function poseEnnemi(e) {
   if (e.mort) p = mort(base, e.tMort);
   else if (e.chancelle > 0) p = chancelle(base, e.t);
   else if (A && A.type === "attaque") p = poseAttaque(A.a.mod, A.t, base);
+  else if (A && A.type === "anim") {
+    if (e.saut > 0) p = roulade(base, A.t);
+    else if (e.poseSpe === "charge") p = A.t < 0.75 ? { ...base, crouch: 8, lean: 6, fx: 4, fy: -24, sa: -0.2, ffx: 10, fbx: -10 } : { ...base, crouch: 4, lean: 10, fx: 20, fy: -22, sa: 0, ffx: 13, fbx: -12, ghost: 1 };
+    else p = bras_leves(base);
+  } else if (e.etat === "repos" || e.etat === "dort") p = respire(base, e.t);
