@@ -139,3 +139,7 @@ let messageTimer = 0;
 export function message(titre, sous = "", classe = "") {
   const m = $("message");
   m.className = "message " + classe;
+  m.innerHTML = `<h2></h2><p></p>`;
+  m.querySelector("h2").textContent = titre;
+  m.querySelector("p").textContent = sous;
+  m.classList.add("vu");
