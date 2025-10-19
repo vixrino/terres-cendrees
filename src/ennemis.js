@@ -600,3 +600,7 @@ function poseEnnemi(e) {
   const base = e.T.arme || ARMES.epee;
   const yaw = lacet(e.face.x, e.face.y);
   let p;
+  const A = e.action;
+  if (e.mort) p = mort(base, e.tMort);
+  else if (e.chancelle > 0) p = chancelle(base, e.t);
+  else if (A && A.type === "attaque") p = poseAttaque(A.a.mod, A.t, base);
