@@ -609,3 +609,7 @@ function poseEnnemi(e) {
     else if (e.poseSpe === "charge") p = A.t < 0.75 ? { ...base, crouch: 8, lean: 6, fx: 4, fy: -24, sa: -0.2, ffx: 10, fbx: -10 } : { ...base, crouch: 4, lean: 10, fx: 20, fy: -22, sa: 0, ffx: 13, fbx: -12, ghost: 1 };
     else p = bras_leves(base);
   } else if (e.etat === "repos" || e.etat === "dort") p = respire(base, e.t);
+  else p = marche(base, e.phase);
+  return { ...p, yaw: (p.yaw || 0) + yaw };
+}
+
