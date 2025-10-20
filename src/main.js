@@ -62,3 +62,7 @@ function majAmbiance(dt) {
     if (Math.abs(a.options.x - cx) < W && Math.abs(a.options.y - cy) < H) a.update(dt);
   }
   for (const c of cendres) {
+    c.y += c.v * dt;
+    c.x += (Math.sin(jeu.t * 0.7 + c.s) * 6 + 5) * dt;
+  }
+}
