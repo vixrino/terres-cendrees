@@ -147,3 +147,11 @@ export function message(titre, sous = "", classe = "") {
   messageTimer = setTimeout(() => m.classList.remove("vu"), classe === "mort" ? 3200 : 3000);
 }
 
+export function bandeau(nom) {
+  const b = $("zoneNom");
+  b.textContent = nom;
+  b.classList.remove("vu");
+  void b.offsetWidth;
+  b.classList.add("vu");
+}
+
