@@ -619,3 +619,7 @@ export function dessineEnnemi(frame, e) {
     if (a > 0) e.sprite.draw(frame);
     return;
   }
+  const k = e.T.echelle || 1;
+  let a = 1;
+  if (e.mort) a = Math.max(0, 1 - Math.max(0, e.tMort - 0.6) * 1.5);
+  if (a <= 0) return;
