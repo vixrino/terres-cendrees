@@ -66,3 +66,6 @@ function majAmbiance(dt) {
     c.x += (Math.sin(jeu.t * 0.7 + c.s) * 6 + 5) * dt;
   }
 }
+
+// ------------------------------------------------ demarrage
+
