@@ -623,3 +623,7 @@ export function dessineEnnemi(frame, e) {
   let a = 1;
   if (e.mort) a = Math.max(0, 1 - Math.max(0, e.tMort - 0.6) * 1.5);
   if (a <= 0) return;
+  const pose = poseEnnemi(e);
+  let teinte = 0;
+  if (e.flash > 0) teinte = teinteBlanc();
+  else if (e.gele > 0 && Math.floor(e.t * 8) % 3 === 0) teinte = 0xffffe0a8;
