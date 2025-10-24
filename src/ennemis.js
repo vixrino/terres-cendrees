@@ -630,3 +630,10 @@ export function dessineEnnemi(frame, e) {
   dessinePerso(frame, pose, e.x, e.y - (e.saut || 0), { flip: e.face.x < 0, pal: e.T.pal, echelle: k, teinte, a });
 }
 
+export function ombreEnnemi(frame, e) {
+  if (e.mort && e.tMort > 1.2) return;
+  const k = e.T.echelle || 1;
+  const s = e.saut ? Math.max(0.4, 1 - e.saut / 100) : 1;
+  ombre(frame, e.x, e.y, (e.T.vol ? 6 : 9) * k * s, 3 * k * s);
+}
+
