@@ -627,3 +627,6 @@ export function dessineEnnemi(frame, e) {
   let teinte = 0;
   if (e.flash > 0) teinte = teinteBlanc();
   else if (e.gele > 0 && Math.floor(e.t * 8) % 3 === 0) teinte = 0xffffe0a8;
+  dessinePerso(frame, pose, e.x, e.y - (e.saut || 0), { flip: e.face.x < 0, pal: e.T.pal, echelle: k, teinte, a });
+}
+
