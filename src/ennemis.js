@@ -613,3 +613,9 @@ function poseEnnemi(e) {
   return { ...p, yaw: (p.yaw || 0) + yaw };
 }
 
+export function dessineEnnemi(frame, e) {
+  if (e.T.vol) {
+    const a = e.mort ? Math.max(0, 1 - e.tMort * 2) : 1;
+    if (a > 0) e.sprite.draw(frame);
+    return;
+  }
