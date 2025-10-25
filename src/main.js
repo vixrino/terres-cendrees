@@ -69,3 +69,8 @@ function majAmbiance(dt) {
 
 // ------------------------------------------------ demarrage
 
+function nouvellePartie(s) {
+  jeu.sauve = {
+    grace: "chapelle", graces: ["chapelle"], zones: [], bossMorts: [], coffres: [], ultime: false, fiolesMax: 4, bonusFp: 0, morts: 0, temps: 0,
+    ...(s || {}),
+  };
