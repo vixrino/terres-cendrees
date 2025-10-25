@@ -637,3 +637,7 @@ export function ombreEnnemi(frame, e) {
   ombre(frame, e.x, e.y, (e.T.vol ? 6 : 9) * k * s, 3 * k * s);
 }
 
+export function hauteur(e) {
+  if (e.T.vol) return 40;
+  return (e.T.echelle || 1) * 40;
+}
