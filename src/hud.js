@@ -173,3 +173,7 @@ export function invite(txt) {
 let base = null, brume = null;
 function carteBase() {
   base = document.createElement("canvas");
+  base.width = GW;
+  base.height = GH;
+  const g = base.getContext("2d");
+  const img = g.createImageData(GW, GH);
