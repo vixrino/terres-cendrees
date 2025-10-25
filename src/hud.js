@@ -161,3 +161,11 @@ export function invite(txt) {
     el.hidden = true;
     return;
   }
+  el.hidden = false;
+  if (el.dataset.t !== txt) {
+    el.dataset.t = txt;
+    el.innerHTML = `<kbd>${NOMS.KeyF}</kbd> `;
+    el.append(txt);
+  }
+}
+
