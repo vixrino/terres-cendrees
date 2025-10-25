@@ -169,3 +169,7 @@ export function invite(txt) {
   }
 }
 
+// ------------------------------------------------ minicarte
+let base = null, brume = null;
+function carteBase() {
+  base = document.createElement("canvas");
