@@ -155,3 +155,9 @@ export function bandeau(nom) {
   b.classList.add("vu");
 }
 
+export function invite(txt) {
+  const el = $("invite");
+  if (!txt) {
+    el.hidden = true;
+    return;
+  }
