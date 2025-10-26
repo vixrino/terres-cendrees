@@ -185,3 +185,7 @@ function carteBase() {
     img.data[i * 4 + 2] = bord ? 92 : 66;
     img.data[i * 4 + 3] = 255;
   }
+  g.putImageData(img, 0, 0);
+  brume = document.createElement("canvas");
+  brume.width = GW;
+  brume.height = GH;
