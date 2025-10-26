@@ -86,3 +86,10 @@ function nouvellePartie(s) {
   jeu.mode = "jeu";
   jeu.zoneActuelle = null;
   resetBrume();
+  document.getElementById("titre").hidden = true;
+  document.body.classList.add("enjeu");
+  if (!s) {
+    setTimeout(() => message("TERRES CENDRÉES", "Clic droit pour marcher · Clic gauche pour frapper", "intro"), 400);
+  }
+}
+
