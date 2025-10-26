@@ -78,3 +78,7 @@ function nouvellePartie(s) {
   jeu.joueur = creeJoueur(g.x + 14, g.y + 18, s ? s.stats : null);
   jeu.joueur.runes = s ? s.runes || 0 : 0;
   jeu.tache = null;
+  if (s && s.tache) poseTache(s.tache.x, s.tache.y, s.tache.runes);
+  for (const c of coffres) c.ouvert = jeu.sauve.coffres.includes(coffres.indexOf(c));
+  majPortes();
+  resetMonde();
