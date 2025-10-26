@@ -82,3 +82,7 @@ function nouvellePartie(s) {
   for (const c of coffres) c.ouvert = jeu.sauve.coffres.includes(coffres.indexOf(c));
   majPortes();
   resetMonde();
+  remplit(jeu.joueur);
+  jeu.mode = "jeu";
+  jeu.zoneActuelle = null;
+  resetBrume();
