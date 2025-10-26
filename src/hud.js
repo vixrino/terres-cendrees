@@ -189,3 +189,6 @@ function carteBase() {
   brume = document.createElement("canvas");
   brume.width = GW;
   brume.height = GH;
+  resetBrume();
+}
+
