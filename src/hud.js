@@ -177,3 +177,11 @@ function carteBase() {
   base.height = GH;
   const g = base.getContext("2d");
   const img = g.createImageData(GW, GH);
+  for (let i = 0; i < GW * GH; i++) {
+    if (!sol[i]) continue;
+    const bord = !sol[i - 1] || !sol[i + 1] || !sol[i - GW] || !sol[i + GW];
+    img.data[i * 4] = bord ? 120 : 62;
+    img.data[i * 4 + 1] = bord ? 104 : 54;
+    img.data[i * 4 + 2] = bord ? 92 : 66;
+    img.data[i * 4 + 3] = 255;
+  }
