@@ -74,3 +74,7 @@ function nouvellePartie(s) {
     grace: "chapelle", graces: ["chapelle"], zones: [], bossMorts: [], coffres: [], ultime: false, fiolesMax: 4, bonusFp: 0, morts: 0, temps: 0,
     ...(s || {}),
   };
+  const g = graces.find((x) => x.id === jeu.sauve.grace) || graces[0];
+  jeu.joueur = creeJoueur(g.x + 14, g.y + 18, s ? s.stats : null);
+  jeu.joueur.runes = s ? s.runes || 0 : 0;
+  jeu.tache = null;
