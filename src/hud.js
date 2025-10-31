@@ -207,3 +207,7 @@ function dessineCarte() {
   bg.globalCompositeOperation = "destination-out";
   bg.beginPath();
   bg.arc(j.x / CASE, j.y / CASE, 22, 0, Math.PI * 2);
+  bg.fill();
+  g.clearRect(0, 0, c.width, c.height);
+  g.imageSmoothingEnabled = false;
+  g.drawImage(base, 0, 0);
