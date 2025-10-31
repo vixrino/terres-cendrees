@@ -203,3 +203,7 @@ function dessineCarte() {
   const c = $("minicarte");
   const g = c.getContext("2d");
   const j = jeu.joueur;
+  const bg = brume.getContext("2d");
+  bg.globalCompositeOperation = "destination-out";
+  bg.beginPath();
+  bg.arc(j.x / CASE, j.y / CASE, 22, 0, Math.PI * 2);
