@@ -220,3 +220,8 @@ function dessineCarte() {
     g.lineTo(p.bx / CASE, p.by / CASE);
     g.stroke();
   }
+  for (const gr of graces) {
+    if (!jeu.sauve.graces.includes(gr.id)) continue;
+    g.fillStyle = "#ffd84a";
+    g.fillRect(gr.x / CASE - 2, gr.y / CASE - 2, 4, 4);
+  }
