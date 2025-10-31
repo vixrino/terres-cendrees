@@ -211,3 +211,12 @@ function dessineCarte() {
   g.clearRect(0, 0, c.width, c.height);
   g.imageSmoothingEnabled = false;
   g.drawImage(base, 0, 0);
+  for (const p of portes) {
+    if (!p.fermee) continue;
+    g.strokeStyle = p.type === "sceau" ? "#e0503a" : "#f0e0b0";
+    g.lineWidth = 2;
+    g.beginPath();
+    g.moveTo(p.ax / CASE, p.ay / CASE);
+    g.lineTo(p.bx / CASE, p.by / CASE);
+    g.stroke();
+  }
