@@ -199,3 +199,7 @@ export function resetBrume() {
   g.fillRect(0, 0, GW, GH);
 }
 
+function dessineCarte() {
+  const c = $("minicarte");
+  const g = c.getContext("2d");
+  const j = jeu.joueur;
