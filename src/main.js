@@ -93,3 +93,7 @@ function nouvellePartie(s) {
   }
 }
 
+function resetMonde() {
+  peuple();
+  jeu.projectiles = [];
+  jeu.alertes = [];
