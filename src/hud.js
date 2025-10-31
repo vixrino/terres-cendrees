@@ -192,3 +192,10 @@ function carteBase() {
   resetBrume();
 }
 
+export function resetBrume() {
+  const g = brume.getContext("2d");
+  g.globalCompositeOperation = "source-over";
+  g.fillStyle = "#08070b";
+  g.fillRect(0, 0, GW, GH);
+}
+
