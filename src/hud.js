@@ -225,3 +225,9 @@ function dessineCarte() {
     g.fillStyle = "#ffd84a";
     g.fillRect(gr.x / CASE - 2, gr.y / CASE - 2, 4, 4);
   }
+  for (const e of jeu.ennemis) {
+    if (e.mort || Math.hypot(e.x - j.x, e.y - j.y) > 260) continue;
+    g.fillStyle = e.boss ? "#ff3a3a" : "#c84040";
+    const s = e.boss ? 5 : 3;
+    g.fillRect(e.x / CASE - s / 2, e.y / CASE - s / 2, s, s);
+  }
