@@ -240,3 +240,7 @@ function dessineCarte() {
   g.beginPath();
   g.arc(j.x / CASE, j.y / CASE, 3, 0, Math.PI * 2);
   g.fill();
+  g.strokeStyle = "#ffffff";
+  g.lineWidth = 1;
+  g.stroke();
+}
