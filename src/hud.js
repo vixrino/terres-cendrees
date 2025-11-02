@@ -231,3 +231,8 @@ function dessineCarte() {
     const s = e.boss ? 5 : 3;
     g.fillRect(e.x / CASE - s / 2, e.y / CASE - s / 2, s, s);
   }
+  g.drawImage(brume, 0, 0);
+  if (jeu.tache) {
+    g.fillStyle = "#ff4a4a";
+    g.fillRect(jeu.tache.x / CASE - 2, jeu.tache.y / CASE - 2, 4, 4);
+  }
