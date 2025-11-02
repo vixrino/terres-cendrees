@@ -236,3 +236,7 @@ function dessineCarte() {
     g.fillStyle = "#ff4a4a";
     g.fillRect(jeu.tache.x / CASE - 2, jeu.tache.y / CASE - 2, 4, 4);
   }
+  g.fillStyle = "#4ad8ff";
+  g.beginPath();
+  g.arc(j.x / CASE, j.y / CASE, 3, 0, Math.PI * 2);
+  g.fill();
