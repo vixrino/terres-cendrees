@@ -97,3 +97,7 @@ function resetMonde() {
   peuple();
   jeu.projectiles = [];
   jeu.alertes = [];
+  jeu.textes = [];
+  jeu.boss = null;
+  viderEffets();
+  videMinuteurs();
