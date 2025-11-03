@@ -255,3 +255,7 @@ const STATS = [
   { k: "int", nom: "Intelligence", effet: "+8 % dégâts des sorts" },
 ];
 
+export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
+  const j = jeu.joueur;
+  const m = $("repos");
+  m.hidden = false;
