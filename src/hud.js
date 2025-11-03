@@ -244,3 +244,6 @@ function dessineCarte() {
   g.lineWidth = 1;
   g.stroke();
 }
+
+// ------------------------------------------------ menu de repos
+
