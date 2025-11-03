@@ -101,3 +101,7 @@ function resetMonde() {
   jeu.boss = null;
   viderEffets();
   videMinuteurs();
+  musiqueBoss(false);
+  if (jeu.tache) jeu.tache.fx = fx("lootBeam", { x: jeu.tache.x, y: jeu.tache.y, palette: COULEURS.sang });
+}
+
