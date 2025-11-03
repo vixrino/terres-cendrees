@@ -247,3 +247,11 @@ function dessineCarte() {
 
 // ------------------------------------------------ menu de repos
 
+const STATS = [
+  { k: "vig", nom: "Vigueur", effet: "+18 PV max" },
+  { k: "esp", nom: "Esprit", effet: "+6 PC max" },
+  { k: "end", nom: "Endurance", effet: "+3 endurance" },
+  { k: "for", nom: "Force", effet: "+7 % dégâts à l'épée" },
+  { k: "int", nom: "Intelligence", effet: "+8 % dégâts des sorts" },
+];
+
