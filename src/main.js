@@ -127,3 +127,6 @@ jeu.surBossMort = (e) => {
     setTimeout(() => victoire(), 3500);
     message("SEIGNEUR VAINCU", "Les cendres retombent enfin", "victoire");
   }
+  sauvegarde();
+};
+
