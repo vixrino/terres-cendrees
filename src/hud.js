@@ -259,3 +259,12 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
   const j = jeu.joueur;
   const m = $("repos");
   m.hidden = false;
+  m.querySelector(".lieu").textContent = grace.nom;
+  const rendu = () => {
+    const cout = coutNiveau(niveau(j));
+    m.querySelector(".niveau").textContent = niveau(j);
+    m.querySelector(".cout").textContent = cout.toLocaleString("fr-FR");
+    m.querySelector(".possede").textContent = j.runes.toLocaleString("fr-FR");
+    m.querySelector(".stats").innerHTML = STATS.map(
+      (s) => `<div class="stat"><span class="n">${s.nom}</span><span class="v">${j.stats[s.k]}</span><span class="e">${s.effet}</span><button data-s="${s.k}" ${j.runes < cout ? "disabled" : ""} aria-label="Augmenter ${s.nom}">+</button></div>`,
+    ).join("");
