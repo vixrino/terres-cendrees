@@ -116,3 +116,10 @@ function poseTache(x, y, runes) {
   jeu.tache = { x, y, runes };
 }
 
+jeu.surBossMort = (e) => {
+  majPortes();
+  if (e.type === "varric") {
+    jeu.sauve.ultime = true;
+    message("ENNEMI ABATTU", "Nouveau sort appris : Chute d'Étoile", "victoire");
+    son.victoire();
+  } else {
