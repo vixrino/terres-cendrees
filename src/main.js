@@ -123,3 +123,7 @@ jeu.surBossMort = (e) => {
     message("ENNEMI ABATTU", "Nouveau sort appris : Chute d'Étoile", "victoire");
     son.victoire();
   } else {
+    son.victoire();
+    setTimeout(() => victoire(), 3500);
+    message("SEIGNEUR VAINCU", "Les cendres retombent enfin", "victoire");
+  }
