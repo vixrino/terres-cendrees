@@ -112,3 +112,7 @@ function majPortes() {
   }
 }
 
+function poseTache(x, y, runes) {
+  jeu.tache = { x, y, runes };
+}
+
