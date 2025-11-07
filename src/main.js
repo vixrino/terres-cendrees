@@ -105,3 +105,10 @@ function resetMonde() {
   if (jeu.tache) jeu.tache.fx = fx("lootBeam", { x: jeu.tache.x, y: jeu.tache.y, palette: COULEURS.sang });
 }
 
+function majPortes() {
+  for (const p of portes) {
+    if (p.type === "sceau") p.fermee = !jeu.sauve.bossMorts.includes("varric");
+    else p.fermee = !jeu.sauve.bossMorts.includes(p.vers === "cour" ? "varric" : "malkhar");
+  }
+}
+
