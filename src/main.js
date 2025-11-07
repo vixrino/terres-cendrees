@@ -130,3 +130,7 @@ jeu.surBossMort = (e) => {
   sauvegarde();
 };
 
+function victoire() {
+  jeu.mode = "fin";
+  const s = jeu.sauve;
+  const m = Math.floor(s.temps / 60), sec = Math.floor(s.temps % 60);
