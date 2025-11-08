@@ -138,3 +138,8 @@ function victoire() {
   el.querySelector(".resume").textContent = `Niveau ${niveau(jeu.joueur)} · ${s.morts} mort${s.morts > 1 ? "s" : ""} · ${m} min ${String(sec).padStart(2, "0")} s`;
   el.hidden = false;
 }
+
+// ------------------------------------------------ logique
+
+let gracePres = null, mortTimer = 0;
+
