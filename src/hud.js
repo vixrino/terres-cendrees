@@ -286,3 +286,7 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
       const b = document.createElement("button");
       b.textContent = g.nom;
       b.addEventListener("click", () => onVoyage(g));
+      v.appendChild(b);
+    }
+    if (!v.children.length) v.innerHTML = '<p class="vide">Découvrez d\'autres sites de grâce pour voyager.</p>';
+  };
