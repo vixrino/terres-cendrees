@@ -268,3 +268,12 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
     m.querySelector(".stats").innerHTML = STATS.map(
       (s) => `<div class="stat"><span class="n">${s.nom}</span><span class="v">${j.stats[s.k]}</span><span class="e">${s.effet}</span><button data-s="${s.k}" ${j.runes < cout ? "disabled" : ""} aria-label="Augmenter ${s.nom}">+</button></div>`,
     ).join("");
+    m.querySelector(".derives").innerHTML = `PV ${hpMax(j)} · PC ${fpMax(j)} · Endurance ${stamMax(j)} · Fioles ${jeu.sauve.fiolesMax}`;
+    m.querySelectorAll(".stat button").forEach((b) =>
+      b.addEventListener("click", () => {
+        const c = coutNiveau(niveau(j));
+        if (j.runes < c) return;
+        j.runes -= c;
+        j.stats[b.dataset.s]++;
+        onMonte();
+        rendu();
