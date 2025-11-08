@@ -134,3 +134,7 @@ function victoire() {
   jeu.mode = "fin";
   const s = jeu.sauve;
   const m = Math.floor(s.temps / 60), sec = Math.floor(s.temps % 60);
+  const el = document.getElementById("fin");
+  el.querySelector(".resume").textContent = `Niveau ${niveau(jeu.joueur)} · ${s.morts} mort${s.morts > 1 ? "s" : ""} · ${m} min ${String(sec).padStart(2, "0")} s`;
+  el.hidden = false;
+}
