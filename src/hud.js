@@ -277,3 +277,12 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
         j.stats[b.dataset.s]++;
         onMonte();
         rendu();
+      }),
+    );
+    const v = m.querySelector(".voyage");
+    v.innerHTML = "";
+    for (const g of graces) {
+      if (!jeu.sauve.graces.includes(g.id) || g.id === grace.id) continue;
+      const b = document.createElement("button");
+      b.textContent = g.nom;
+      b.addEventListener("click", () => onVoyage(g));
