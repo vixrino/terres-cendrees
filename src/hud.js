@@ -290,3 +290,9 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
     }
     if (!v.children.length) v.innerHTML = '<p class="vide">Découvrez d\'autres sites de grâce pour voyager.</p>';
   };
+  rendu();
+  const q = m.querySelector(".partir");
+  q.onclick = onQuitter;
+  q.focus();
+}
+
