@@ -151,3 +151,7 @@ function maj(dt) {
     majAmbiance(dt);
     return;
   }
+  if (jeu.mode !== "jeu") {
+    majAmbiance(dt * 0.5);
+    return;
+  }
