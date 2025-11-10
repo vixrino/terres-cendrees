@@ -143,3 +143,11 @@ function victoire() {
 
 let gracePres = null, mortTimer = 0;
 
+function maj(dt) {
+  if (jeu.mode === "titre") {
+    jeu.t += dt;
+    jeu.cam.x = 150 + Math.sin(jeu.t * 0.05) * 120;
+    jeu.cam.y = 1360 + Math.cos(jeu.t * 0.04) * 60;
+    majAmbiance(dt);
+    return;
+  }
