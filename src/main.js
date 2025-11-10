@@ -161,3 +161,7 @@ function maj(dt) {
     jeu.gel -= dt;
     return;
   }
+  jeu.t += dt;
+  jeu.sauve.temps += dt;
+  majJoueur(j, dt);
+  majEnnemis(dt);
