@@ -1,0 +1,9 @@
+# Terres Cendrées
+
+Un petit action-RPG en pixel art dans le navigateur. L'idée c'était de mélanger un souls-like (roulade, endurance, fioles, boss, on perd ses runes quand on meurt) avec la vue et les contrôles de League of Legends : clic droit pour se déplacer, des sorts sur Q W E R avec des cooldowns, et les zones d'attaque des boss affichées au sol.
+
+![combat](docs/img/combat.png)
+
+*La Nova de Givre (W) qui gèle trois soldats dans le Champ des Cendres.*
+
+## Jouer
