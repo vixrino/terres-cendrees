@@ -296,3 +296,6 @@ export function menuRepos(grace, onVoyage, onQuitter, onMonte) {
   q.focus();
 }
 
+export function fermeRepos() {
+  $("repos").hidden = true;
+}
