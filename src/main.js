@@ -155,3 +155,9 @@ function maj(dt) {
     majAmbiance(dt * 0.5);
     return;
   }
+  const j = jeu.joueur;
+  jeu.sourisMonde = { x: jeu.cam.x + souris.x, y: jeu.cam.y + souris.y };
+  if (jeu.gel > 0) {
+    jeu.gel -= dt;
+    return;
+  }
