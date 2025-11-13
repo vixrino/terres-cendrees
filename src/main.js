@@ -169,3 +169,7 @@ function maj(dt) {
   majAlertes(dt);
   majMinuteurs(dt);
   majEffets(dt);
+  majAmbiance(dt);
+  for (const t of jeu.textes) t.t += dt;
+  jeu.textes = jeu.textes.filter((t) => t.t < 1.1);
+  if (jeu.marqueur) {
