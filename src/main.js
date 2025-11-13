@@ -165,3 +165,7 @@ function maj(dt) {
   jeu.sauve.temps += dt;
   majJoueur(j, dt);
   majEnnemis(dt);
+  majProjectiles(dt);
+  majAlertes(dt);
+  majMinuteurs(dt);
+  majEffets(dt);
