@@ -19,3 +19,10 @@ Puis ouvrir `http://localhost:3000` (ou 8000 avec python).
 
 Pour avoir un seul fichier HTML qui marche tout seul :
 
+```bash
+npm install
+npm run build   # -> dist/index.html
+```
+
+## Contrôles
+
