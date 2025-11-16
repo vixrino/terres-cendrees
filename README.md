@@ -10,3 +10,12 @@ Un petit action-RPG en pixel art dans le navigateur. L'idée c'était de mélang
 
 Il n'y a rien à installer, mais comme le jeu utilise des modules ES il faut un petit serveur local (ouvrir `index.html` directement ne marche pas) :
 
+```bash
+npx serve .
+# ou : python3 -m http.server
+```
+
+Puis ouvrir `http://localhost:3000` (ou 8000 avec python).
+
+Pour avoir un seul fichier HTML qui marche tout seul :
+
