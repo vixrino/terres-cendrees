@@ -7,3 +7,6 @@ Un petit action-RPG en pixel art dans le navigateur. L'idée c'était de mélang
 *La Nova de Givre (W) qui gèle trois soldats dans le Champ des Cendres.*
 
 ## Jouer
+
+Il n'y a rien à installer, mais comme le jeu utilise des modules ES il faut un petit serveur local (ouvrir `index.html` directement ne marche pas) :
+
