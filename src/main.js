@@ -173,3 +173,8 @@ function maj(dt) {
   for (const t of jeu.textes) t.t += dt;
   jeu.textes = jeu.textes.filter((t) => t.t < 1.1);
   if (jeu.marqueur) {
+    jeu.marqueur.t += dt;
+    if (jeu.marqueur.t > 0.4) jeu.marqueur = null;
+  }
+  // camera avec un peu d'avance vers la souris
+  const vx = j.x + (souris.x - W / 2) * 0.12 - W / 2, vy = j.y - 14 + (souris.y - H / 2) * 0.12 - H / 2;
