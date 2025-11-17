@@ -194,3 +194,13 @@ function gereMort(dt) {
     son.mort();
     musiqueBoss(false);
   }
+  if (mortTimer > 3.6) {
+    const j = jeu.joueur;
+    jeu.sauve.morts++;
+    if (jeu.tache && jeu.tache.fx) jeu.tache.fx.stop();
+    jeu.tache = j.runes > 0 ? { x: j.x, y: j.y, runes: j.runes } : null;
+    j.runes = 0;
+    respawn();
+  }
+}
+
