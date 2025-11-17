@@ -182,3 +182,7 @@ function maj(dt) {
   jeu.cam.y += (vy - jeu.cam.y) * Math.min(1, dt * 8);
   jeu.secousse = Math.max(0, jeu.secousse - dt * 20);
 
+  if (j.mort) return gereMort(dt);
+  interactions(j);
+}
+
