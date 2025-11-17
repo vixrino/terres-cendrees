@@ -186,3 +186,11 @@ function maj(dt) {
   interactions(j);
 }
 
+function gereMort(dt) {
+  mortTimer += dt;
+  if (mortTimer > 0.6 && !jeu.mortAffichee) {
+    jeu.mortAffichee = true;
+    message("VOUS AVEZ PÉRI", "", "mort");
+    son.mort();
+    musiqueBoss(false);
+  }
