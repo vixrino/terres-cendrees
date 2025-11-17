@@ -26,3 +26,12 @@ npm run build   # -> dist/index.html
 
 ## Contrôles
 
+| Touche | Action |
+|---|---|
+| Clic droit (maintenu) | Se déplacer |
+| Clic gauche | Attaque à l'épée, 3 coups de suite = combo |
+| Espace | Roulade (invincible pendant ~0,3 s) |
+| Q | Lame de Braise : boule de feu |
+| W | Nova de Givre : gèle autour de soi |
+| E | Pas du Vide : téléportation courte |
+| R | Chute d'Étoile : météore (à débloquer) |
