@@ -178,3 +178,7 @@ function maj(dt) {
   }
   // camera avec un peu d'avance vers la souris
   const vx = j.x + (souris.x - W / 2) * 0.12 - W / 2, vy = j.y - 14 + (souris.y - H / 2) * 0.12 - H / 2;
+  jeu.cam.x += (vx - jeu.cam.x) * Math.min(1, dt * 8);
+  jeu.cam.y += (vy - jeu.cam.y) * Math.min(1, dt * 8);
+  jeu.secousse = Math.max(0, jeu.secousse - dt * 20);
+
