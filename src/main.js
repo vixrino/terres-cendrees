@@ -208,3 +208,7 @@ function respawn() {
   const j = jeu.joueur;
   const g = graces.find((x) => x.id === jeu.sauve.grace);
   j.x = g.x + 14;
+  j.y = g.y + 18;
+  j.mort = false;
+  j.action = null;
+  j.cible = null;
