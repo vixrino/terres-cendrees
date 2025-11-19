@@ -220,3 +220,7 @@ function respawn() {
   resetMonde();
   jeu.cam.x = j.x - W / 2;
   jeu.cam.y = j.y - H / 2;
+  fx("holyPillar", { x: j.x, y: j.y, palette: COULEURS.or, light: 0.6 });
+  sauvegarde();
+}
+
