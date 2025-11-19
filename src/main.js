@@ -228,3 +228,10 @@ function interactions(j) {
   let txt = null, act = null;
   // zones
   const z = zoneA(j.x, j.y);
+  if (z && z !== jeu.zoneActuelle) {
+    jeu.zoneActuelle = z;
+    if (!jeu.sauve.zones.includes(z.id)) {
+      jeu.sauve.zones.push(z.id);
+      bandeau(z.nom);
+    }
+  }
