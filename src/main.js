@@ -224,3 +224,7 @@ function respawn() {
   sauvegarde();
 }
 
+function interactions(j) {
+  let txt = null, act = null;
+  // zones
+  const z = zoneA(j.x, j.y);
