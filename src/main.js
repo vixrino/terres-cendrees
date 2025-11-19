@@ -204,3 +204,7 @@ function gereMort(dt) {
   }
 }
 
+function respawn() {
+  const j = jeu.joueur;
+  const g = graces.find((x) => x.id === jeu.sauve.grace);
+  j.x = g.x + 14;
