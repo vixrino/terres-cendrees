@@ -45,3 +45,7 @@ Les touches sont lues par leur position physique, donc sur un clavier AZERTY les
 
 On commence à la Chapelle de l'Aube Morte et il faut aller tuer Malkhar, le Seigneur Cendré, tout au nord. Entre les deux :
 
+- **Champ des Cendres**, **Ruines de Velmor**, **Bois des Pendus** et **Crypte Engloutie**, avec 5 types d'ennemis (soldat, lancier, faucheur qui se téléporte dans le dos, chevalier noir avec un marteau, crâne volant qui tire des boules de feu)
+- **Ser Varric** dans la Cour du Serment, le premier boss. Il garde la porte vers le nord et quand on le bat on débloque le sort R
+- **Malkhar** sur le Trône Cendré, avec une 2e phase à 50 % de vie (pluie de météores, mains qui immobilisent, explosion autour de lui)
+
