@@ -212,3 +212,7 @@ function respawn() {
   j.mort = false;
   j.action = null;
   j.cible = null;
+  j.racine = 0;
+  j.invul = 1;
+  remplit(j);
+  mortTimer = 0;
