@@ -35,3 +35,13 @@ npm run build   # -> dist/index.html
 | W | Nova de Givre : gèle autour de soi |
 | E | Pas du Vide : téléportation courte |
 | R | Chute d'Étoile : météore (à débloquer) |
+| D | Fiole de larmes (soin) |
+| F | Interagir (grâce, coffre, brume) |
+| Échap | Pause |
+
+Les touches sont lues par leur position physique, donc sur un clavier AZERTY les sorts sont sur A Z E R comme dans LoL. Les flèches marchent aussi pour se déplacer.
+
+## Le jeu
+
+On commence à la Chapelle de l'Aube Morte et il faut aller tuer Malkhar, le Seigneur Cendré, tout au nord. Entre les deux :
+
