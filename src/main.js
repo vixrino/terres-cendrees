@@ -216,3 +216,7 @@ function respawn() {
   j.invul = 1;
   remplit(j);
   mortTimer = 0;
+  jeu.mortAffichee = false;
+  resetMonde();
+  jeu.cam.x = j.x - W / 2;
+  jeu.cam.y = j.y - H / 2;
