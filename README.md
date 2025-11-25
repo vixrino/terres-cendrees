@@ -49,3 +49,12 @@ On commence à la Chapelle de l'Aube Morte et il faut aller tuer Malkhar, le Sei
 - **Ser Varric** dans la Cour du Serment, le premier boss. Il garde la porte vers le nord et quand on le bat on débloque le sort R
 - **Malkhar** sur le Trône Cendré, avec une 2e phase à 50 % de vie (pluie de météores, mains qui immobilisent, explosion autour de lui)
 
+Comme dans Elden Ring :
+- les **sites de grâce** remettent la vie et les fioles, mais font aussi revenir les ennemis. C'est là qu'on dépense les runes pour monter de niveau (Vigueur, Esprit, Endurance, Force, Intelligence) et qu'on peut voyager entre les grâces découvertes
+- si on meurt, on lâche toutes ses runes là où on est mort. Il faut aller les rechercher, et si on meurt avant elles sont perdues
+- il y a des coffres cachés (graines dorées pour avoir plus de fioles, etc.)
+
+![boss](docs/img/boss.png)
+
+*Malkhar en phase 2 : les cercles rouges au sol montrent où les météores vont tomber.*
+
