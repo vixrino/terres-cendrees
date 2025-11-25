@@ -251,3 +251,9 @@ function interactions(j) {
       act = () => repos(g);
     }
   }
+  // coffres
+  for (const c of coffres) {
+    if (c.ouvert || Math.hypot(j.x - c.x, j.y - c.y) > 26) continue;
+    txt = "Ouvrir le coffre";
+    act = () => ouvre(c);
+  }
