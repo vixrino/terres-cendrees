@@ -235,3 +235,12 @@ function interactions(j) {
       bandeau(z.nom);
     }
   }
+  // graces
+  gracePres = null;
+  for (const g of graces) {
+    const d = Math.hypot(j.x - g.x, j.y - g.y);
+    if (d < 70 && !jeu.sauve.graces.includes(g.id)) {
+      jeu.sauve.graces.push(g.id);
+      message("GRÂCE DÉCOUVERTE", g.nom, "grace");
+      fx("holyPillar", { x: g.x, y: g.y, palette: COULEURS.or });
+      son.grace();
