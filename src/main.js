@@ -257,3 +257,12 @@ function interactions(j) {
     txt = "Ouvrir le coffre";
     act = () => ouvre(c);
   }
+  // brumes
+  for (const p of portes) {
+    if (!p.fermee) continue;
+    const d = Math.hypot(j.x - p.x, j.y - p.y), cote = (j.x - p.x) * p.ux + (j.y - p.y) * p.uy;
+    if (d > 60) continue;
+    if (p.type === "sceau") {
+      txt = "Scellé par la volonté de Ser Varric";
+      act = () => son.vide();
+    } else if (cote < 0) {
