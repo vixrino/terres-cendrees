@@ -244,3 +244,10 @@ function interactions(j) {
       message("GRÂCE DÉCOUVERTE", g.nom, "grace");
       fx("holyPillar", { x: g.x, y: g.y, palette: COULEURS.or });
       son.grace();
+    }
+    if (d < 30 && !jeu.boss) {
+      gracePres = g;
+      txt = "Se reposer";
+      act = () => repos(g);
+    }
+  }
