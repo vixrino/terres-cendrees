@@ -279,3 +279,7 @@ function interactions(j) {
     if (jeu.tache.fx) jeu.tache.fx.stop();
     jeu.tache = null;
   }
+  invite(txt);
+  if (act && appuye("KeyF")) act();
+}
+
