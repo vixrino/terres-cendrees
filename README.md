@@ -58,3 +58,13 @@ Comme dans Elden Ring :
 
 *Malkhar en phase 2 : les cercles rouges au sol montrent où les météores vont tomber.*
 
+![grace](docs/img/grace.png)
+
+*Le menu quand on se repose à une grâce.*
+
+La progression est sauvegardée dans le `localStorage` du navigateur.
+
+## Comment c'est fait
+
+Tout est en JavaScript, sans moteur de jeu, dans un canvas en basse résolution (environ 420x240, agrandi en pixels entiers).
+
