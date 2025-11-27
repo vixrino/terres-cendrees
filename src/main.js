@@ -270,3 +270,12 @@ function interactions(j) {
       act = () => traverse(p);
     }
   }
+  // tache de sang
+  if (jeu.tache && Math.hypot(j.x - jeu.tache.x, j.y - jeu.tache.y) < 16) {
+    j.runes += jeu.tache.runes;
+    texte(j.x, j.y - 46, "+" + jeu.tache.runes, 0xff4ad8ff, true);
+    fx("collectBurst", { x: jeu.tache.x, y: jeu.tache.y - 10, palette: COULEURS.or });
+    son.runes();
+    if (jeu.tache.fx) jeu.tache.fx.stop();
+    jeu.tache = null;
+  }
