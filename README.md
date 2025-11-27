@@ -68,3 +68,10 @@ La progression est sauvegardée dans le `localStorage` du navigateur.
 
 Tout est en JavaScript, sans moteur de jeu, dans un canvas en basse résolution (environ 420x240, agrandi en pixels entiers).
 
+- **Les effets** (slashs, sorts, explosions, feu des braseros...) viennent de [pixelfx](https://github.com/patch-gg/pixelfx), une librairie d'effets pixel art écrits en code (licence MIT, copiée dans `lib/pixelfx`). Chaque effet s'utilise avec `createFx(effet, { x, y, flip, angle, palette })` puis `update(dt)` / `draw(frame)`. Je change juste les palettes (les sorts de Malkhar sont en `fire`, les crânes en `arcane`...)
+- **Les personnages** utilisent le squelette de pixelfx (`posed(pose)`) : on donne où sont les mains et les pieds et ça calcule tout le corps en pixels. Les animations d'attaque sont reprises des effets de mêlée de pixelfx (`act.poses`), et j'ai fait la marche, la roulade, l'incantation etc. Chaque type d'ennemi a sa palette (on remplace les couleurs du mannequin). Les boss sont juste dessinés en x2
+- **Les icônes des sorts** dans le HUD sont rendues avec les effets eux-mêmes, au moment où ils sont le plus jolis
+- **La carte** est générée au chargement : des zones rondes + des couloirs, déformés avec du bruit (`fbm`). Les murs ont une face visible vers le bas pour donner l'effet vue de dessus en 3/4. L'éclairage (braseros, grâces) est calculé une seule fois et "cuit" dans l'image de fond avec du tramage Bayer pour garder un rendu pixel
+- **Le sol vu de biais** : les distances au sol écrasent l'axe vertical (`dy * 1.6`), comme ça les cercles d'attaque sont des ellipses et les collisions correspondent à ce qu'on voit
+- **Les sons** sont générés avec la Web Audio API (bruit filtré + oscillateurs), il n'y a aucun fichier audio
+
