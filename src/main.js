@@ -266,3 +266,7 @@ function interactions(j) {
       txt = "Scellé par la volonté de Ser Varric";
       act = () => son.vide();
     } else if (cote < 0) {
+      txt = "Traverser la brume";
+      act = () => traverse(p);
+    }
+  }
