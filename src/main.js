@@ -300,3 +300,12 @@ function repos(g) {
       jeu.mode = "jeu";
       fx("blinkOut", { x: j.x, y: j.y, palette: COULEURS.or });
       j.x = dest.x + 14;
+      j.y = dest.y + 18;
+      jeu.sauve.grace = dest.id;
+      jeu.cam.x = j.x - W / 2;
+      jeu.cam.y = j.y - H / 2;
+      fx("blinkIn", { x: j.x, y: j.y, palette: COULEURS.or });
+      sauvegarde();
+    },
+    () => {
+      fermeRepos();
