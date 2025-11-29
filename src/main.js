@@ -287,3 +287,7 @@ function repos(g) {
   const j = jeu.joueur;
   jeu.sauve.grace = g.id;
   remplit(j);
+  resetMonde();
+  son.grace();
+  fx("heal", { x: j.x, y: j.y, suit: j, palette: COULEURS.or });
+  sauvegarde();
