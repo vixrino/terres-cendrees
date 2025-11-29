@@ -291,3 +291,12 @@ function repos(g) {
   son.grace();
   fx("heal", { x: j.x, y: j.y, suit: j, palette: COULEURS.or });
   sauvegarde();
+  jeu.mode = "repos";
+  invite(null);
+  menuRepos(
+    g,
+    (dest) => {
+      fermeRepos();
+      jeu.mode = "jeu";
+      fx("blinkOut", { x: j.x, y: j.y, palette: COULEURS.or });
+      j.x = dest.x + 14;
