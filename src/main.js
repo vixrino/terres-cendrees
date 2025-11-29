@@ -283,3 +283,7 @@ function interactions(j) {
   if (act && appuye("KeyF")) act();
 }
 
+function repos(g) {
+  const j = jeu.joueur;
+  jeu.sauve.grace = g.id;
+  remplit(j);
