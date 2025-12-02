@@ -321,3 +321,7 @@ function repos(g) {
   );
 }
 
+function ouvre(c) {
+  c.ouvert = true;
+  jeu.sauve.coffres.push(coffres.indexOf(c));
+  fx("chestOpen", { x: c.x, y: c.y + 4 });
