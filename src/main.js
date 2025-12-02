@@ -334,3 +334,13 @@ function ouvre(c) {
     } else if (c.contenu === "larme") {
       jeu.sauve.bonusFp += 30;
       j.fp += 30;
+      message("LARME D'ESPRIT", "+30 PC maximum", "grace");
+    } else {
+      j.runes += 800;
+      message("RUNES ANCIENNES", "+800 runes", "grace");
+    }
+    son.runes();
+    sauvegarde();
+  }, 900);
+}
+
