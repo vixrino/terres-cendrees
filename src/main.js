@@ -309,3 +309,12 @@ function repos(g) {
     },
     () => {
       fermeRepos();
+      jeu.mode = "jeu";
+      sauvegarde();
+    },
+    () => {
+      remplit(j);
+      fx("levelUp", { x: j.x, y: j.y, palette: COULEURS.or });
+      son.grace();
+      sauvegarde();
+    },
