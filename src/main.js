@@ -325,3 +325,12 @@ function ouvre(c) {
   c.ouvert = true;
   jeu.sauve.coffres.push(coffres.indexOf(c));
   fx("chestOpen", { x: c.x, y: c.y + 4 });
+  const j = jeu.joueur;
+  setTimeout(() => {
+    if (c.contenu === "graine") {
+      jeu.sauve.fiolesMax++;
+      j.fioles++;
+      message("GRAINE DORÉE", "Fioles de larmes : " + jeu.sauve.fiolesMax, "grace");
+    } else if (c.contenu === "larme") {
+      jeu.sauve.bonusFp += 30;
+      j.fp += 30;
