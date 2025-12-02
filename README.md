@@ -75,3 +75,12 @@ Tout est en JavaScript, sans moteur de jeu, dans un canvas en basse résolution 
 - **Le sol vu de biais** : les distances au sol écrasent l'axe vertical (`dy * 1.6`), comme ça les cercles d'attaque sont des ellipses et les collisions correspondent à ce qu'on voit
 - **Les sons** sont générés avec la Web Audio API (bruit filtré + oscillateurs), il n'y a aucun fichier audio
 
+```
+src/
+  main.js     boucle, caméra, rendu, grâces, mort / réapparition
+  monde.js    génération de la carte, collisions, décors, éclairage
+  joueur.js   déplacement, combo, roulade, sorts, fioles
+  ennemis.js  IA des ennemis et des deux boss
+  perso.js    dessin des personnages avec le squelette pixelfx
+  hud.js      barres, sorts, minicarte, menu de repos
+  fx.js       chargement des effets pixelfx
