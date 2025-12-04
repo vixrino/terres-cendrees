@@ -348,3 +348,7 @@ function traverse(p) {
   const j = jeu.joueur;
   fx("blinkOut", { x: j.x, y: j.y, palette: COULEURS.or });
   j.x = p.x + p.ux * 30;
+  j.y = p.y + p.uy * 30;
+  j.cible = null;
+  fx("blinkIn", { x: j.x, y: j.y, palette: COULEURS.or });
+  son.blink();
