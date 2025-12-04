@@ -344,3 +344,7 @@ function ouvre(c) {
   }, 900);
 }
 
+function traverse(p) {
+  const j = jeu.joueur;
+  fx("blinkOut", { x: j.x, y: j.y, palette: COULEURS.or });
+  j.x = p.x + p.ux * 30;
