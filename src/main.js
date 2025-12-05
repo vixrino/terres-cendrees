@@ -360,3 +360,12 @@ function traverse(p) {
 
 const ORANGE = hex("#ffb060"), BLEU = hex("#58b4ec");
 
+function dessine() {
+  const sx = (Math.random() - 0.5) * jeu.secousse, sy = (Math.random() - 0.5) * jeu.secousse;
+  const cx = Math.round(jeu.cam.x + sx), cy = Math.round(jeu.cam.y + sy);
+  frame.ox = cx;
+  frame.oy = cy;
+  copieFond(fond, cx, cy, W, H);
+  clearFrame(frame);
+  const p = painterFor(frame);
+
