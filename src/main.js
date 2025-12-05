@@ -369,3 +369,7 @@ function dessine() {
   clearFrame(frame);
   const p = painterFor(frame);
 
+  // alertes au sol
+  for (const a of jeu.alertes) dessineAlerte(p, a);
+  // ambiance (braseros, graces)
+  for (const a of ambiance) if (!a.vol) a.draw(frame);
