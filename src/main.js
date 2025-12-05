@@ -352,3 +352,11 @@ function traverse(p) {
   j.cible = null;
   fx("blinkIn", { x: j.x, y: j.y, palette: COULEURS.or });
   son.blink();
+  const boss = p.vers === "cour" ? "varric" : "malkhar";
+  setTimeout(() => reveilleBoss(boss), 600);
+}
+
+// ------------------------------------------------ dessin
+
+const ORANGE = hex("#ffb060"), BLEU = hex("#58b4ec");
+
