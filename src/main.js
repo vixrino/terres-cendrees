@@ -386,3 +386,12 @@ function dessine() {
     p.rect(g.x - 4, g.y - 9, 8, 2, hex("#ffd84a"), 0.9);
   }
   if (jeu.mode !== "titre") {
+    if (jeu.tache && jeu.tache.fx) jeu.tache.fx.options.x = jeu.tache.x;
+    dessineEffets(frame, "back");
+    // ombres puis personnages et decors tries en profondeur
+    const liste = [];
+    for (const d of decors) if (Math.abs(d.x - cx - W / 2) < W / 2 + 40 && d.y > cy - 10 && d.y < cy + H + 90) liste.push(d);
+    for (const c of coffres) if (!c.ouvert) liste.push({ type: "coffre", x: c.x, y: c.y });
+    for (const e of jeu.ennemis) {
+      if (Math.abs(e.x - cx - W / 2) > W / 2 + 80 || Math.abs(e.y - cy - H / 2) > H / 2 + 100) continue;
+      ombreEnnemi(frame, e);
