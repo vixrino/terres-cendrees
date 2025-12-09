@@ -84,3 +84,10 @@ src/
   perso.js    dessin des personnages avec le squelette pixelfx
   hud.js      barres, sorts, minicarte, menu de repos
   fx.js       chargement des effets pixelfx
+  etat.js     état du jeu, zones d'attaque, sauvegarde
+  son.js      bruitages
+  input.js    clavier / souris
+```
+
+## Problèmes rencontrés
+
