@@ -373,3 +373,12 @@ function dessine() {
   for (const a of jeu.alertes) dessineAlerte(p, a);
   // ambiance (braseros, graces)
   for (const a of ambiance) if (!a.vol) a.draw(frame);
+  painterFor(frame);
+  for (const g of graces) {
+    const on = jeu.sauve.graces.includes(g.id);
+    p.reset();
+    p.glow(g.x, g.y - 10, on ? 26 : 12, hex("#ffd84a"), on ? 0.5 : 0.2);
+    for (let i = 0; i < 6; i++) {
+      const t = jeu.t * 0.8 + i * 1.3, h = (t % 1) * 30;
+      p.dot(g.x + Math.sin(t * 3 + i) * 5, g.y - h, hex("#ffe89a"), 1 - (t % 1));
+    }
