@@ -418,3 +418,7 @@ function dessine() {
       if (r > 1) p.ring(m.x, m.y, r, 1, hex("#6cf08a"));
     }
   } else {
+    for (const d of decors) if (Math.abs(d.x - cx - W / 2) < W / 2 + 40 && d.y > cy - 10 && d.y < cy + H + 90) blitSprite(frame, d.spr, d.x, d.y);
+  }
+  for (const a of ambiance) if (a.vol) a.draw(frame);
+  dessineCendres(p, cx, cy);
