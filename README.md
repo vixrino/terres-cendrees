@@ -91,3 +91,10 @@ src/
 
 ## Problèmes rencontrés
 
+- au début les effets passés avec `palette: undefined` plantaient (ça écrase la palette par défaut de l'effet), maintenant `fx()` enlève les options vides
+- les zones de jeu sont déformées avec du bruit, et le bord de la zone pouvait dépasser la porte du boss : on pouvait contourner la brume. J'ai écrit un petit test qui fait un parcours en largeur sur la carte pour vérifier que la cour et le trône ne sont pas accessibles sans passer la brume
+- le boss restait figé en plein coup quand le joueur mourait (son action n'était plus mise à jour)
+- générer le fond pixel par pixel (2400x1760) était lent, j'ai mis le type de sol en cache par case de 8 px, ça prend maintenant ~0,4 s
+
+## Idées pour la suite
+
