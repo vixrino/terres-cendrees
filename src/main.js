@@ -413,3 +413,8 @@ function dessine() {
     p.glow(j.x, j.y - 14, 60, ORANGE, 0.12);
     barres(p);
     dessineTextes(p);
+    if (jeu.marqueur) {
+      const m = jeu.marqueur, r = 6 - m.t * 10;
+      if (r > 1) p.ring(m.x, m.y, r, 1, hex("#6cf08a"));
+    }
+  } else {
