@@ -404,3 +404,12 @@ function dessine() {
     for (const o of liste) {
       if (o.type === "ennemi") dessineEnnemi(frame, o.e);
       else if (o.type === "joueur") dessineJoueur(frame, j);
+      else if (o.type === "coffre") blitSprite(frame, spriteCoffre(), o.x, o.y + 6);
+      else blitSprite(frame, o.spr, o.x, o.y);
+    }
+    dessineEffets(frame, "front");
+    dessinePortes(p);
+    p.reset();
+    p.glow(j.x, j.y - 14, 60, ORANGE, 0.12);
+    barres(p);
+    dessineTextes(p);
