@@ -395,3 +395,12 @@ function dessine() {
     for (const e of jeu.ennemis) {
       if (Math.abs(e.x - cx - W / 2) > W / 2 + 80 || Math.abs(e.y - cy - H / 2) > H / 2 + 100) continue;
       ombreEnnemi(frame, e);
+      liste.push({ type: "ennemi", e, y: e.y, x: e.x });
+    }
+    const j = jeu.joueur;
+    ombreJoueur(frame, j);
+    liste.push({ type: "joueur", y: j.y, x: j.x });
+    liste.sort((a, b) => a.y - b.y);
+    for (const o of liste) {
+      if (o.type === "ennemi") dessineEnnemi(frame, o.e);
+      else if (o.type === "joueur") dessineJoueur(frame, j);
