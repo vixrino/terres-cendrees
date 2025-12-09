@@ -382,3 +382,7 @@ function dessine() {
       const t = jeu.t * 0.8 + i * 1.3, h = (t % 1) * 30;
       p.dot(g.x + Math.sin(t * 3 + i) * 5, g.y - h, hex("#ffe89a"), 1 - (t % 1));
     }
+    p.rect(g.x - 1, g.y - 12, 2, 10, hex("#ffd84a"), 0.9);
+    p.rect(g.x - 4, g.y - 9, 8, 2, hex("#ffd84a"), 0.9);
+  }
+  if (jeu.mode !== "titre") {
