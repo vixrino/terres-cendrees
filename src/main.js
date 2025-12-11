@@ -426,3 +426,7 @@ function dessine() {
   ctx.putImageData(img, 0, 0);
 }
 
+function dessineAlerte(p, a) {
+  p.reset();
+  const u = Math.min(1, a.t / a.duree);
+  const c = a.couleur, ami = a.ami;
