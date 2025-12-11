@@ -98,3 +98,6 @@ src/
 
 ## Idées pour la suite
 
+- une parade / riposte comme dans les souls
+- plus de sorts à trouver dans les coffres
+- une manette
