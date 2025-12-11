@@ -430,3 +430,12 @@ function dessineAlerte(p, a) {
   p.reset();
   const u = Math.min(1, a.t / a.duree);
   const c = a.couleur, ami = a.ami;
+  const R = a.type === "ligne" ? a.l + 10 : a.r + 2;
+  const x0 = Math.floor(a.x - R), x1 = Math.ceil(a.x + R), y0 = Math.floor(a.y - R), y1 = Math.ceil(a.y + R);
+  const bord = ami ? hex("#8ad0ff") : hex("#ff5a4a"), fond = ami ? hex("#2a6ad0") : hex("#c01818");
+  for (let y = y0; y <= y1; y++)
+    for (let x = x0; x <= x1; x++) {
+      if (!dans(a, x, y)) continue;
+      let interieur = false;
+      if (a.type === "cercle") {
+        const d = dsol(x - a.x, y - a.y);
