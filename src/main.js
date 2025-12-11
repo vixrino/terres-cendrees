@@ -422,3 +422,7 @@ function dessine() {
   }
   for (const a of ambiance) if (a.vol) a.draw(frame);
   dessineCendres(p, cx, cy);
+  composite(frame, img.data, fond);
+  ctx.putImageData(img, 0, 0);
+}
+
