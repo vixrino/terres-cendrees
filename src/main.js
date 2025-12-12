@@ -439,3 +439,13 @@ function dessineAlerte(p, a) {
       let interieur = false;
       if (a.type === "cercle") {
         const d = dsol(x - a.x, y - a.y);
+        if (d > a.r - 1.6) { p.put(x, y, bord, 0.9); continue; }
+        interieur = d < a.r * u;
+      } else if (a.type === "ligne") {
+        const l = (x - a.x) * Math.cos(a.a) + (y - a.y) * Math.sin(a.a);
+        interieur = l < a.l * u;
+      } else interieur = true;
+      p.put(x, y, interieur ? bord : fond, interieur ? 0.42 : 0.22);
+    }
+}
+
