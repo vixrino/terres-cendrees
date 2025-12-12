@@ -468,3 +468,10 @@ function dessinePortes(p) {
   }
 }
 
+function barres(p) {
+  for (const e of jeu.ennemis) {
+    if (e.mort || e.boss || (e.barre <= 0 && e.hp >= e.hpMax)) continue;
+    const y = e.y - hauteur(e) - 4, w = 20;
+    p.rect(e.x - w / 2 - 1, y - 1, w + 2, 4, hex("#0b0a10"));
+    p.rect(e.x - w / 2, y, w * (e.hp / e.hpMax), 2, hex("#d83a3a"));
+  }
