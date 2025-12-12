@@ -475,3 +475,7 @@ function barres(p) {
     p.rect(e.x - w / 2 - 1, y - 1, w + 2, 4, hex("#0b0a10"));
     p.rect(e.x - w / 2, y, w * (e.hp / e.hpMax), 2, hex("#d83a3a"));
   }
+  const j = jeu.joueur;
+  if (j.mort) return;
+  const y = j.y - 46, w = 26;
+  p.rect(j.x - w / 2 - 1, y - 1, w + 2, 5, hex("#0b0a10"));
