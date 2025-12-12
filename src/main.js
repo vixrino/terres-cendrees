@@ -449,3 +449,12 @@ function dessineAlerte(p, a) {
     }
 }
 
+function dessinePortes(p) {
+  for (const g of portes) {
+    if (!g.fermee) continue;
+    p.reset();
+    const n = Math.ceil(Math.hypot(g.bx - g.ax, g.by - g.ay));
+    const sceau = g.type === "sceau";
+    const c1 = hex(sceau ? "#ff4a2a" : "#fff0c0"), c2 = hex(sceau ? "#a01810" : "#d8b36a");
+    for (let i = 0; i < n; i++) {
+      const u = i / n, x = g.ax + (g.bx - g.ax) * u, y = g.ay + (g.by - g.ay) * u;
