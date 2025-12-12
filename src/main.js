@@ -458,3 +458,13 @@ function dessinePortes(p) {
     const c1 = hex(sceau ? "#ff4a2a" : "#fff0c0"), c2 = hex(sceau ? "#a01810" : "#d8b36a");
     for (let i = 0; i < n; i++) {
       const u = i / n, x = g.ax + (g.bx - g.ax) * u, y = g.ay + (g.by - g.ay) * u;
+      const h = 34 + Math.sin(u * 20 + jeu.t * 2) * 6 + Math.sin(u * 7 - jeu.t * 3) * 4;
+      for (let k = 0; k < h; k++) {
+        const a = (1 - k / h) * (0.35 + 0.25 * Math.sin(u * 40 + k * 0.2 + jeu.t * 4));
+        if (a > 0.05) p.put(Math.round(x), Math.round(y - k), k % 3 ? c2 : c1, a);
+      }
+      if (i % 3 === 0) p.light(x, y - 10, c2, 0.12);
+    }
+  }
+}
+
