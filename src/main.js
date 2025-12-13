@@ -503,3 +503,7 @@ function dessineCendres(p, cx, cy) {
       p.light(x, y, hex("#ff6a2a"), 0.4);
     } else p.put(Math.round(x), Math.round(y), hex("#8a7a80"), 0.7);
   }
+}
+
+// ------------------------------------------------ boucle
+
