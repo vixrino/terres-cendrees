@@ -507,3 +507,7 @@ function dessineCendres(p, cx, cy) {
 
 // ------------------------------------------------ boucle
 
+let avant = performance.now();
+function boucle(t) {
+  const dt = Math.min(1 / 30, (t - avant) / 1000);
+  avant = t;
