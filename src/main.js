@@ -485,3 +485,12 @@ function barres(p) {
   p.text(String(niveau(j)), j.x - w / 2 - 4.5, y - 1, hex("#ffd84a"), { align: "center" });
 }
 
+function dessineTextes(p) {
+  for (const t of jeu.textes) {
+    p.reset();
+    const u = t.t / 1.1;
+    const y = t.y - u * 22 - (t.gros ? Math.sin(Math.min(1, u * 4) * Math.PI) * 4 : 0);
+    p.text(t.s, t.x + t.vx * u, y, t.c, { font: t.gros ? "big" : "mini", align: "center", outline: hex("#0b0a10"), a: u > 0.7 ? (1 - u) / 0.3 : 1 });
+  }
+}
+
