@@ -520,3 +520,10 @@ function boucle(t) {
   requestAnimationFrame(boucle);
 }
 
+function pause(on) {
+  jeu.mode = on ? "pause" : "jeu";
+  document.getElementById("pause").hidden = !on;
+}
+
+// ------------------------------------------------ init
+
