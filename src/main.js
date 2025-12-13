@@ -515,3 +515,8 @@ function boucle(t) {
   dessine();
   if (jeu.mode === "jeu" || jeu.mode === "repos") majHud();
   if (jeu.mode === "jeu" && appuye("Escape")) pause(true);
+  else if (jeu.mode === "pause" && appuye("Escape")) pause(false);
+  finFrame();
+  requestAnimationFrame(boucle);
+}
+
