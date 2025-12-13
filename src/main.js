@@ -511,3 +511,7 @@ let avant = performance.now();
 function boucle(t) {
   const dt = Math.min(1 / 30, (t - avant) / 1000);
   avant = t;
+  maj(dt);
+  dessine();
+  if (jeu.mode === "jeu" || jeu.mode === "repos") majHud();
+  if (jeu.mode === "jeu" && appuye("Escape")) pause(true);
