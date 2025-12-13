@@ -494,3 +494,12 @@ function dessineTextes(p) {
   }
 }
 
+function dessineCendres(p, cx, cy) {
+  p.reset();
+  for (const c of cendres) {
+    const x = cx + (((c.x - cx * 0.3) % W) + W) % W, y = cy + (((c.y - cy * 0.3) % H) + H) % H;
+    if (c.braise) {
+      p.put(Math.round(x), Math.round(y), hex("#ff8a3a"));
+      p.light(x, y, hex("#ff6a2a"), 0.4);
+    } else p.put(Math.round(x), Math.round(y), hex("#8a7a80"), 0.7);
+  }
