@@ -479,3 +479,9 @@ function barres(p) {
   if (j.mort) return;
   const y = j.y - 46, w = 26;
   p.rect(j.x - w / 2 - 1, y - 1, w + 2, 5, hex("#0b0a10"));
+  p.rect(j.x - w / 2, y, w * (j.hp / hpMax(j)), 3, hex("#4ae070"));
+  for (let k = 1; k < 6; k++) p.rect(j.x - w / 2 + (w * k) / 6, y, 1, 3, hex("#0b0a10"));
+  p.rect(j.x - w / 2 - 8, y - 2, 7, 7, hex("#0b0a10"));
+  p.text(String(niveau(j)), j.x - w / 2 - 4.5, y - 1, hex("#ffd84a"), { align: "center" });
+}
+
