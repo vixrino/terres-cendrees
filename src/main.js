@@ -527,3 +527,7 @@ function pause(on) {
 
 // ------------------------------------------------ init
 
+function demarre() {
+  taille();
+  addEventListener("resize", taille);
+  initInput(canvas);
