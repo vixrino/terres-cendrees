@@ -535,3 +535,7 @@ function demarre() {
   prepareAmbiance();
   initHud();
   chargeNoms().then(majNomsTouches);
+  const s = charge();
+  const cont = document.getElementById("continuer");
+  cont.hidden = !s;
+  cont.onclick = () => { initSon(); nouvellePartie(charge()); };
