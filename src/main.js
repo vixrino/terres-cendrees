@@ -531,3 +531,7 @@ function demarre() {
   taille();
   addEventListener("resize", taille);
   initInput(canvas);
+  genereMonde();
+  prepareAmbiance();
+  initHud();
+  chargeNoms().then(majNomsTouches);
