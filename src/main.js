@@ -539,3 +539,8 @@ function demarre() {
   const cont = document.getElementById("continuer");
   cont.hidden = !s;
   cont.onclick = () => { initSon(); nouvellePartie(charge()); };
+  document.getElementById("nouvelle").onclick = () => {
+    initSon();
+    efface();
+    nouvellePartie(null);
+  };
