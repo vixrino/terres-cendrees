@@ -554,3 +554,9 @@ function demarre() {
     efface();
     nouvellePartie(null);
   };
+  document.getElementById("chargement").hidden = true;
+  document.getElementById("titre").hidden = false;
+  requestAnimationFrame(boucle);
+}
+
+setTimeout(demarre, 30);
