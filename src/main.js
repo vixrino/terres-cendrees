@@ -549,3 +549,8 @@ function demarre() {
     initSon();
     e.target.textContent = basculeMuet() ? "Activer le son" : "Couper le son";
   };
+  document.getElementById("rejouer").onclick = () => {
+    document.getElementById("fin").hidden = true;
+    efface();
+    nouvellePartie(null);
+  };
